@@ -1,0 +1,1117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FAA9E692-7034-46CB-8478-6BD613F1ACFB}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SGS</RootNamespace>
+    <AssemblyName>SGS</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>true</IsWebBootstrapper>
+    <PublishUrl>ftp://103.107.182.150/</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Web</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <InstallUrl>http://update.webmoda.vn:8011/update/</InstallUrl>
+    <UpdateUrl>http://update.webmoda.vn:8011/update/</UpdateUrl>
+    <ApplicationRevision>64</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <CreateDesktopShortcut>true</CreateDesktopShortcut>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>243B0DBD7DC0969F97A77594D0D83A920A638DCE</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>SGS_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>logofull.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AForge, Version=2.2.5.0, Culture=neutral, PublicKeyToken=c1db6ff4eaa06aeb, processorArchitecture=MSIL">
+      <HintPath>..\packages\AForge.2.2.5\lib\AForge.dll</HintPath>
+    </Reference>
+    <Reference Include="AForge.Imaging, Version=2.2.5.0, Culture=neutral, PublicKeyToken=ba8ddea9676ca48b, processorArchitecture=MSIL">
+      <HintPath>..\packages\AForge.Imaging.2.2.5\lib\AForge.Imaging.dll</HintPath>
+    </Reference>
+    <Reference Include="AForge.Math, Version=2.2.5.0, Culture=neutral, PublicKeyToken=abba2e25397ee8c9, processorArchitecture=MSIL">
+      <HintPath>..\packages\AForge.Math.2.2.5\lib\AForge.Math.dll</HintPath>
+    </Reference>
+    <Reference Include="AForge.Video, Version=2.2.5.0, Culture=neutral, PublicKeyToken=cbfb6e07d173c401, processorArchitecture=MSIL">
+      <HintPath>..\packages\AForge.Video.2.2.5\lib\AForge.Video.dll</HintPath>
+    </Reference>
+    <Reference Include="AForge.Video.DirectShow, Version=2.2.5.0, Culture=neutral, PublicKeyToken=61ea4348d43881b7, processorArchitecture=MSIL">
+      <HintPath>..\packages\AForge.Video.DirectShow.2.2.5\lib\AForge.Video.DirectShow.dll</HintPath>
+    </Reference>
+    <Reference Include="AxInterop.WMPLib, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\WMPLib.1.0.0\lib\AxInterop.WMPLib.dll</HintPath>
+    </Reference>
+    <Reference Include="ClosedXML, Version=0.105.0.0, Culture=neutral, PublicKeyToken=fd1eb21b62ae805b, processorArchitecture=MSIL">
+      <HintPath>..\packages\ClosedXML.0.105.0\lib\netstandard2.0\ClosedXML.dll</HintPath>
+    </Reference>
+    <Reference Include="ClosedXML.Parser, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1d5f7376574c51ec, processorArchitecture=MSIL">
+      <HintPath>..\packages\ClosedXML.Parser.2.0.0\lib\netstandard2.0\ClosedXML.Parser.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml, Version=3.1.1.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.3.1.1\lib\net46\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml.Framework, Version=3.1.1.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.Framework.3.1.1\lib\net46\DocumentFormat.OpenXml.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelNumberFormat, Version=1.1.0.0, Culture=neutral, PublicKeyToken=23c6f5d73be07eca, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelNumberFormat.1.1.0\lib\net20\ExcelNumberFormat.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Protobuf, Version=3.22.4.0, Culture=neutral, PublicKeyToken=a7d26565bac4d604, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Protobuf.3.22.4\lib\net45\Google.Protobuf.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.WMPLib, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\WMPLib.1.0.0\lib\Interop.WMPLib.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Connections.Abstractions, Version=9.0.2.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNetCore.Connections.Abstractions.9.0.2\lib\net462\Microsoft.AspNetCore.Connections.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Http.Connections.Client, Version=9.0.2.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNetCore.Http.Connections.Client.9.0.2\lib\net462\Microsoft.AspNetCore.Http.Connections.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Http.Connections.Common, Version=9.0.2.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNetCore.Http.Connections.Common.9.0.2\lib\net462\Microsoft.AspNetCore.Http.Connections.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.SignalR.Client, Version=9.0.2.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNetCore.SignalR.Client.9.0.2\lib\net462\Microsoft.AspNetCore.SignalR.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.SignalR.Client.Core, Version=9.0.2.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNetCore.SignalR.Client.Core.9.0.2\lib\net462\Microsoft.AspNetCore.SignalR.Client.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.SignalR.Common, Version=9.0.2.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNetCore.SignalR.Common.9.0.2\lib\net462\Microsoft.AspNetCore.SignalR.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.SignalR.Protocols.Json, Version=9.0.2.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNetCore.SignalR.Protocols.Json.9.0.2\lib\net462\Microsoft.AspNetCore.SignalR.Protocols.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=9.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.9.0.2\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.HashCode, Version=1.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.HashCode.1.1.1\lib\net461\Microsoft.Bcl.HashCode.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.TimeProvider, Version=9.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.TimeProvider.9.0.2\lib\net462\Microsoft.Bcl.TimeProvider.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration, Version=3.1.4.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Configuration.3.1.4\lib\netstandard2.0\Microsoft.Extensions.Configuration.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.Abstractions, Version=3.1.4.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Configuration.Abstractions.3.1.4\lib\netstandard2.0\Microsoft.Extensions.Configuration.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.FileExtensions, Version=3.1.4.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Configuration.FileExtensions.3.1.4\lib\netstandard2.0\Microsoft.Extensions.Configuration.FileExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.Json, Version=3.1.4.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Configuration.Json.3.1.4\lib\netstandard2.0\Microsoft.Extensions.Configuration.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection, Version=9.0.0.2, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.DependencyInjection.9.0.2\lib\net462\Microsoft.Extensions.DependencyInjection.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions, Version=9.0.0.2, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.DependencyInjection.Abstractions.9.0.2\lib\net462\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Features, Version=9.0.2.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Features.9.0.2\lib\net462\Microsoft.Extensions.Features.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.FileProviders.Abstractions, Version=3.1.4.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.FileProviders.Abstractions.3.1.4\lib\netstandard2.0\Microsoft.Extensions.FileProviders.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.FileProviders.Physical, Version=3.1.4.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.FileProviders.Physical.3.1.4\lib\netstandard2.0\Microsoft.Extensions.FileProviders.Physical.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.FileSystemGlobbing, Version=3.1.4.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.FileSystemGlobbing.3.1.4\lib\netstandard2.0\Microsoft.Extensions.FileSystemGlobbing.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging, Version=9.0.0.2, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Logging.9.0.2\lib\net462\Microsoft.Extensions.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions, Version=9.0.0.2, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Logging.Abstractions.9.0.2\lib\net462\Microsoft.Extensions.Logging.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Options, Version=9.0.0.2, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Options.9.0.2\lib\net462\Microsoft.Extensions.Options.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Primitives, Version=9.0.0.2, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Primitives.9.0.2\lib\net462\Microsoft.Extensions.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1576.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1576.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1576.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1576.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1576.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="MQTTnet, Version=4.3.7.1207, Culture=neutral, PublicKeyToken=fdb7629f2e364a63, processorArchitecture=MSIL">
+      <HintPath>..\packages\MQTTnet.4.3.7.1207\lib\net461\MQTTnet.dll</HintPath>
+    </Reference>
+    <Reference Include="MQTTnet.Extensions.ManagedClient, Version=4.3.7.1207, Culture=neutral, PublicKeyToken=fdb7629f2e364a63, processorArchitecture=MSIL">
+      <HintPath>..\packages\MQTTnet.Extensions.ManagedClient.4.3.7.1207\lib\net461\MQTTnet.Extensions.ManagedClient.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="QRCoder, Version=1.6.0.0, Culture=neutral, PublicKeyToken=c4ed5b9ae8358a28, processorArchitecture=MSIL">
+      <HintPath>..\packages\QRCoder.1.6.0\lib\net40\QRCoder.dll</HintPath>
+    </Reference>
+    <Reference Include="RBush, Version=4.0.0.0, Culture=neutral, PublicKeyToken=c77e27b81f4d0187, processorArchitecture=MSIL">
+      <HintPath>..\packages\RBush.Signed.4.0.0\lib\net47\RBush.dll</HintPath>
+    </Reference>
+    <Reference Include="RestSharp, Version=110.2.0.0, Culture=neutral, PublicKeyToken=598062e77f915f75, processorArchitecture=MSIL">
+      <HintPath>..\packages\RestSharp.110.2.0\lib\net471\RestSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="SixLabors.Fonts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=d998eea7b14cab13, processorArchitecture=MSIL">
+      <HintPath>..\packages\SixLabors.Fonts.1.0.0\lib\netstandard2.0\SixLabors.Fonts.dll</HintPath>
+    </Reference>
+    <Reference Include="Soyal_Lib, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Lib_dlls\Soyal_Lib.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Configuration.ConfigurationManager.4.7.0\lib\net461\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=9.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Diagnostics.DiagnosticSource.9.0.2\lib\net462\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.4.3.0\lib\net462\System.IO.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.IO.Pipelines, Version=9.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Pipelines.9.0.2\lib\net462\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net" />
+    <Reference Include="System.Net.Http, Version=4.1.1.3, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Net.Http.4.3.4\lib\net46\System.Net.Http.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Net.Http.Extensions, Version=2.2.29.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Net.Http.2.2.29\lib\net45\System.Net.Http.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http.Primitives, Version=4.2.29.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Net.Http.2.2.29\lib\net45\System.Net.Http.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest" />
+    <Reference Include="System.Net.ServerSentEvents, Version=9.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Net.ServerSentEvents.9.0.2\lib\net462\System.Net.ServerSentEvents.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Sockets, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Net.Sockets.4.3.0\lib\net46\System.Net.Sockets.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.4.3.0\lib\net462\System.Runtime.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices.RuntimeInformation, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.InteropServices.RuntimeInformation.4.3.0\lib\net45\System.Runtime.InteropServices.RuntimeInformation.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security" />
+    <Reference Include="System.Security.AccessControl, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.AccessControl.4.7.0\lib\net461\System.Security.AccessControl.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Algorithms, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Algorithms.4.3.0\lib\net463\System.Security.Cryptography.Algorithms.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Encoding, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Encoding.4.3.0\lib\net46\System.Security.Cryptography.Encoding.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Primitives, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Primitives.4.3.0\lib\net46\System.Security.Cryptography.Primitives.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.X509Certificates, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.X509Certificates.4.3.0\lib\net461\System.Security.Cryptography.X509Certificates.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Permissions, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Permissions.4.7.0\lib\net461\System.Security.Permissions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Principal.Windows, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Principal.Windows.4.7.0\lib\net461\System.Security.Principal.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Text.Encodings.Web, Version=9.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.9.0.2\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=9.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.9.0.2\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Channels, Version=9.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Channels.9.0.2\lib\net462\System.Threading.Channels.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WebEye.StreamPlayerControl, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\WebEye.StreamPlayerControl.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CameraSDK\CHCNetSDK.cs" />
+    <Compile Include="Components\GradientButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Dataset\SGSDataSet.cs">
+      <DependentUpon>SGSDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Dataset\SGSDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SGSDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Dir\frmConfigRfid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dir\frmConfigRfid.Designer.cs">
+      <DependentUpon>frmConfigRfid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dir\frmDirCustomer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dir\frmDirCustomer.Designer.cs">
+      <DependentUpon>frmDirCustomer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dir\frmDirHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dir\frmDirHome.Designer.cs">
+      <DependentUpon>frmDirHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dir\frmDirInOutItem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dir\frmDirInOutItem.Designer.cs">
+      <DependentUpon>frmDirInOutItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dir\frmDirProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dir\frmDirProduct.Designer.cs">
+      <DependentUpon>frmDirProduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dir\frmDirTools.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dir\frmDirTools.Designer.cs">
+      <DependentUpon>frmDirTools.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dir\frmDirVehicle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dir\frmDirVehicle.Designer.cs">
+      <DependentUpon>frmDirVehicle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmActive.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmActive.Designer.cs">
+      <DependentUpon>FrmActive.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmHome.Designer.cs">
+      <DependentUpon>frmHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\LPRModels.cs" />
+    <Compile Include="ModernTheme.cs" />
+    <Compile Include="ModernUi.cs" />
+    <Compile Include="frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMain.Designer.cs">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Gate\frmGateRepVehicles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gate\frmGateRepVehicles.Designer.cs">
+      <DependentUpon>frmGateRepVehicles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Gate\frmGateConfigManegement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gate\frmGateConfigManegement.Designer.cs">
+      <DependentUpon>frmGateConfigManegement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Gate\frmGateDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gate\frmGateDetail.Designer.cs">
+      <DependentUpon>frmGateDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Gate\frmGateHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gate\frmGateHistory.Designer.cs">
+      <DependentUpon>frmGateHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Gate\frmGateConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gate\frmGateConfig.Designer.cs">
+      <DependentUpon>frmGateConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Gate\frmGateHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gate\frmGateHome.Designer.cs">
+      <DependentUpon>frmGateHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LogCommon\LogFileUtil.cs" />
+    <Compile Include="Models\Account.cs" />
+    <Compile Include="Models\Account_Offline.cs" />
+    <Compile Include="Models\ApiResult\ResponseGatewayInOutDTO.cs" />
+    <Compile Include="Models\Bill.cs" />
+    <Compile Include="Models\Bill_Offline.cs" />
+    <Compile Include="Models\Camera.cs" />
+    <Compile Include="Models\CameraTVT.cs" />
+    <Compile Include="Models\Card.cs" />
+    <Compile Include="Models\CategoryPayment.cs" />
+    <Compile Include="Models\CategoryPayment_Offline.cs" />
+    <Compile Include="Models\ConfigXMLSystem.cs" />
+    <Compile Include="Models\Customer_Offline.cs" />
+    <Compile Include="Models\EncryptionDecryption.cs" />
+    <Compile Include="Models\Function_Offline.cs" />
+    <Compile Include="Models\Gate.cs" />
+    <Compile Include="Models\ICameraCleanup.cs" />
+    <Compile Include="Models\Images.cs" />
+    <Compile Include="Models\Images_Offline.cs" />
+    <Compile Include="Models\Lamp.cs" />
+    <Compile Include="Models\LocalReportExtensions.cs" />
+    <Compile Include="Models\Notification.cs" />
+    <Compile Include="Models\Payment.cs" />
+    <Compile Include="Models\VehicleRfid_Offline.cs" />
+    <Compile Include="Models\Product.cs" />
+    <Compile Include="Models\Product_Offline.cs" />
+    <Compile Include="Models\Report.cs" />
+    <Compile Include="Models\Scale.cs" />
+    <Compile Include="Models\Company.cs" />
+    <Compile Include="Models\Scale_Offline.cs" />
+    <Compile Include="Models\Unit.cs" />
+    <Compile Include="Models\Unit_Offline.cs" />
+    <Compile Include="Models\Vehicle_Offline.cs" />
+    <Compile Include="Monitor\frmMonitorMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Monitor\frmMonitorMain.Designer.cs">
+      <DependentUpon>frmMonitorMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Customer.cs" />
+    <Compile Include="Models\Vehicle.cs" />
+    <Compile Include="Reports\frmReportsGatRepInOut.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\frmReportsGatRepInOut.Designer.cs">
+      <DependentUpon>frmReportsGatRepInOut.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\frmReportsHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\frmReportsHome.Designer.cs">
+      <DependentUpon>frmReportsHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\frmReportsMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\frmReportsMain.Designer.cs">
+      <DependentUpon>frmReportsMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\frmReportsView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\frmReportsView.Designer.cs">
+      <DependentUpon>frmReportsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleDebtInfoOffline.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleDebtInfoOffline.Designer.cs">
+      <DependentUpon>frmScaleDebtInfoOffline.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleDebtOffline.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleDebtOffline.Designer.cs">
+      <DependentUpon>frmScaleDebtOffline.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleInOutMoneyOffline.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleInOutMoneyOffline.Designer.cs">
+      <DependentUpon>frmScaleInOutMoneyOffline.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleListConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleListConfig.Designer.cs">
+      <DependentUpon>frmScaleListConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleOffline.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleOffline.Designer.cs">
+      <DependentUpon>frmScaleOffline.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleConfigManegement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleConfigManegement.Designer.cs">
+      <DependentUpon>frmScaleConfigManegement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleMain.Designer.cs">
+      <DependentUpon>frmScaleMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\ScaleDisplayStyle.cs" />
+    <Compile Include="Scale\ScaleGridStyle.cs" />
+    <Compile Include="Scale\ScaleButtonStyle.cs" />
+    <Compile Include="Scale\ScaleCameraHighlight.cs" />
+    <Compile Include="Gate\frmGateMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gate\frmGateMain.Designer.cs">
+      <DependentUpon>frmGateMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dir\frmDirMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dir\frmDirMain.Designer.cs">
+      <DependentUpon>frmDirMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScalePaymentOffline.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScalePaymentOffline.Designer.cs">
+      <DependentUpon>frmScalePaymentOffline.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleRepSync.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleRepSync.Designer.cs">
+      <DependentUpon>frmScaleRepSync.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleRepHistoryOffline.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleRepHistoryOffline.Designer.cs">
+      <DependentUpon>frmScaleRepHistoryOffline.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleRepItems.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleRepItems.Designer.cs">
+      <DependentUpon>frmScaleRepItems.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleRepRevenueDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleRepRevenueDetail.Designer.cs">
+      <DependentUpon>frmScaleRepRevenueDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleRepRevenueGeneral.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleRepRevenueGeneral.Designer.cs">
+      <DependentUpon>frmScaleRepRevenueGeneral.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleRepVehicles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleRepVehicles.Designer.cs">
+      <DependentUpon>frmScaleRepVehicles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleUpdateConfirm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleUpdateConfirm.Designer.cs">
+      <DependentUpon>frmScaleUpdateConfirm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleViewImg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleViewImg.Designer.cs">
+      <DependentUpon>frmScaleViewImg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SelectObject\frmSelectProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SelectObject\frmSelectProduct.Designer.cs">
+      <DependentUpon>frmSelectProduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Systems\frmSystemsConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Systems\frmSystemsConfig.Designer.cs">
+      <DependentUpon>frmSystemsConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Systems\frmSystemsHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Systems\frmSystemsHome.Designer.cs">
+      <DependentUpon>frmSystemsHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Systems\frmSystemsMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Systems\frmSystemsMain.Designer.cs">
+      <DependentUpon>frmSystemsMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleConfig.Designer.cs">
+      <DependentUpon>frmScaleConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scale\frmScaleHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scale\frmScaleHome.Designer.cs">
+      <DependentUpon>frmScaleHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Common.cs" />
+    <Compile Include="Models\ConfigXML.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SelectObject\frmSelectVehicle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SelectObject\frmSelectVehicle.Designer.cs">
+      <DependentUpon>frmSelectVehicle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SelectObject\frmSelectPartner.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SelectObject\frmSelectPartner.Designer.cs">
+      <DependentUpon>frmSelectPartner.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Systems\frmSystemsUserInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Systems\frmSystemsUserInfo.Designer.cs">
+      <DependentUpon>frmSystemsUserInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="tvtcamera\CLocalData.cs" />
+    <Compile Include="tvtcamera\CommonMethods.cs" />
+    <Compile Include="tvtcamera\PlatformSDKHelperEx.cs" />
+    <Compile Include="tvtcamera\PlatformSDKHelperEx_BAK.cs" />
+    <Compile Include="tvtcamera\VideoNew.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="tvtcamera\VideoNew.Designer.cs">
+      <DependentUpon>VideoNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WeighingSyncClient.cs" />
+    <EmbeddedResource Include="Dir\frmConfigRfid.resx">
+      <DependentUpon>frmConfigRfid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dir\frmDirCustomer.resx">
+      <DependentUpon>frmDirCustomer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dir\frmDirHome.resx">
+      <DependentUpon>frmDirHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dir\frmDirInOutItem.resx">
+      <DependentUpon>frmDirInOutItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dir\frmDirProduct.resx">
+      <DependentUpon>frmDirProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dir\frmDirTools.resx">
+      <DependentUpon>frmDirTools.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dir\frmDirVehicle.resx">
+      <DependentUpon>frmDirVehicle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmHome.resx">
+      <DependentUpon>frmHome.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMain.resx">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Gate\frmGateRepVehicles.resx">
+      <DependentUpon>frmGateRepVehicles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Gate\frmGateConfigManegement.resx">
+      <DependentUpon>frmGateConfigManegement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Gate\frmGateDetail.resx">
+      <DependentUpon>frmGateDetail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Gate\frmGateHistory.resx">
+      <DependentUpon>frmGateHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Gate\frmGateConfig.resx">
+      <DependentUpon>frmGateConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Gate\frmGateHome.resx">
+      <DependentUpon>frmGateHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Monitor\frmMonitorMain.resx">
+      <DependentUpon>frmMonitorMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frmReportsGatRepInOut.resx">
+      <DependentUpon>frmReportsGatRepInOut.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frmReportsHome.resx">
+      <DependentUpon>frmReportsHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frmReportsMain.resx">
+      <DependentUpon>frmReportsMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frmReportsView.resx">
+      <DependentUpon>frmReportsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ReportsScaleDebt.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ReportsScaleRaw.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ReportsScaleRepHistory.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ReportsGatRepInOut.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ScaleBillA4 - Copy.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ScaleBillA4_6anh_M3.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ScaleBillA5_ngang_2anh.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ScaleBillA4_6Img_haidang.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ScaleBillA4_M3.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ScaleBillA4NoImg.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ScaleBillA4_6Img.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ScaleBillA5_2Lien.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ScaleBillA5_M3.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\_InKimScaleBillA4NoImg.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\_ScaleBillA4NoImg.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ScaleBillA4.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ScaleBillMoney.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ScaleBillA5Service.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ScaleBillA5_PService.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ScaleBillDebtA5.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ScaleBillA5_P.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ScaleBillA5.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleDebtInfoOffline.resx">
+      <DependentUpon>frmScaleDebtInfoOffline.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleDebtOffline.resx">
+      <DependentUpon>frmScaleDebtOffline.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleInOutMoneyOffline.resx">
+      <DependentUpon>frmScaleInOutMoneyOffline.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleListConfig.resx">
+      <DependentUpon>frmScaleListConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleOffline.resx">
+      <DependentUpon>frmScaleOffline.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleConfigManegement.resx">
+      <DependentUpon>frmScaleConfigManegement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleMain.resx">
+      <DependentUpon>frmScaleMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Gate\frmGateMain.resx">
+      <DependentUpon>frmGateMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dir\frmDirMain.resx">
+      <DependentUpon>frmDirMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScalePaymentOffline.resx">
+      <DependentUpon>frmScalePaymentOffline.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleRepSync.resx">
+      <DependentUpon>frmScaleRepSync.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleRepHistoryOffline.resx">
+      <DependentUpon>frmScaleRepHistoryOffline.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleRepItems.resx">
+      <DependentUpon>frmScaleRepItems.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleRepRevenueDetail.resx">
+      <DependentUpon>frmScaleRepRevenueDetail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleRepRevenueGeneral.resx">
+      <DependentUpon>frmScaleRepRevenueGeneral.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleRepVehicles.resx">
+      <DependentUpon>frmScaleRepVehicles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleUpdateConfirm.resx">
+      <DependentUpon>frmScaleUpdateConfirm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleViewImg.resx">
+      <DependentUpon>frmScaleViewImg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SelectObject\frmSelectProduct.resx">
+      <DependentUpon>frmSelectProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Systems\frmSystemsConfig.resx">
+      <DependentUpon>frmSystemsConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Systems\frmSystemsHome.resx">
+      <DependentUpon>frmSystemsHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Systems\frmSystemsMain.resx">
+      <DependentUpon>frmSystemsMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleConfig.resx">
+      <DependentUpon>frmScaleConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scale\frmScaleHome.resx">
+      <DependentUpon>frmScaleHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="SelectObject\frmSelectVehicle.resx">
+      <DependentUpon>frmSelectVehicle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SelectObject\frmSelectPartner.resx">
+      <DependentUpon>frmSelectPartner.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Systems\frmSystemsUserInfo.resx">
+      <DependentUpon>frmSystemsUserInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="tvtcamera\VideoNew.resx">
+      <DependentUpon>VideoNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="CameraSDK\hikvision\GdiPlus.lib" />
+    <None Include="CameraSDK\hikvision\HCCore.lib" />
+    <None Include="CameraSDK\hikvision\HCNetSDK.lib" />
+    <None Include="CameraSDK\hikvision\HCNetSDKCom\HCAlarm.lib" />
+    <None Include="CameraSDK\hikvision\HCNetSDKCom\HCGeneralCfgMgr.lib" />
+    <None Include="CameraSDK\hikvision\HCNetSDKCom\HCPreview.lib" />
+    <None Include="CameraSDK\hikvision\LocalXml.zip" />
+    <None Include="CameraSDK\hikvision\PlayCtrl.lib" />
+    <None Include="Dataset\SGSDataSet.xsc">
+      <DependentUpon>SGSDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Dataset\SGSDataSet.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SGSDataSet.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Dataset\SGSDataSet.xss">
+      <DependentUpon>SGSDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="SGS_TemporaryKey.pfx" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="CameraSDK\hikvision\AudioRender.dll" />
+    <Content Include="CameraSDK\hikvision\ClientDemoDll\calib.dll" />
+    <Content Include="CameraSDK\hikvision\ClientDemoDll\iconv.dll" />
+    <Content Include="CameraSDK\hikvision\ClientDemoDll\libxml2.dll" />
+    <Content Include="CameraSDK\hikvision\ClientDemoDll\ReadMe.txt" />
+    <Content Include="CameraSDK\hikvision\ClientDemoDll\zlib1.dll" />
+    <Content Include="CameraSDK\hikvision\EagleEyeRender.dll" />
+    <Content Include="CameraSDK\hikvision\GdiPlus.dll" />
+    <Content Include="CameraSDK\hikvision\HCCore.dll" />
+    <Content Include="CameraSDK\hikvision\HCNetSDK.dll" />
+    <Content Include="CameraSDK\hikvision\HCNetSDKCom\AnalyzeData.dll" />
+    <Content Include="CameraSDK\hikvision\HCNetSDKCom\AudioIntercom.dll" />
+    <Content Include="CameraSDK\hikvision\HCNetSDKCom\HCAlarm.dll" />
+    <Content Include="CameraSDK\hikvision\HCNetSDKCom\HCCoreDevCfg.dll" />
+    <Content Include="CameraSDK\hikvision\HCNetSDKCom\HCDisplay.dll" />
+    <Content Include="CameraSDK\hikvision\HCNetSDKCom\HCGeneralCfgMgr.dll" />
+    <Content Include="CameraSDK\hikvision\HCNetSDKCom\HCIndustry.dll" />
+    <Content Include="CameraSDK\hikvision\HCNetSDKCom\HCPlayBack.dll" />
+    <Content Include="CameraSDK\hikvision\HCNetSDKCom\HCPreview.dll" />
+    <Content Include="CameraSDK\hikvision\HCNetSDKCom\HCVoiceTalk.dll" />
+    <Content Include="CameraSDK\hikvision\HCNetSDKCom\libiconv2.dll" />
+    <Content Include="CameraSDK\hikvision\HCNetSDKCom\OpenAL32.dll" />
+    <Content Include="CameraSDK\hikvision\HCNetSDKCom\StreamTransClient.dll" />
+    <Content Include="CameraSDK\hikvision\HCNetSDKCom\SystemTransform.dll" />
+    <Content Include="CameraSDK\hikvision\hlog.dll" />
+    <Content Include="CameraSDK\hikvision\HmMerge.dll" />
+    <Content Include="CameraSDK\hikvision\hpr.dll" />
+    <Content Include="CameraSDK\hikvision\HWDecode.dll" />
+    <Content Include="CameraSDK\hikvision\HXVA.dll" />
+    <Content Include="CameraSDK\hikvision\libeay32.dll" />
+    <Content Include="CameraSDK\hikvision\libmmd.dll" />
+    <Content Include="CameraSDK\hikvision\MP_Render.dll" />
+    <Content Include="CameraSDK\hikvision\NPQos.dll" />
+    <Content Include="CameraSDK\hikvision\PlayCtrl.dll" />
+    <Content Include="CameraSDK\hikvision\ssleay32.dll" />
+    <Content Include="CameraSDK\hikvision\SuperRender.dll" />
+    <Content Include="CameraSDK\hikvision\YUVProcess.dll" />
+    <Content Include="CameraSDK\hikvision\zlib1.dll" />
+    <Content Include="ILLink\ILLink.Descriptors.LibraryBuild.xml" />
+    <Content Include="Images\NoImg.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Lib_dlls\PlatformSDKByCSEx.dll" />
+    <Content Include="Lib_dlls\Soyal_Lib.dll" />
+    <Content Include="logofull.ico" />
+    <Content Include="LogoSGS.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Params.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="ParamsSystem.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <PublishFile Include="Params.xml">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>File</FileType>
+    </PublishFile>
+    <PublishFile Include="ParamsSystem.xml">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>File</FileType>
+    </PublishFile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\NetSDKCS\NetSDKCS.csproj">
+      <Project>{60cfba25-f7ce-4140-a7e3-5355a25198e5}</Project>
+      <Name>NetSDKCS</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="LogoSGS.ico">
+      <Link>LogoSGS.png</Link>
+      <LogicalName>SGS.LogoSGS.png</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\Microsoft.Bcl.Build.1.0.14\tools\Microsoft.Bcl.Build.targets" Condition="Exists('..\packages\Microsoft.Bcl.Build.1.0.14\tools\Microsoft.Bcl.Build.targets')" />
+  <Target Name="EnsureBclBuildImported" BeforeTargets="BeforeBuild" Condition="'$(BclBuildImported)' == ''">
+    <Error Condition="!Exists('..\packages\Microsoft.Bcl.Build.1.0.14\tools\Microsoft.Bcl.Build.targets')" Text="This project references NuGet package(s) that are missing on this computer. Enable NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=317567." HelpKeyword="BCLBUILD2001" />
+    <Error Condition="Exists('..\packages\Microsoft.Bcl.Build.1.0.14\tools\Microsoft.Bcl.Build.targets')" Text="The build restored NuGet packages. Build the project again to include these packages in the build. For more information, see http://go.microsoft.com/fwlink/?LinkID=317568." HelpKeyword="BCLBUILD2002" />
+  </Target>
+</Project>

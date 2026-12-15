@@ -1,0 +1,173 @@
+﻿Build started...
+1>------ Build started: Project: SGS, Configuration: Debug x64 ------
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\tvtcamera\PlatformSDKHelperEx.cs(920,16,920,24): warning CS0618: 'FILETIME' is obsolete: 'Use System.Runtime.InteropServices.ComTypes.FILETIME instead. http://go.microsoft.com/fwlink/?linkid=14202'
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\frmLogin.cs(60,30,60,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\frmLogin.cs(156,30,156,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\frmLogin.cs(274,30,274,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\frmLogin.cs(496,38,496,40): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\frmLogin.cs(503,30,503,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\tvtcamera\CommonMethods.cs(449,30,449,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\tvtcamera\CommonMethods.cs(473,30,473,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\tvtcamera\CommonMethods.cs(498,30,498,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(163,30,163,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(275,30,275,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(282,28,282,47): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread.
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\LogCommon\LogFileUtil.cs(27,30,27,31): warning CS0168: The variable 'e' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\LogCommon\LogFileUtil.cs(43,30,43,31): warning CS0168: The variable 'e' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\ConfigXML.cs(98,30,98,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(384,30,384,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(414,30,414,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(389,52,389,72): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread.
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(437,30,437,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(420,53,420,76): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread.
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(462,30,462,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(443,53,443,69): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread.
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(476,30,476,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Vehicle.cs(85,30,85,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Vehicle.cs(115,30,115,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(644,17,644,36): warning CS0162: Unreachable code detected
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(691,30,691,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(723,30,723,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Vehicle_Offline.cs(102,30,102,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Unit_Offline.cs(88,30,88,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Unit.cs(41,30,41,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Scale_Offline.cs(102,30,102,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Scale_Offline.cs(158,30,158,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleMain.cs(89,30,89,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(980,22,980,34): warning CS0219: The variable 'lbSizereturn' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(981,22,981,25): warning CS0219: The variable 'Len' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(989,24,989,35): warning CS0219: The variable 'bytesRerned' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(1004,30,1004,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(1088,30,1088,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(1101,34,1101,36): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(1120,34,1120,36): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateMain.cs(96,29,96,31): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Scale_Offline.cs(547,30,547,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Scale_Offline.cs(638,30,638,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Scale_Offline.cs(709,30,709,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Scale_Offline.cs(731,30,731,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Scale_Offline.cs(760,30,760,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Scale_Offline.cs(794,30,794,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Company.cs(47,30,47,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(1717,30,1717,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Account.cs(71,30,71,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(743,30,743,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Bill_Offline.cs(80,42,80,44): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Bill_Offline.cs(142,42,142,44): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(1064,22,1064,34): warning CS0219: The variable 'lbSizereturn' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(1065,22,1065,25): warning CS0219: The variable 'Len' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(1073,24,1073,35): warning CS0219: The variable 'bytesRerned' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(1091,30,1091,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Bill_Offline.cs(206,30,206,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(1127,30,1127,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Bill_Offline.cs(242,30,242,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Camera.cs(56,30,56,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Account_Offline.cs(168,30,168,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Account_Offline.cs(274,30,274,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Scale.cs(183,30,183,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Account_Offline.cs(308,30,308,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\CategoryPayment.cs(48,30,48,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Scale.cs(300,30,300,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Bill.cs(58,30,58,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\CategoryPayment_Offline.cs(96,30,96,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Customer_Offline.cs(100,30,100,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Scale.cs(390,30,390,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Images_Offline.cs(39,30,39,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Images.cs(57,30,57,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Scale.cs(413,30,413,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Lamp.cs(25,30,25,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Lamp.cs(45,30,45,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(1330,30,1330,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(1343,34,1343,36): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(1362,34,1362,36): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Card.cs(57,34,57,35): warning CS0168: The variable 'e' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Card.cs(99,30,99,31): warning CS0168: The variable 'e' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(1499,30,1499,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Card.cs(117,30,117,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\VehicleRfid_Offline.cs(95,30,95,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Product.cs(82,29,82,31): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Models\Product_Offline.cs(100,30,100,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleConfigManegement.cs(107,30,107,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(2881,30,2881,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleRepSync.cs(233,34,233,36): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleRepHistory.cs(112,29,112,30): warning CS0168: The variable 'e' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(3359,30,3359,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(3455,27,3455,39): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread.
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(3518,30,3518,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(2867,38,2867,40): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(2902,30,2902,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(3498,30,3498,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(3796,28,3796,39): warning CS0219: The variable 'imageBase64' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(3809,30,3809,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(3831,28,3831,39): warning CS0219: The variable 'imageBase64' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(3843,30,3843,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(3861,30,3861,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(3890,21,3890,35): warning CS0219: The variable 'minPixelOfChar' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(3891,21,3891,35): warning CS0219: The variable 'maxPixelOfChar' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(4160,30,4160,32): warning CS0168: The variable 'ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(4283,27,4283,39): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread.
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(4346,30,4346,32): warning CS0168: The variable 'Ex' is declared but never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(69,37,69,51): warning CS0169: The field 'frmGateHistory.downloadTimer2' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(51,21,51,32): warning CS0169: The field 'frmGateHistory.targetIndex' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\tvtcamera\VideoNew.cs(21,33,21,46): warning CS0169: The field 'VideoNew.m_CruisetInfo' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(63,22,63,40): warning CS0169: The field 'frmGateHistory.m_ulDownloadstream' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\tvtcamera\PlatformSDKHelperEx.cs(1835,14,1835,20): warning CS0169: The field 'Plat_PmsPassData.chGuid' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\tvtcamera\VideoNew.cs(20,34,20,46): warning CS0169: The field 'VideoNew.m_PresetInfo' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\frmLogin.cs(27,24,27,35): warning CS0169: The field 'frmLogin.threadToken' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(62,22,62,37): warning CS0169: The field 'frmGateHistory.m_nPlaybackhWnd' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(68,37,68,51): warning CS0169: The field 'frmGateHistory.downloadTimer1' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(57,42,57,58): warning CS0169: The field 'frmGateHistory.m_mapErrorString' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\tvtcamera\PlatformSDKHelperEx.cs(1705,14,1705,28): warning CS0169: The field 'Plat_CarInfo.chargeRuleGUID' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\tvtcamera\VideoNew.cs(23,43,23,49): warning CS0169: The field 'VideoNew.m_Main' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(67,37,67,50): warning CS0169: The field 'frmGateHistory.downloadTimer' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\tvtcamera\VideoNew.cs(22,30,22,39): warning CS0169: The field 'VideoNew.m_OsdInfo' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\tvtcamera\VideoNew.cs(25,43,25,50): warning CS0169: The field 'VideoNew.m_third' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(52,21,52,31): warning CS0169: The field 'frmGateHistory.m_picIndex' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\tvtcamera\CLocalData.cs(15,27,15,45): warning CS0649: Field 'CLocalData.faceAlarmNotifyNum' is never assigned to, and will always have its default value 0
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(77,37,77,50): warning CS0169: The field 'frmGateHistory.selectedAlbum' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\tvtcamera\VideoNew.cs(24,43,24,48): warning CS0169: The field 'VideoNew.m_sub' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(72,22,72,35): warning CS0169: The field 'frmGateHistory.m_selNodeGuid' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\tvtcamera\CLocalData.cs(24,36,24,44): warning CS0649: Field 'CLocalData.OSD_Info' is never assigned to, and will always have its default value
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(73,22,73,36): warning CS0169: The field 'frmGateHistory.m_selAISrvGuid' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(65,22,65,41): warning CS0169: The field 'frmGateHistory.m_ulDownloadstream2' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\tvtcamera\PlatformSDKHelperEx.cs(1473,24,1473,34): warning CS0169: The field 'TargetPropertyInfo.personType' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\tvtcamera\PlatformSDKHelperEx.cs(1684,14,1684,18): warning CS0169: The field 'Plat_CarInfo.guid' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(64,22,64,41): warning CS0169: The field 'frmGateHistory.m_ulDownloadstream1' is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(45,42,45,46): warning CS0414: The field 'frmGateHistory.facb' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(67,22,67,30): warning CS0414: The field 'frmScaleOffline.m_bTalk3' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(69,21,69,37): warning CS0414: The field 'frmScaleOffline.lVoiceComHandle3' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(57,21,57,37): warning CS0414: The field 'frmScaleOffline.lVoiceComHandle2' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(143,53,143,76): warning CS0414: The field 'frmScaleOffline.CameraLicensePlateUser1' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(143,83,143,110): warning CS0414: The field 'frmScaleOffline.CameraLicensePlatePassword1' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(49,21,49,37): warning CS0414: The field 'frmScale.lVoiceComHandle1' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(71,22,71,32): warning CS0414: The field 'frmScale.m_bRecord3' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(47,22,47,30): warning CS0414: The field 'frmScale.m_bTalk1' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(72,22,72,30): warning CS0414: The field 'frmScale.m_bTalk3' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(42,22,42,30): warning CS0414: The field 'frmScaleOffline.m_bTalk1' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(41,22,41,32): warning CS0414: The field 'frmScaleOffline.m_bRecord1' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(59,22,59,32): warning CS0414: The field 'frmScale.m_bRecord2' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(43,41,43,44): warning CS0414: The field 'frmGateHistory.fmc' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(74,21,74,37): warning CS0414: The field 'frmScale.lVoiceComHandle3' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(119,16,119,25): warning CS0414: The field 'frmScale.bufferkq1' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(46,22,46,32): warning CS0414: The field 'frmScale.m_bRecord1' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(53,24,53,32): warning CS0414: The field 'frmGateHistory.userName' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(76,22,76,44): warning CS0414: The field 'frmGateHistory.currentTargetPageIndex' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(59,22,59,34): warning CS0414: The field 'frmGateHistory.isSubscribed' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(44,21,44,37): warning CS0414: The field 'frmScaleOffline.lVoiceComHandle1' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(107,35,107,47): warning CS0414: The field 'frmScale._DeviceInfo3' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(44,38,44,41): warning CS0414: The field 'frmGateHistory.fdc' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(163,14,163,28): warning CS0414: The field 'frmScale.NhanDienBienSo' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(42,22,42,29): warning CS0414: The field 'frmGateHistory.isLogin' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(66,22,66,32): warning CS0414: The field 'frmScaleOffline.m_bRecord3' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(75,22,75,39): warning CS0414: The field 'frmGateHistory.hasNextPageTarget' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(60,22,60,30): warning CS0414: The field 'frmScale.m_bTalk2' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(46,41,46,47): warning CS0414: The field 'frmGateHistory.facbEx' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(54,22,54,32): warning CS0414: The field 'frmScaleOffline.m_bRecord2' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(143,24,143,46): warning CS0414: The field 'frmScaleOffline.CameraLicensePlateUrl1' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScale.cs(62,21,62,37): warning CS0414: The field 'frmScale.lVoiceComHandle2' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Gate\frmGateHistory.cs(108,22,108,39): warning CS0414: The field 'frmGateHistory.mqllConnectStatus' is assigned but its value is never used
+1>D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\Scale\frmScaleOffline.cs(55,22,55,30): warning CS0414: The field 'frmScaleOffline.m_bTalk2' is assigned but its value is never used
+1>C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\MSBuild\Current\Bin\Microsoft.Common.CurrentVersion.targets(3988,5): warning MSB3178: Assembly 'Lib_dlls\PlatformSDKByCSEx.dll' is incorrectly specified as a file.
+1>C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\MSBuild\Current\Bin\Microsoft.Common.CurrentVersion.targets(3988,5): warning MSB3178: Assembly 'Lib_dlls\Soyal_Lib.dll' is incorrectly specified as a file.
+1>  SGS -> D:\Application\Windows App\2023\SGS_V2\tvs_moda_winform\SGS\bin\x64\Debug\SGS.exe
+========== Build: 1 succeeded, 0 failed, 1 up-to-date, 0 skipped ==========

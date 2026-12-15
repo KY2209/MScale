@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SGS_SYSTEM>
+	<add key="Api" value="http://103.107.182.150:8013" />
+	<add key="Api1" value="https://localhost:5003" />
+	<add key="Gate" value="False" />
+	<add key="Scale" value="True" />
+	<add key="Monitor" value="False" />
+	<add key="SysR" value="True" />
+	<add key="SysA" value="iHlEhqyV9wacHCHfnqJjww==" />
+	<add key="SysP" value="3CHqq+zdwVbqinpPzJ8Q4A==" />
+	<add key="SysBill" value="GmRTMADglxZoEaT7Y/0anQ==" />
+	<add key="cloudMode" value="True" />
+	<add key="autoSync" value="True" />
+	<add key="KeySoft" value="2bYO/24/y3Euy1gfg3mz9R5wUfwKmuAXZ0nJQgDQhDrZhfcDXsqjniY6kl2crJGt4kFN29L7YinHzcO2TEcC8w==" />
+	<add key="PathUrl" value="C:\TVS_OFFLINE\Config\Images" />
+	<add key="Server" value=".\SQLEXPRESS" />
+	<add key="Uid" value="sa" />
+	<add key="Pwd" value="Trungnc@123" />
+	<add key="Database" value="SGSOFFLINE2026" />
+	<add key="ScaleOneTimes" value="True" />
+	<add key="ScaleTimeIn" value="True" />
+	<add key="ScaleWeightIn" value="True" />
+	<add key="ScaleTimeOut" value="True" />
+	<add key="ScaleWeightOut" value="True" />
+	<add key="ScaleWeightImpurity" value="False" />
+	<add key="ScaleTotalMoney" value="False" />
+	<add key="PathExcelOnline" value="" />
+	<add key="apiSyncExcelPath" value="http://103.69.193.162:8112" />
+	<add key="apiLPR" value="http://103.69.193.162:5025" />
+</SGS_SYSTEM>
