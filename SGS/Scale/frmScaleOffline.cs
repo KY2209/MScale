@@ -3102,7 +3102,7 @@ namespace SGS
             this.txtWeight.ReadOnly = true;
             this.txtWeight1.ReadOnly = true;
             this.txtWeight2.ReadOnly = true;
-            //this.txtPercentageOfImpurities.ReadOnly = true;
+            this.txtPercentageOfImpurities.ReadOnly = true;
 
             this.txtId.Text = "";
 
