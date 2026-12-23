@@ -58,8 +58,9 @@ namespace SGS.Models
         public float moneyDebt { get; set; }
         public string statusPayment { get; set; }
         public float weightImpurity { get; set; }
+        public int WeightImpurityPercent { get; set; }
         #endregion
-        
+
 
         #region method getScale
         public DataTable getScale_bak(int TypeId, string SearchKey, DateTime FromDay, DateTime Today, int CustomerId, string Vehicle, int StatusScale)
@@ -159,7 +160,12 @@ namespace SGS.Models
                 sqlCon.Open();
                 SqlCommand Cmd = sqlCon.CreateCommand();
 
-                Cmd.CommandText = "SELECT *, ABS(WeightIn - WeightOut) AS ProductNumberKg FROM tblScale WHERE IsActive = 1 AND CreateDay BETWEEN @objDate1 AND @objDate2 "
+                Cmd.CommandText = " SELECT *, ABS(WeightIn - WeightOut) AS ProductNumberKg, " +
+                                  " CASE " +
+                                  " WHEN ProductNumber = Exchange THEN 0" +
+                                  " ELSE Exchange" +
+                                  " END AS Exchange1 " +
+                                  " FROM tblScale WHERE IsActive = 1 AND CreateDay BETWEEN @objDate1 AND @objDate2 "
                                   + SQL_TypeId + SQL_CustomerId + SQL_SEARCHKEY + SQL_Vehicle + SQL_WeightCondition + " ORDER BY CreateDay DESC";
 
                 Cmd.Parameters.Add("TypeId", SqlDbType.Int).Value = TypeId;
@@ -367,6 +373,7 @@ namespace SGS.Models
             MoneyDiscount = @MoneyDiscount,
             MoneyDebt = @MoneyDebt,
             WeightImpurity = @WeightImpurity,
+            WeightImpurityPercent = @WeightImpurityPercent,
             CreateBy = @CreateBy,
             UpdateDay = getdate(),
             UpdateBy = @UpdateBy
@@ -418,6 +425,7 @@ namespace SGS.Models
                 Cmd.Parameters.Add("MoneyDiscount", SqlDbType.Float).Value = this.moneyDiscount;
                 Cmd.Parameters.Add("MoneyDebt", SqlDbType.Float).Value = this.moneyDebt;
                 Cmd.Parameters.Add("WeightImpurity", SqlDbType.Float).Value = this.weightImpurity;
+                Cmd.Parameters.Add("WeightImpurityPercent", SqlDbType.Int).Value = this.WeightImpurityPercent;
 
                 Cmd.Parameters.Add("CreateBy", SqlDbType.NVarChar).Value = this.createdBy;
                 Cmd.Parameters.Add("UpdateBy", SqlDbType.NVarChar).Value = this.createdBy;
@@ -443,6 +451,7 @@ namespace SGS.Models
                 sqlCon.Dispose();
             }
             return tmpValue;
+            
         }
         public int Update_BAK(ref string statusCode)
         {
@@ -599,6 +608,7 @@ namespace SGS.Models
                         MoneyDiscount = @MoneyDiscount, 
                         MoneyDebt = @MoneyDebt, 
                         WeightImpurity = @WeightImpurity,
+                        WeightImpurityPercent = @WeightImpurityPercent,
                         UpdateDay = GETDATE(), 
                         UpdateBy = @UpdateBy 
                     WHERE Id = @Id";
@@ -648,6 +658,7 @@ namespace SGS.Models
                 Cmd.Parameters.Add("MoneyDiscount", SqlDbType.Float).Value = scale.moneyDiscount;
                 Cmd.Parameters.Add("MoneyDebt", SqlDbType.Float).Value = scale.moneyDebt;
                 Cmd.Parameters.Add("WeightImpurity", SqlDbType.Float).Value = scale.weightImpurity;
+                Cmd.Parameters.Add("WeightImpurityPercent", SqlDbType.Float).Value = scale.WeightImpurityPercent;
 
                 Cmd.Parameters.Add("CreateBy", SqlDbType.NVarChar).Value = scale.createdBy;
                 Cmd.Parameters.Add("UpdateBy", SqlDbType.NVarChar).Value = scale.createdBy;
@@ -1338,5 +1349,62 @@ namespace SGS.Models
             return tmp_Token;
         }
         #endregion
+
+        public DataTable getCustomerByBSX(string Vehicle)
+        {
+            DataTable objTable = new DataTable();
+            SqlConnection sqlCon = new SqlConnection(Function_Offline.SQL_CON);
+            try
+            {
+                sqlCon.Open();
+                SqlCommand Cmd = sqlCon.CreateCommand();
+                Cmd.CommandText = "Select Top 1 A.CustomerId, isnull(B.Name,A.CustomerName) as CustomerName, isnull(B.Address,A.CustomerAddress) as CustomerAddress, isnull(B.Phone,CustomerPhone) as CustomerPhone, DriverName, C.Id as ProductId, C.Name As PName, C.priceInput ,  C.priceOutput, C.proportion " +
+                    " From tblScale A inner join tblCustomer B ON A.CustomerId = B.Id " +
+                    " Left Join tblProduct C ON A.ProductId = C.Id\r\nWhere REPLACE(REPLACE(A.Vehicle, ' ', ''), '-', '') = @Vehicle order by A.id desc";
+
+                Cmd.Parameters.Add("Vehicle", SqlDbType.NVarChar).Value = Vehicle.Trim().Replace(" ", "").Replace("-", "");
+                SqlDataAdapter da = new SqlDataAdapter();
+                da.SelectCommand = Cmd;
+                DataSet ds = new DataSet();
+                da.Fill(ds);
+                objTable = ds.Tables[0];
+            }
+            catch (Exception Ex)
+            {
+                return null;
+            }
+            finally
+            {
+                sqlCon.Close();
+                sqlCon.Dispose();
+            }
+            return objTable;
+        }
+        public DataTable getCus()
+        {
+            DataTable objTable = new DataTable();
+            SqlConnection sqlCon = new SqlConnection(Function_Offline.SQL_CON);
+            try
+            {
+                sqlCon.Open();
+                SqlCommand Cmd = sqlCon.CreateCommand();
+                Cmd.CommandText = "SELECT * FROM tblCustomer";
+                SqlDataAdapter da = new SqlDataAdapter();
+                da.SelectCommand = Cmd;
+                DataSet ds = new DataSet();
+                da.Fill(ds);
+                objTable = ds.Tables[0];
+            }
+            catch (Exception Ex)
+            {
+                return null;
+            }
+            finally
+            {
+                sqlCon.Close();
+                sqlCon.Dispose();
+            }
+            return objTable;
+        }
     }
 }

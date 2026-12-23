@@ -12,11 +12,11 @@ namespace SGS.Models
         public static string api = "", access_token = "", refreshToken = "";
         public static bool S_UseBarrrier = false, S_UseCamera = false, S_UseCard = false, S_UseSensor = false, S_UseLamp = false, S_UseSpeak = false, PrintNoControl = false, PrintNotView = false;
         public static string Scale_Type = "";
-        public static bool cloudMode = true, ScaleOneTimes = false;
+        public static bool cloudMode = true, ScaleOneTimes = false, UseImpurity = false, RecommendAuto = false;
         
         //admin/tvsadmin
 
-        public static string companyCode = "", companyName = "", address = "", phone = "", email = "", note = "";
+        public static string companyCode = "", companyName = "", address = "", phone = "", email = "", note = "", configVal = "0";
         public static int companyId = 0;
         public static short ScaleBillType = 0, NumCopies = 1;
 

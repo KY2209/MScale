@@ -32,13 +32,13 @@ namespace SGS
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmMain));
             this.splitContainer1 = new System.Windows.Forms.SplitContainer();
+            this.btnSystem = new System.Windows.Forms.Button();
+            this.lblLogo = new System.Windows.Forms.Label();
             this.btnClose = new System.Windows.Forms.Button();
             this.btnMax = new System.Windows.Forms.Button();
             this.btnMin = new System.Windows.Forms.Button();
             this.btnScale = new System.Windows.Forms.Button();
             this.btnDir = new System.Windows.Forms.Button();
-            this.btnSystem = new System.Windows.Forms.Button();
-            this.lblLogo = new System.Windows.Forms.Label();
             this.notifyIcon1 = new System.Windows.Forms.NotifyIcon(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).BeginInit();
             this.splitContainer1.Panel1.SuspendLayout();
@@ -68,6 +68,38 @@ namespace SGS
             this.splitContainer1.SplitterDistance = 36;
             this.splitContainer1.SplitterWidth = 1;
             this.splitContainer1.TabIndex = 0;
+            // 
+            // btnSystem
+            // 
+            this.btnSystem.BackColor = System.Drawing.Color.Indigo;
+            this.btnSystem.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnSystem.FlatAppearance.BorderSize = 0;
+            this.btnSystem.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSystem.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold);
+            this.btnSystem.ForeColor = System.Drawing.Color.White;
+            this.btnSystem.Location = new System.Drawing.Point(181, 0);
+            this.btnSystem.Name = "btnSystem";
+            this.btnSystem.Size = new System.Drawing.Size(120, 35);
+            this.btnSystem.TabIndex = 1;
+            this.btnSystem.Text = "Hệ thống";
+            this.btnSystem.UseVisualStyleBackColor = false;
+            this.btnSystem.Click += new System.EventHandler(this.btnSystem_Click);
+            // 
+            // lblLogo
+            // 
+            this.lblLogo.BackColor = System.Drawing.Color.Indigo;
+            this.lblLogo.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lblLogo.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.lblLogo.Font = new System.Drawing.Font("Arial", 14F, System.Drawing.FontStyle.Bold);
+            this.lblLogo.ForeColor = System.Drawing.Color.White;
+            this.lblLogo.Image = ((System.Drawing.Image)(resources.GetObject("lblLogo.Image")));
+            this.lblLogo.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblLogo.Location = new System.Drawing.Point(3, 1);
+            this.lblLogo.Name = "lblLogo";
+            this.lblLogo.Size = new System.Drawing.Size(138, 35);
+            this.lblLogo.TabIndex = 0;
+            this.lblLogo.Text = "mScale";
+            this.lblLogo.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // btnClose
             // 
@@ -152,38 +184,6 @@ namespace SGS
             this.btnDir.UseVisualStyleBackColor = false;
             this.btnDir.Click += new System.EventHandler(this.btnDir_Click);
             // 
-            // btnSystem
-            // 
-            this.btnSystem.BackColor = System.Drawing.Color.Indigo;
-            this.btnSystem.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnSystem.FlatAppearance.BorderSize = 0;
-            this.btnSystem.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnSystem.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold);
-            this.btnSystem.ForeColor = System.Drawing.Color.White;
-            this.btnSystem.Location = new System.Drawing.Point(181, 0);
-            this.btnSystem.Name = "btnSystem";
-            this.btnSystem.Size = new System.Drawing.Size(120, 35);
-            this.btnSystem.TabIndex = 1;
-            this.btnSystem.Text = "Hệ thống";
-            this.btnSystem.UseVisualStyleBackColor = false;
-            this.btnSystem.Click += new System.EventHandler(this.btnSystem_Click);
-            // 
-            // lblLogo
-            // 
-            this.lblLogo.BackColor = System.Drawing.Color.Indigo;
-            this.lblLogo.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lblLogo.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.lblLogo.Font = new System.Drawing.Font("Arial", 14F, System.Drawing.FontStyle.Bold);
-            this.lblLogo.ForeColor = System.Drawing.Color.White;
-            this.lblLogo.Image = ((System.Drawing.Image)(resources.GetObject("lblLogo.Image")));
-            this.lblLogo.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblLogo.Location = new System.Drawing.Point(3, 1);
-            this.lblLogo.Name = "lblLogo";
-            this.lblLogo.Size = new System.Drawing.Size(138, 35);
-            this.lblLogo.TabIndex = 0;
-            this.lblLogo.Text = "mScale";
-            this.lblLogo.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
             // notifyIcon1
             // 
             this.notifyIcon1.BalloonTipIcon = System.Windows.Forms.ToolTipIcon.Info;
@@ -205,6 +205,7 @@ namespace SGS
             this.StartPosition = System.Windows.Forms.FormStartPosition.Manual;
             this.Text = "Smart gate and scale";
             this.Load += new System.EventHandler(this.frmMain_Load);
+            this.Shown += new System.EventHandler(this.frmMain_Shown);
             this.Resize += new System.EventHandler(this.frmMain_Resize);
             this.splitContainer1.Panel1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).EndInit();

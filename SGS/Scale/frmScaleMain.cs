@@ -228,6 +228,27 @@ namespace SGS
             {
 
             }
+
+            try
+            {
+                Common.UseImpurity = bool.Parse(this.objConfigXMLSystem.GetKey("UseImpurity"));
+            }
+            catch
+            {
+
+            }
+
+            try
+            {
+                Common.RecommendAuto = bool.Parse(this.objConfigXMLSystem.GetKey("RecommendAuto"));
+            }
+            catch
+            {
+
+            }
+
+            
+
             if (Common.userName.Contains("_can"))
             {
                 //this.btnScaleRepHistory.Visible = false;

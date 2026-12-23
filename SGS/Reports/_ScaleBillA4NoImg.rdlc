@@ -1084,7 +1084,7 @@
                       <FontFamily>times New Roman</FontFamily>
                       <FontSize>12pt</FontSize>
                       <FontWeight>Bold</FontWeight>
-                      <Format>#,##0.00;(#,##0.00);"-"</Format>
+                      <Format>#,0.00;(#,0.00)</Format>
                     </Style>
                   </TextRun>
                 </TextRuns>
@@ -1805,6 +1805,8 @@
     </ReportParameter>
     <ReportParameter Name="Exchange">
       <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
       <Prompt>ReportParameter1</Prompt>
     </ReportParameter>
     <ReportParameter Name="TyTrong">

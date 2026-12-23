@@ -300,6 +300,18 @@ namespace SGS
                 this.dgvScale.Columns["dgvScaleWeightOut"].Visible = Common.ScaleWeightOut;
                 this.dgvScale.Columns["dgvScaleWeightImpurity"].Visible = Common.ScaleWeightImpurity;
                 this.dgvScale.Columns["dgvScaleTotalMoney"].Visible = Common.ScaleTotalMoney;
+
+
+                if (Common.UseImpurity)
+                {
+                    this.dgvScale.Columns["dgvScaleProductNumber"].DefaultCellStyle.Format = "N" + Common.configVal;
+                }
+                else
+                {
+                    this.dgvScale.Columns["dgvScaleProductNumber"].DefaultCellStyle.Format = "N0";
+                }
+
+                if (!Common.RecommendAuto) chkAutoProduct.Visible = false;
             }
             catch (Exception ex)
             {
@@ -307,7 +319,7 @@ namespace SGS
                 LogCommon.LogFileUtil.Write("Lỗi nạp cấu hình hiển thị lưới: " + ex.Message);
             }
             #endregion
-             
+
         }
         private void SetAutoSyncState(bool isRunning)
         {
@@ -1505,6 +1517,7 @@ namespace SGS
 
             this.lblMsg.Text = "Đang cân, vui lòng đợi ...";
             this.lblMsg.Refresh();
+            this.btnScale1.Enabled = false;
 
             this.scaleId = 0;
 
@@ -1581,6 +1594,7 @@ namespace SGS
             else
             {
                 MessageBox.Show("Quá trình cân thất bại, vui lòng kiểm tra các điều kiện cân!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                this.btnScaleCancel.Enabled = true;
             }
         }
         #endregion
@@ -1843,6 +1857,7 @@ namespace SGS
 
             this.lblMsg.Text = "Đang cân, vui lòng đợi ...";
             this.lblMsg.Refresh();
+            this.btnScale2.Enabled = false;
 
             float weight1 = 0; float.TryParse(this.txtWeight1.Text, out weight1);
             float weight2 = 0; float.TryParse(this.txtWeight2.Text, out weight2);
@@ -1869,6 +1884,7 @@ namespace SGS
             float weightImpurity = 0;
             try
             {
+                objScale.WeightImpurityPercent = int.Parse(this.txtPercentageOfImpurities.Text);
                 weightImpurity = objScale.productNumber * float.Parse(this.txtPercentageOfImpurities.Text) / 100;
             }
             catch
@@ -1934,6 +1950,7 @@ namespace SGS
                 }
                 bool synced = await _syncClient.SyncScaleAsync(_scaleId);
             }
+            else { this.btnScaleCancel.Enabled = true; }
         }
         #endregion
 
@@ -2002,11 +2019,31 @@ namespace SGS
             objfrmReportsView.TrongLuongCanLan2 = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightOut"].Value.ToString()));
             var test = double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleExchange"].Value.ToString());
             //    objfrmReportsView.KhoiLuongHang = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleExchange"].Value.ToString()));
-            objfrmReportsView.KhoiLuongHang = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductNumber"].Value?.ToString()));
+            
             objfrmReportsView.Exchange = string.Format("{0:#,##0.00}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleExchange"].Value?.ToString()));
             objfrmReportsView.Proportion = this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProportion"].Value.ToString();
             // objfrmReportsView.KhoiLuongHang = string.Format("{0:#.###}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleExchange"].Value.ToString()));
-            objfrmReportsView.TapChat = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightImpurity"].Value.ToString()));
+
+            try
+            {
+                if (Common.UseImpurity)
+                {
+                    objfrmReportsView.KhoiLuongHang = string.Format("{0:#,##0.00}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductNumber"].Value?.ToString()));
+                    objfrmReportsView.TapChat = string.Format("{0:#,##0.00}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightImpurity"].Value.ToString()));
+                }
+                else
+                {
+                    objfrmReportsView.KhoiLuongHang = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductNumber"].Value?.ToString()));
+                    objfrmReportsView.TapChat = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightImpurity"].Value.ToString()));
+                }
+            }
+            catch
+            {
+                objfrmReportsView.KhoiLuongHang = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductNumber"].Value?.ToString()));
+                objfrmReportsView.TapChat = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightImpurity"].Value.ToString()));
+            }
+            
+            
             objfrmReportsView.DonGia = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductPrice"].Value.ToString()));
             objfrmReportsView.ThanhTien = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductMoney"].Value.ToString()));  //dgvScaleProductMoney
             objfrmReportsView.NgayCan = DateTime.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleCreatedOn"].Value.ToString()).ToString("dd/MM/yyyy");
@@ -2118,6 +2155,7 @@ namespace SGS
 
             }
             this.setDataToVehicleCollection();
+            this.LoadCustomer();
         }
         #endregion
 
@@ -2332,6 +2370,8 @@ namespace SGS
             this.txtWeight2.Text = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightOut"].Value.ToString()));
             this.txtWeight.Text = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductNumber"].Value.ToString()));
 
+            
+
             #region Lấy khối lượng mặc định đối với trường hợp cân dịch vụ
             if (this.cbbType.SelectedIndex == 2 && this.txtWeight2.Text == "0")
             {
@@ -2399,6 +2439,13 @@ namespace SGS
 
             this.txtPrice.Text = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductPrice"].Value.ToString()));
             this.txtProportion.Text = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProportion"].Value.ToString()));
+
+            if (!string.IsNullOrEmpty(this.dgvScale.Rows[this.currIndex].Cells[clmWeightImpurityPercent.Name].Value.ToString()))
+            {
+                this.txtPercentageOfImpurities.Text = this.dgvScale.Rows[this.currIndex].Cells[clmWeightImpurityPercent.Name].Value.ToString();
+            }
+
+            this.txtImpurities.Text = string.Format("{0:#,##0.0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightImpurity"].Value.ToString()));
 
             try
             {
@@ -2813,9 +2860,27 @@ namespace SGS
 
             float weight1 = 0; float.TryParse(this.txtWeight1.Text, out weight1);
             float weight2 = 0; float.TryParse(this.txtWeight2.Text, out weight2);
-            
+            float productNumber = weight2 < 0.01f ? 0 : Math.Abs(weight1 - weight2);
+
+
             var proportion = 1; int.TryParse(this.txtProportion.Text.Replace(",", "").Replace(".", ""), out proportion);
-           
+
+            float weightImpurity = 0;
+            int WeightImpurityPercent = 0;
+            try
+            {
+                WeightImpurityPercent = int.Parse(this.txtPercentageOfImpurities.Text);
+                weightImpurity = productNumber * float.Parse(this.txtPercentageOfImpurities.Text) / 100;
+            }
+            catch
+            {
+                weightImpurity = 0;
+                MessageBox.Show("Khối lượng tạp chất không hợp lệ!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                this.txtPercentageOfImpurities.Focus();
+                return;
+            }
+
+
             var scaleUpdate = new SGS.Models.Scale_Offline
             {
                 id = int.Parse(this.txtId.Text),
@@ -2825,7 +2890,7 @@ namespace SGS
                 customerPhone = this.customerPhone,
                 productId = this.productId,
                 productName = this.txtProductName.Text,
-                productNumber = weight2 < 0.01f ? 0 : Math.Abs(weight1 - weight2),
+                productNumber = productNumber - weightImpurity,
                 productPrice = float.Parse(this.txtPrice.Text),
                 // Sua 2 loi: (1) lay objScale.productNumber (gia tri cu) thay vi khoi luong vua tinh,
                 // (2) weight2 < 1 coi nhu chua can nen hang duoi 1 kg bi mat tien.
@@ -2837,13 +2902,15 @@ namespace SGS
                 timeOut =  DateTime.Now,
                 weightOut = weight2,
                 proportion = proportion,
-                exchange = weight2 < 1 ? 0 : TinhKhoiLuongQuyDoi(weight1, weight2, proportion, 0),
+                exchange = weight2 < 1 ? 0 : TinhKhoiLuongQuyDoi(weight1, weight2, proportion, weightImpurity),
                // productMoney = weight2 < 0.01f ? 0 : exchange * float.Parse(this.txtPrice.Text),
                 note = "Cập nhật cân lúc " + DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss"),
                 typeId = this.cbbType.SelectedIndex,
                 topSeal = this.txtTopSeal.Text,
                 createdOn = this.timeIn,
-                createdBy = Common.userName
+                createdBy = Common.userName,
+                weightImpurity = weightImpurity,
+                WeightImpurityPercent = WeightImpurityPercent
             };
             scaleUpdate.productMoney = weight2 < 0.01f ? 0 : scaleUpdate.exchange * float.Parse(this.txtPrice.Text);
             scaleUpdate.totalMoney = weight2 < 0.01f ? 0 : scaleUpdate.exchange * float.Parse(this.txtPrice.Text);
@@ -3069,6 +3136,7 @@ namespace SGS
                         }
                     }
                 }
+                this.LoadCustomer();
             }
             else if (e.KeyCode == Keys.Enter)
             {
@@ -3249,6 +3317,7 @@ namespace SGS
                 this.txtVehicle.Text = $"{result.Text}";
 
                 this.AddVehicleAuto();
+                this.LoadCustomer();
             }
             else
             {
@@ -3282,6 +3351,7 @@ namespace SGS
                 this.txtVehicle.Text = $"{result.Text}";
 
                 this.AddVehicleAuto();
+                this.LoadCustomer();
             }
             else
             {
@@ -3696,7 +3766,7 @@ namespace SGS
                 decimals = Math.Max(0, Math.Min(28, parsedDecimals));
             }
 
-            decimal rawValue = ((Math.Abs((decimal)weight1 - (decimal)weight2)) / (decimal)proportion) - (decimal)weightImpurity;
+            decimal rawValue = ((Math.Abs((decimal)weight1 - (decimal)weight2) - (decimal)weightImpurity ) / (decimal)proportion) ;
             decimal rounded = Math.Round(rawValue, decimals, MidpointRounding.AwayFromZero);
 
             return (float)rounded;
@@ -3750,6 +3820,104 @@ namespace SGS
                 }
             }
             catch { }
+        }
+
+        private void AddCustomerAuto()
+        {
+            bool findItem = false;
+            for (int i = 0; i < this.objTableCustomer.Rows.Count; i++)
+            {
+                if (this.objTableCustomer.Rows[i]["name"].ToString().Trim().ToUpper() == this.txtCustomerName.Text.Trim().ToUpper() || this.objTableCustomer.Rows[i]["code"].ToString().Trim().ToUpper() == this.txtCustomerName.Text.Trim().ToUpper())
+                {
+                    findItem = true;
+                    this.customerId = int.Parse(this.objTableCustomer.Rows[i]["id"].ToString().Trim());
+                    this.CustomerName = this.objTableCustomer.Rows[i]["name"].ToString().Trim();
+                    this.customerAddress = this.objTableCustomer.Rows[i]["address"].ToString().Trim();
+                    this.customerPhone = this.objTableCustomer.Rows[i]["phone"].ToString().Trim();
+                    this.txtCustomerName.Text = this.objTableCustomer.Rows[i]["name"].ToString().Trim();
+                    this.txtCustomerAddress.Text = this.objTableCustomer.Rows[i]["address"].ToString().Trim();
+                    this.txtPhone.Text = this.objTableCustomer.Rows[i]["phone"].ToString().Trim();
+                    this.txtVehicle.Focus();
+                    break;
+                }
+            }
+            if (!findItem)
+            {
+                this.AddCustomer();
+                for (int i = 0; i < this.objTableCustomer.Rows.Count; i++)
+                {
+                    if (this.objTableCustomer.Rows[i]["name"].ToString().Trim().ToUpper() == this.txtCustomerName.Text.Trim().ToUpper() || this.objTableCustomer.Rows[i]["code"].ToString().Trim().ToUpper() == this.txtCustomerName.Text.Trim().ToUpper())
+                    {
+                        this.customerId = int.Parse(this.objTableCustomer.Rows[i]["id"].ToString().Trim());
+                        this.CustomerName = this.objTableCustomer.Rows[i]["name"].ToString().Trim();
+                        this.customerAddress = this.objTableCustomer.Rows[i]["address"].ToString().Trim();
+                        this.customerPhone = this.objTableCustomer.Rows[i]["phone"].ToString().Trim();
+                    }
+                }
+                this.txtVehicle.Focus();
+            }
+        }
+
+        private void LoadCustomer()
+        {
+            if (!Common.RecommendAuto) return;
+            try
+            {
+                var objCustomer = this.objScale.getCustomerByBSX(this.txtVehicle.Text);
+
+                if (objCustomer.Rows.Count > 0)
+                {
+                    this.customerId = int.Parse(objCustomer.Rows[0]["CustomerId"].ToString());
+                    this.txtCustomerName.Text = objCustomer.Rows[0]["CustomerName"].ToString();
+                    this.txtCustomerAddress.Text = objCustomer.Rows[0]["CustomerAddress"].ToString();
+                    this.txtPhone.Text = objCustomer.Rows[0]["CustomerPhone"].ToString();
+                    this.txtDriverName.Text = objCustomer.Rows[0]["DriverName"].ToString();
+                    this.CustomerName = this.txtCustomerName.Text;
+                    this.customerAddress = this.txtCustomerAddress.Text;
+                    this.customerPhone = this.txtPhone.Text;
+                    this.AddVehicleAuto();
+                }
+                else
+                {
+                    this.AddVehicleAuto();
+                }
+
+                // Load thông tin hàng hóa
+
+                if (chkAutoProduct.Checked)
+                {
+                    try
+                    {
+                        this.productId = int.Parse(objCustomer.Rows[0]["ProductId"].ToString());
+                        this.productName = objCustomer.Rows[0]["PName"].ToString();
+                        this.txtProductName.Text = objCustomer.Rows[0]["PName"].ToString();
+                        if (this.cbbType.SelectedIndex == 0)
+                        {
+                            this.productPrice = float.Parse(objCustomer.Rows[0]["priceInput"].ToString());
+                        }
+                        else if (this.cbbType.SelectedIndex == 1)
+                        {
+                            this.productPrice = float.Parse(objCustomer.Rows[0]["priceOutput"].ToString());
+                        }
+                        else
+                        {
+                            this.productPrice = 0;
+                        }
+                        this.proportion = float.Parse(objCustomer.Rows[0]["proportion"].ToString());
+                        this.txtPrice.Text = string.Format("{0:#,##0}", double.Parse(this.productPrice.ToString()));
+                        this.txtProportion.Text = string.Format("{0:#,##0}", double.Parse(this.proportion.ToString()));
+                    }
+                    catch
+                    {
+                        this.productId = 0;
+                    }
+                }
+
+            }
+            catch (Exception ex)
+            {
+
+            }
         }
     }
 }

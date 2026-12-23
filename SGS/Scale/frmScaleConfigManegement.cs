@@ -42,6 +42,9 @@ namespace SGS.Scale
                 this.ckbPrintNoControl.Checked = bool.Parse(this.objConfigXML.GetKey("PrintNoControl"));
 
                 this.ckbScaleOneTimes.Checked = bool.Parse(this.objConfigXMLSystem.GetKey("ScaleOneTimes"));
+                this.cbkImpurity.Checked = bool.Parse(this.objConfigXMLSystem.GetKey("UseImpurity"));
+
+                this.ckbRecommend.Checked = bool.Parse(this.objConfigXMLSystem.GetKey("RecommendAuto")); 
             }
             catch
             {
@@ -67,6 +70,12 @@ namespace SGS.Scale
                 objConfigXML.UpdateKey("TypeScale", this.cbbType.SelectedIndex.ToString());
                 objConfigXMLSystem.UpdateKey("ScaleOneTimes", this.ckbScaleOneTimes.Checked.ToString());
                 Common.ScaleOneTimes = bool.Parse(this.objConfigXMLSystem.GetKey("ScaleOneTimes"));
+
+                objConfigXMLSystem.UpdateKey("UseImpurity", this.cbkImpurity.Checked.ToString());
+                Common.UseImpurity = bool.Parse(this.objConfigXMLSystem.GetKey("UseImpurity"));
+
+                objConfigXMLSystem.UpdateKey("RecommendAuto", this.ckbRecommend.Checked.ToString());
+                Common.RecommendAuto = bool.Parse(this.objConfigXMLSystem.GetKey("RecommendAuto"));
 
                 MessageBox.Show("Cập nhật thông tin thành công!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }

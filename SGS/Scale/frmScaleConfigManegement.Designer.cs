@@ -30,6 +30,7 @@ namespace SGS.Scale
         private void InitializeComponent()
         {
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.cbkImpurity = new System.Windows.Forms.CheckBox();
             this.ckbScaleOneTimes = new System.Windows.Forms.CheckBox();
             this.cbbType = new System.Windows.Forms.ComboBox();
             this.label3 = new System.Windows.Forms.Label();
@@ -49,6 +50,7 @@ namespace SGS.Scale
             this.label1 = new System.Windows.Forms.Label();
             this.cbbScaleBillType = new System.Windows.Forms.ComboBox();
             this.btnSaveBill = new System.Windows.Forms.Button();
+            this.ckbRecommend = new System.Windows.Forms.CheckBox();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
             this.groupBox3.SuspendLayout();
@@ -59,6 +61,8 @@ namespace SGS.Scale
             // 
             this.groupBox1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.groupBox1.Controls.Add(this.ckbRecommend);
+            this.groupBox1.Controls.Add(this.cbkImpurity);
             this.groupBox1.Controls.Add(this.ckbScaleOneTimes);
             this.groupBox1.Controls.Add(this.cbbType);
             this.groupBox1.Controls.Add(this.label3);
@@ -69,16 +73,27 @@ namespace SGS.Scale
             this.groupBox1.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.groupBox1.Location = new System.Drawing.Point(2, 4);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(992, 90);
+            this.groupBox1.Size = new System.Drawing.Size(992, 111);
             this.groupBox1.TabIndex = 1;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Cấu hình chế độ cân/ thanh toán/ công nợ";
+            // 
+            // cbkImpurity
+            // 
+            this.cbkImpurity.AutoSize = true;
+            this.cbkImpurity.Font = new System.Drawing.Font("Arial", 9F);
+            this.cbkImpurity.Location = new System.Drawing.Point(481, 23);
+            this.cbkImpurity.Name = "cbkImpurity";
+            this.cbkImpurity.Size = new System.Drawing.Size(88, 19);
+            this.cbkImpurity.TabIndex = 20;
+            this.cbkImpurity.Text = "Có tạp chất";
+            this.cbkImpurity.UseVisualStyleBackColor = true;
             // 
             // ckbScaleOneTimes
             // 
             this.ckbScaleOneTimes.AutoSize = true;
             this.ckbScaleOneTimes.Font = new System.Drawing.Font("Arial", 9F);
-            this.ckbScaleOneTimes.Location = new System.Drawing.Point(630, 56);
+            this.ckbScaleOneTimes.Location = new System.Drawing.Point(630, 49);
             this.ckbScaleOneTimes.Name = "ckbScaleOneTimes";
             this.ckbScaleOneTimes.Size = new System.Drawing.Size(260, 19);
             this.ckbScaleOneTimes.TabIndex = 19;
@@ -98,7 +113,7 @@ namespace SGS.Scale
             "Dịch vụ",
             "Trung chuyển",
             "Khác"});
-            this.cbbType.Location = new System.Drawing.Point(332, 53);
+            this.cbbType.Location = new System.Drawing.Point(195, 53);
             this.cbbType.Name = "cbbType";
             this.cbbType.Size = new System.Drawing.Size(211, 24);
             this.cbbType.TabIndex = 18;
@@ -128,7 +143,7 @@ namespace SGS.Scale
             // 
             this.ckbUserScaleChange.AutoSize = true;
             this.ckbUserScaleChange.Font = new System.Drawing.Font("Arial", 9F);
-            this.ckbUserScaleChange.Location = new System.Drawing.Point(332, 23);
+            this.ckbUserScaleChange.Location = new System.Drawing.Point(270, 23);
             this.ckbUserScaleChange.Name = "ckbUserScaleChange";
             this.ckbUserScaleChange.Size = new System.Drawing.Size(168, 19);
             this.ckbUserScaleChange.TabIndex = 15;
@@ -167,7 +182,7 @@ namespace SGS.Scale
             this.groupBox2.Controls.Add(this.ckbSendNotifiWhenScaleComplete);
             this.groupBox2.Controls.Add(this.btnSaveToMobileApp);
             this.groupBox2.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox2.Location = new System.Drawing.Point(2, 98);
+            this.groupBox2.Location = new System.Drawing.Point(2, 121);
             this.groupBox2.Name = "groupBox2";
             this.groupBox2.Size = new System.Drawing.Size(992, 60);
             this.groupBox2.TabIndex = 17;
@@ -221,7 +236,7 @@ namespace SGS.Scale
             this.groupBox3.Controls.Add(this.cbbScaleBillType);
             this.groupBox3.Controls.Add(this.btnSaveBill);
             this.groupBox3.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox3.Location = new System.Drawing.Point(2, 164);
+            this.groupBox3.Location = new System.Drawing.Point(2, 187);
             this.groupBox3.Name = "groupBox3";
             this.groupBox3.Size = new System.Drawing.Size(992, 60);
             this.groupBox3.TabIndex = 18;
@@ -322,6 +337,17 @@ namespace SGS.Scale
             this.btnSaveBill.UseVisualStyleBackColor = true;
             this.btnSaveBill.Click += new System.EventHandler(this.btnSaveBill_Click);
             // 
+            // ckbRecommend
+            // 
+            this.ckbRecommend.AutoSize = true;
+            this.ckbRecommend.Font = new System.Drawing.Font("Arial", 9F);
+            this.ckbRecommend.Location = new System.Drawing.Point(630, 75);
+            this.ckbRecommend.Name = "ckbRecommend";
+            this.ckbRecommend.Size = new System.Drawing.Size(280, 19);
+            this.ckbRecommend.TabIndex = 21;
+            this.ckbRecommend.Text = "Gợi ý thông tin khách hàng khi chọn lại biển số";
+            this.ckbRecommend.UseVisualStyleBackColor = true;
+            // 
             // frmScaleConfigManegement
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
@@ -373,5 +399,7 @@ namespace SGS.Scale
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.CheckBox ckbPrintNoControl;
         private System.Windows.Forms.CheckBox ckbScaleOneTimes;
+        private System.Windows.Forms.CheckBox cbkImpurity;
+        private System.Windows.Forms.CheckBox ckbRecommend;
     }
 }

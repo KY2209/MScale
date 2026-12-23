@@ -19,6 +19,7 @@ namespace SGS
         public bool M_Gate = false, M_Scale = false, M_Monitor = false;
         private ConfigXMLSystem objConfigXMLSystem = new ConfigXMLSystem();
         private Company objCompany = new Company();
+        private ConfigXML objConfigXML = new ConfigXML();
         #endregion
 
         #region method frmMain
@@ -80,7 +81,8 @@ namespace SGS
                 }
             }
 
-      
+            Common.configVal = this.objConfigXML?.GetKey("lamtronm3");
+
         }
         #endregion
 
@@ -269,8 +271,16 @@ namespace SGS
         {
             if (MessageBox.Show("Bạn có chắc chắn muốn thoát khỏi ứng dụng không?","Xác nhận", MessageBoxButtons.YesNo,MessageBoxIcon.Question) == DialogResult.Yes)
             {
+                DatabaseBackupHelper backup = new DatabaseBackupHelper();
+                backup.BackupDatabaseWithUI();
                 Application.Exit();
             }    
+        }
+
+        private void frmMain_Shown(object sender, EventArgs e)
+        {
+            DatabaseBackupHelper backup = new DatabaseBackupHelper();
+            backup.BackupDatabaseWithUI();
         }
         #endregion
 

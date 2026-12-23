@@ -614,6 +614,9 @@ namespace SGS
                 objFrmMain.Show();
                 objAccount_Offline.checkDatabaseField("SyncStatus");
                 objAccount_Offline.checkDatabaseField("ServerScaleId");
+                objAccount_Offline.checkDatabaseField("WeightImpurityPercent");
+                objAccount_Offline.ALTERTABLE("WeightImpurity");
+                objAccount_Offline.ALTERTABLE("ProductNumber");
                 this.timerSync.Interval = 1000 * 60 * 3;
                 this.timerSync.Enabled = true;
                 this.timerSync.Start();

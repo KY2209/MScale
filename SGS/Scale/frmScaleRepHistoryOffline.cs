@@ -32,6 +32,14 @@ namespace SGS.Scale
         private void frmScaleRepHistoryOffline_Load(object sender, EventArgs e)
         {
             this.cbbTypeIdSearch.SelectedIndex = 5;
+            if (Common.UseImpurity)
+            {
+                this.dgvScale.Columns["productNumberKg"].DefaultCellStyle.Format = "N" + Common.configVal;
+            }
+            else
+            {
+                this.dgvScale.Columns["productNumberKg"].DefaultCellStyle.Format = "N0";
+            }
             this.dtpFrom.Value = new DateTime(DateTime.Now.Year, DateTime.Now.Month, DateTime.Now.Day,0,0,0);
             this.dtpTo.Value = new DateTime(DateTime.Now.Year, DateTime.Now.Month, DateTime.Now.Day, 23, 59, 59);
             this.setDataToCustomerCollection();
@@ -361,6 +369,7 @@ namespace SGS.Scale
             //    objfrmReportsView.KhoiLuongHang = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleExchange"].Value.ToString()));
             objfrmReportsView.KhoiLuongHang = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductNumber"].Value?.ToString()));
             objfrmReportsView.Exchange = string.Format("{0:#,##0.00}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleExchange"].Value?.ToString()));
+            MessageBox.Show(objfrmReportsView.Exchange);
             objfrmReportsView.Proportion = this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProportion"].Value.ToString();
             // objfrmReportsView.KhoiLuongHang = string.Format("{0:#.###}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleExchange"].Value.ToString()));
             objfrmReportsView.TapChat = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightImpurity"].Value.ToString()));

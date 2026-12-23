@@ -42,6 +42,7 @@ namespace SGS
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle9 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle10 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle11 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle12 = new System.Windows.Forms.DataGridViewCellStyle();
             this.grbBillScale = new System.Windows.Forms.GroupBox();
             this.btnAddVehicle = new System.Windows.Forms.Button();
             this.btnAddItems2 = new System.Windows.Forms.Button();
@@ -96,41 +97,6 @@ namespace SGS
             this.cameraPreview2 = new System.Windows.Forms.PictureBox();
             this.grpScale = new System.Windows.Forms.GroupBox();
             this.dgvScale = new System.Windows.Forms.DataGridView();
-            this.dgvScaleCreatedOn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleIndexInDay = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleVehicle = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleProductName = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleTimeIn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleWeightIn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleTimeOut = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleWeightOut = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleWeightImpurity = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleProductNumber = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleExchange = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleId = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleCode = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleCustomerId = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleCustomerName = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleCustomerAddress = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleCustomerPhone = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleProductId = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleProductPrice = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleProductMoney = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleDriverName = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleProportion = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleNote = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleTypeId = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleTopSeal = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleModifiedOn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleCreatedBy = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleModifiedBy = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleIsActive = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleCompanyId = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleTotalMoney = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScalemoneyPayment = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScalemoneyDiscount = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScalemoneyDebt = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScalestatusPayment = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.ctmScale = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.ctmScaleUpdate = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
@@ -177,6 +143,43 @@ namespace SGS
             this.lblMsg = new System.Windows.Forms.Label();
             this.txtLogTest = new System.Windows.Forms.TextBox();
             this.closeGlyphButton1 = new SGS.CloseGlyphButton();
+            this.dgvScaleCreatedOn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleIndexInDay = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleVehicle = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleProductName = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleTimeIn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleWeightIn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleTimeOut = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleWeightOut = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleWeightImpurity = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleProductNumber = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleExchange = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleId = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleCode = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleCustomerId = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleCustomerName = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleCustomerAddress = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleCustomerPhone = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleProductId = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleProductPrice = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleProductMoney = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleDriverName = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleProportion = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleNote = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleTypeId = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleTopSeal = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleModifiedOn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleCreatedBy = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleModifiedBy = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleIsActive = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleCompanyId = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleTotalMoney = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScalemoneyPayment = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScalemoneyDiscount = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScalemoneyDebt = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScalestatusPayment = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.clmWeightImpurityPercent = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.chkAutoProduct = new System.Windows.Forms.CheckBox();
             this.grbBillScale.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.cameraPreview1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.cameraPreview2)).BeginInit();
@@ -199,6 +202,7 @@ namespace SGS
             // 
             this.grbBillScale.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.grbBillScale.Controls.Add(this.chkAutoProduct);
             this.grbBillScale.Controls.Add(this.btnAddVehicle);
             this.grbBillScale.Controls.Add(this.btnAddItems2);
             this.grbBillScale.Controls.Add(this.btnAddItems1);
@@ -238,7 +242,7 @@ namespace SGS
             this.grbBillScale.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.grbBillScale.Location = new System.Drawing.Point(3, 120);
             this.grbBillScale.Name = "grbBillScale";
-            this.grbBillScale.Size = new System.Drawing.Size(736, 235);
+            this.grbBillScale.Size = new System.Drawing.Size(914, 235);
             this.grbBillScale.TabIndex = 0;
             this.grbBillScale.TabStop = false;
             this.grbBillScale.Text = "Thông tin đơn hàng";
@@ -252,7 +256,7 @@ namespace SGS
             this.btnAddVehicle.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAddVehicle.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAddVehicle.Image = ((System.Drawing.Image)(resources.GetObject("btnAddVehicle.Image")));
-            this.btnAddVehicle.Location = new System.Drawing.Point(702, 25);
+            this.btnAddVehicle.Location = new System.Drawing.Point(880, 25);
             this.btnAddVehicle.Name = "btnAddVehicle";
             this.btnAddVehicle.Size = new System.Drawing.Size(18, 18);
             this.btnAddVehicle.TabIndex = 46;
@@ -268,7 +272,7 @@ namespace SGS
             this.btnAddItems2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAddItems2.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAddItems2.Image = ((System.Drawing.Image)(resources.GetObject("btnAddItems2.Image")));
-            this.btnAddItems2.Location = new System.Drawing.Point(702, 96);
+            this.btnAddItems2.Location = new System.Drawing.Point(880, 96);
             this.btnAddItems2.Name = "btnAddItems2";
             this.btnAddItems2.Size = new System.Drawing.Size(18, 18);
             this.btnAddItems2.TabIndex = 44;
@@ -312,7 +316,7 @@ namespace SGS
             this.btnGetLicensePlate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnGetLicensePlate.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnGetLicensePlate.Image = ((System.Drawing.Image)(resources.GetObject("btnGetLicensePlate.Image")));
-            this.btnGetLicensePlate.Location = new System.Drawing.Point(678, 25);
+            this.btnGetLicensePlate.Location = new System.Drawing.Point(856, 25);
             this.btnGetLicensePlate.Name = "btnGetLicensePlate";
             this.btnGetLicensePlate.Size = new System.Drawing.Size(18, 18);
             this.btnGetLicensePlate.TabIndex = 9;
@@ -327,7 +331,7 @@ namespace SGS
             this.txtDriverName.Font = new System.Drawing.Font("Arial", 10F);
             this.txtDriverName.Location = new System.Drawing.Point(603, 55);
             this.txtDriverName.Name = "txtDriverName";
-            this.txtDriverName.Size = new System.Drawing.Size(122, 23);
+            this.txtDriverName.Size = new System.Drawing.Size(300, 23);
             this.txtDriverName.TabIndex = 10;
             this.txtDriverName.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtDriverName_KeyDown);
             // 
@@ -368,16 +372,16 @@ namespace SGS
             this.txtNote.BackColor = System.Drawing.Color.White;
             this.txtNote.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtNote.ForeColor = System.Drawing.Color.Black;
-            this.txtNote.Location = new System.Drawing.Point(357, 197);
+            this.txtNote.Location = new System.Drawing.Point(603, 197);
             this.txtNote.Name = "txtNote";
-            this.txtNote.Size = new System.Drawing.Size(368, 21);
+            this.txtNote.Size = new System.Drawing.Size(300, 21);
             this.txtNote.TabIndex = 20;
             // 
             // lblNote
             // 
             this.lblNote.AutoSize = true;
             this.lblNote.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNote.Location = new System.Drawing.Point(248, 200);
+            this.lblNote.Location = new System.Drawing.Point(494, 200);
             this.lblNote.Name = "lblNote";
             this.lblNote.Size = new System.Drawing.Size(105, 15);
             this.lblNote.TabIndex = 38;
@@ -410,7 +414,7 @@ namespace SGS
             this.lblProportionExt.AutoSize = true;
             this.lblProportionExt.BackColor = System.Drawing.Color.White;
             this.lblProportionExt.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblProportionExt.Location = new System.Drawing.Point(703, 99);
+            this.lblProportionExt.Location = new System.Drawing.Point(881, 99);
             this.lblProportionExt.Name = "lblProportionExt";
             this.lblProportionExt.Size = new System.Drawing.Size(18, 15);
             this.lblProportionExt.TabIndex = 34;
@@ -433,7 +437,7 @@ namespace SGS
             this.lblPercentageOfImpuritiesExt.AutoSize = true;
             this.lblPercentageOfImpuritiesExt.BackColor = System.Drawing.Color.White;
             this.lblPercentageOfImpuritiesExt.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPercentageOfImpuritiesExt.Location = new System.Drawing.Point(703, 129);
+            this.lblPercentageOfImpuritiesExt.Location = new System.Drawing.Point(881, 129);
             this.lblPercentageOfImpuritiesExt.Name = "lblPercentageOfImpuritiesExt";
             this.lblPercentageOfImpuritiesExt.Size = new System.Drawing.Size(18, 15);
             this.lblPercentageOfImpuritiesExt.TabIndex = 32;
@@ -448,7 +452,7 @@ namespace SGS
             this.txtImpurities.Location = new System.Drawing.Point(603, 156);
             this.txtImpurities.Name = "txtImpurities";
             this.txtImpurities.ReadOnly = true;
-            this.txtImpurities.Size = new System.Drawing.Size(122, 24);
+            this.txtImpurities.Size = new System.Drawing.Size(300, 24);
             this.txtImpurities.TabIndex = 15;
             this.txtImpurities.Text = "0";
             // 
@@ -460,7 +464,7 @@ namespace SGS
             this.txtPercentageOfImpurities.Font = new System.Drawing.Font("Arial", 11F, System.Drawing.FontStyle.Bold);
             this.txtPercentageOfImpurities.Location = new System.Drawing.Point(603, 125);
             this.txtPercentageOfImpurities.Name = "txtPercentageOfImpurities";
-            this.txtPercentageOfImpurities.Size = new System.Drawing.Size(122, 24);
+            this.txtPercentageOfImpurities.Size = new System.Drawing.Size(300, 24);
             this.txtPercentageOfImpurities.TabIndex = 14;
             this.txtPercentageOfImpurities.Text = "0";
             // 
@@ -482,7 +486,7 @@ namespace SGS
             this.txtProportion.Font = new System.Drawing.Font("Arial", 11F, System.Drawing.FontStyle.Bold);
             this.txtProportion.Location = new System.Drawing.Point(603, 94);
             this.txtProportion.Name = "txtProportion";
-            this.txtProportion.Size = new System.Drawing.Size(122, 24);
+            this.txtProportion.Size = new System.Drawing.Size(300, 24);
             this.txtProportion.TabIndex = 13;
             this.txtProportion.Text = "0";
             // 
@@ -505,7 +509,7 @@ namespace SGS
             this.btnSearchVihecle.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSearchVihecle.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSearchVihecle.Image = ((System.Drawing.Image)(resources.GetObject("btnSearchVihecle.Image")));
-            this.btnSearchVihecle.Location = new System.Drawing.Point(654, 26);
+            this.btnSearchVihecle.Location = new System.Drawing.Point(832, 26);
             this.btnSearchVihecle.Name = "btnSearchVihecle";
             this.btnSearchVihecle.Size = new System.Drawing.Size(20, 16);
             this.btnSearchVihecle.TabIndex = 8;
@@ -612,7 +616,7 @@ namespace SGS
             this.txtVehicle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
             this.txtVehicle.Location = new System.Drawing.Point(603, 21);
             this.txtVehicle.Name = "txtVehicle";
-            this.txtVehicle.Size = new System.Drawing.Size(122, 27);
+            this.txtVehicle.Size = new System.Drawing.Size(300, 27);
             this.txtVehicle.TabIndex = 7;
             this.txtVehicle.TextChanged += new System.EventHandler(this.txtVehicle_TextChanged);
             this.txtVehicle.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtVehicle_KeyDown);
@@ -713,7 +717,7 @@ namespace SGS
             "Khác"});
             this.cbbType.Location = new System.Drawing.Point(112, 15);
             this.cbbType.Name = "cbbType";
-            this.cbbType.Size = new System.Drawing.Size(50, 24);
+            this.cbbType.Size = new System.Drawing.Size(228, 24);
             this.cbbType.TabIndex = 2;
             this.cbbType.SelectedIndexChanged += new System.EventHandler(this.cbbType_SelectedIndexChanged);
             // 
@@ -787,7 +791,7 @@ namespace SGS
             // 
             this.lblCameraLicensePlate2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.lblCameraLicensePlate2.AutoSize = true;
-            this.lblCameraLicensePlate2.Location = new System.Drawing.Point(493, 125);
+            this.lblCameraLicensePlate2.Location = new System.Drawing.Point(671, 125);
             this.lblCameraLicensePlate2.Name = "lblCameraLicensePlate2";
             this.lblCameraLicensePlate2.Size = new System.Drawing.Size(154, 15);
             this.lblCameraLicensePlate2.TabIndex = 95;
@@ -797,7 +801,7 @@ namespace SGS
             // 
             this.lblCameraLicensePlate1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.lblCameraLicensePlate1.AutoSize = true;
-            this.lblCameraLicensePlate1.Location = new System.Drawing.Point(292, 125);
+            this.lblCameraLicensePlate1.Location = new System.Drawing.Point(470, 125);
             this.lblCameraLicensePlate1.Name = "lblCameraLicensePlate1";
             this.lblCameraLicensePlate1.Size = new System.Drawing.Size(154, 15);
             this.lblCameraLicensePlate1.TabIndex = 38;
@@ -816,7 +820,7 @@ namespace SGS
             // 
             this.cameraPreview1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.cameraPreview1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.cameraPreview1.Location = new System.Drawing.Point(4, 7);
+            this.cameraPreview1.Location = new System.Drawing.Point(90, 7);
             this.cameraPreview1.Name = "cameraPreview1";
             this.cameraPreview1.Size = new System.Drawing.Size(345, 206);
             this.cameraPreview1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -827,7 +831,7 @@ namespace SGS
             // 
             this.cameraPreview2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.cameraPreview2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.cameraPreview2.Location = new System.Drawing.Point(4, 219);
+            this.cameraPreview2.Location = new System.Drawing.Point(90, 219);
             this.cameraPreview2.Name = "cameraPreview2";
             this.cameraPreview2.Size = new System.Drawing.Size(345, 206);
             this.cameraPreview2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -857,7 +861,7 @@ namespace SGS
             this.grpScale.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
             this.grpScale.Location = new System.Drawing.Point(3, 424);
             this.grpScale.Name = "grpScale";
-            this.grpScale.Size = new System.Drawing.Size(736, 237);
+            this.grpScale.Size = new System.Drawing.Size(914, 237);
             this.grpScale.TabIndex = 29;
             this.grpScale.TabStop = false;
             this.grpScale.Text = "Phiếu cân";
@@ -917,7 +921,8 @@ namespace SGS
             this.dgvScalemoneyPayment,
             this.dgvScalemoneyDiscount,
             this.dgvScalemoneyDebt,
-            this.dgvScalestatusPayment});
+            this.dgvScalestatusPayment,
+            this.clmWeightImpurityPercent});
             this.dgvScale.ContextMenuStrip = this.ctmScale;
             this.dgvScale.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dgvScale.EnableHeadersVisualStyles = false;
@@ -930,10 +935,609 @@ namespace SGS
             this.dgvScale.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             this.dgvScale.RowTemplate.Height = 28;
             this.dgvScale.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvScale.Size = new System.Drawing.Size(730, 217);
+            this.dgvScale.Size = new System.Drawing.Size(908, 217);
             this.dgvScale.TabIndex = 27;
             this.dgvScale.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvScale_CellDoubleClick);
             this.dgvScale.CellEnter += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvScale_CellEnter);
+            // 
+            // ctmScale
+            // 
+            this.ctmScale.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.ctmScaleUpdate,
+            this.toolStripSeparator1,
+            this.ctmScaleDel,
+            this.ctmScalePrint,
+            this.ctmScalePayment,
+            this.ctmChangeScaleInfo,
+            this.toolStripSeparator2,
+            this.mnuConfig,
+            this.ctmScaleClone1});
+            this.ctmScale.Name = "ctmScale";
+            this.ctmScale.Size = new System.Drawing.Size(180, 170);
+            // 
+            // ctmScaleUpdate
+            // 
+            this.ctmScaleUpdate.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.ctmScaleUpdate.Name = "ctmScaleUpdate";
+            this.ctmScaleUpdate.Size = new System.Drawing.Size(179, 22);
+            this.ctmScaleUpdate.Text = "Cập nhật thông tin";
+            this.ctmScaleUpdate.Click += new System.EventHandler(this.ctmScaleUpdate_Click);
+            // 
+            // toolStripSeparator1
+            // 
+            this.toolStripSeparator1.Name = "toolStripSeparator1";
+            this.toolStripSeparator1.Size = new System.Drawing.Size(176, 6);
+            // 
+            // ctmScaleDel
+            // 
+            this.ctmScaleDel.Font = new System.Drawing.Font("Arial", 9F);
+            this.ctmScaleDel.Name = "ctmScaleDel";
+            this.ctmScaleDel.Size = new System.Drawing.Size(179, 22);
+            this.ctmScaleDel.Text = "Xóa phiếu";
+            this.ctmScaleDel.Click += new System.EventHandler(this.ctmScaleDel_Click);
+            // 
+            // ctmScalePrint
+            // 
+            this.ctmScalePrint.Font = new System.Drawing.Font("Arial", 9F);
+            this.ctmScalePrint.Name = "ctmScalePrint";
+            this.ctmScalePrint.Size = new System.Drawing.Size(179, 22);
+            this.ctmScalePrint.Text = "In phiếu cân";
+            this.ctmScalePrint.Click += new System.EventHandler(this.ctmScalePrint_Click);
+            // 
+            // ctmScalePayment
+            // 
+            this.ctmScalePayment.Font = new System.Drawing.Font("Arial", 9F);
+            this.ctmScalePayment.Name = "ctmScalePayment";
+            this.ctmScalePayment.Size = new System.Drawing.Size(179, 22);
+            this.ctmScalePayment.Text = "Thanh toán";
+            this.ctmScalePayment.Click += new System.EventHandler(this.ctmScalePayment_Click);
+            // 
+            // ctmChangeScaleInfo
+            // 
+            this.ctmChangeScaleInfo.Name = "ctmChangeScaleInfo";
+            this.ctmChangeScaleInfo.Size = new System.Drawing.Size(179, 22);
+            this.ctmChangeScaleInfo.Text = "Sửa phiếu cân";
+            this.ctmChangeScaleInfo.Click += new System.EventHandler(this.ctmChangeScaleInfo_Click);
+            // 
+            // toolStripSeparator2
+            // 
+            this.toolStripSeparator2.Name = "toolStripSeparator2";
+            this.toolStripSeparator2.Size = new System.Drawing.Size(176, 6);
+            // 
+            // mnuConfig
+            // 
+            this.mnuConfig.Name = "mnuConfig";
+            this.mnuConfig.Size = new System.Drawing.Size(179, 22);
+            this.mnuConfig.Text = "Cấu hình danh sách";
+            this.mnuConfig.Click += new System.EventHandler(this.mnuConfig_Click);
+            // 
+            // ctmScaleClone1
+            // 
+            this.ctmScaleClone1.Name = "ctmScaleClone1";
+            this.ctmScaleClone1.Size = new System.Drawing.Size(179, 22);
+            this.ctmScaleClone1.Text = "Nhân bản cân lần 1";
+            this.ctmScaleClone1.Click += new System.EventHandler(this.ctmScaleClone1_Click);
+            // 
+            // ckbBarrier
+            // 
+            this.ckbBarrier.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.ckbBarrier.AutoSize = true;
+            this.ckbBarrier.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.ckbBarrier.Checked = true;
+            this.ckbBarrier.CheckState = System.Windows.Forms.CheckState.Checked;
+            this.ckbBarrier.Enabled = false;
+            this.ckbBarrier.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.ckbBarrier.Location = new System.Drawing.Point(442, 72);
+            this.ckbBarrier.Name = "ckbBarrier";
+            this.ckbBarrier.Size = new System.Drawing.Size(66, 19);
+            this.ckbBarrier.TabIndex = 32;
+            this.ckbBarrier.Text = "Barrier";
+            this.ckbBarrier.UseVisualStyleBackColor = false;
+            // 
+            // ckbCard
+            // 
+            this.ckbCard.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.ckbCard.AutoSize = true;
+            this.ckbCard.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.ckbCard.Checked = true;
+            this.ckbCard.CheckState = System.Windows.Forms.CheckState.Checked;
+            this.ckbCard.Enabled = false;
+            this.ckbCard.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.ckbCard.Location = new System.Drawing.Point(589, 72);
+            this.ckbCard.Name = "ckbCard";
+            this.ckbCard.Size = new System.Drawing.Size(63, 19);
+            this.ckbCard.TabIndex = 34;
+            this.ckbCard.Text = "Thẻ từ";
+            this.ckbCard.UseVisualStyleBackColor = false;
+            // 
+            // ckbSensor
+            // 
+            this.ckbSensor.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.ckbSensor.AutoSize = true;
+            this.ckbSensor.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.ckbSensor.Checked = true;
+            this.ckbSensor.CheckState = System.Windows.Forms.CheckState.Checked;
+            this.ckbSensor.Enabled = false;
+            this.ckbSensor.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.ckbSensor.Location = new System.Drawing.Point(657, 72);
+            this.ckbSensor.Name = "ckbSensor";
+            this.ckbSensor.Size = new System.Drawing.Size(79, 19);
+            this.ckbSensor.TabIndex = 35;
+            this.ckbSensor.Text = "Cảm biến";
+            this.ckbSensor.UseVisualStyleBackColor = false;
+            // 
+            // ckbLamp
+            // 
+            this.ckbLamp.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.ckbLamp.AutoSize = true;
+            this.ckbLamp.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.ckbLamp.Checked = true;
+            this.ckbLamp.CheckState = System.Windows.Forms.CheckState.Checked;
+            this.ckbLamp.Enabled = false;
+            this.ckbLamp.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.ckbLamp.Location = new System.Drawing.Point(741, 72);
+            this.ckbLamp.Name = "ckbLamp";
+            this.ckbLamp.Size = new System.Drawing.Size(76, 19);
+            this.ckbLamp.TabIndex = 36;
+            this.ckbLamp.Text = "Đèn hiệu";
+            this.ckbLamp.UseVisualStyleBackColor = false;
+            // 
+            // ckbSpeak
+            // 
+            this.ckbSpeak.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.ckbSpeak.AutoSize = true;
+            this.ckbSpeak.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.ckbSpeak.Checked = true;
+            this.ckbSpeak.CheckState = System.Windows.Forms.CheckState.Checked;
+            this.ckbSpeak.Enabled = false;
+            this.ckbSpeak.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.ckbSpeak.Location = new System.Drawing.Point(822, 72);
+            this.ckbSpeak.Name = "ckbSpeak";
+            this.ckbSpeak.Size = new System.Drawing.Size(71, 19);
+            this.ckbSpeak.TabIndex = 37;
+            this.ckbSpeak.Text = "Còi hiệu";
+            this.ckbSpeak.UseVisualStyleBackColor = false;
+            // 
+            // ckbCamera
+            // 
+            this.ckbCamera.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.ckbCamera.AutoSize = true;
+            this.ckbCamera.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.ckbCamera.Checked = true;
+            this.ckbCamera.CheckState = System.Windows.Forms.CheckState.Checked;
+            this.ckbCamera.Enabled = false;
+            this.ckbCamera.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.ckbCamera.Location = new System.Drawing.Point(513, 72);
+            this.ckbCamera.Name = "ckbCamera";
+            this.ckbCamera.Size = new System.Drawing.Size(71, 19);
+            this.ckbCamera.TabIndex = 33;
+            this.ckbCamera.Text = "Camera";
+            this.ckbCamera.UseVisualStyleBackColor = false;
+            // 
+            // cbbStatusScale
+            // 
+            this.cbbStatusScale.BackColor = System.Drawing.SystemColors.Control;
+            this.cbbStatusScale.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cbbStatusScale.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.cbbStatusScale.Font = new System.Drawing.Font("Arial", 11F, System.Drawing.FontStyle.Bold);
+            this.cbbStatusScale.FormattingEnabled = true;
+            this.cbbStatusScale.Items.AddRange(new object[] {
+            "Xem phiếu cân lần 1",
+            "Xem phiếu cân lần 2",
+            "Xem phiếu cân lần 1 và 2"});
+            this.cbbStatusScale.Location = new System.Drawing.Point(149, 389);
+            this.cbbStatusScale.Name = "cbbStatusScale";
+            this.cbbStatusScale.Size = new System.Drawing.Size(198, 26);
+            this.cbbStatusScale.TabIndex = 101;
+            // 
+            // btnSearch
+            // 
+            this.btnSearch.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnSearch.BackColor = System.Drawing.Color.Transparent;
+            this.btnSearch.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnSearch.FlatAppearance.BorderSize = 0;
+            this.btnSearch.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSearch.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnSearch.Image = ((System.Drawing.Image)(resources.GetObject("btnSearch.Image")));
+            this.btnSearch.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnSearch.Location = new System.Drawing.Point(849, 391);
+            this.btnSearch.Name = "btnSearch";
+            this.btnSearch.Size = new System.Drawing.Size(55, 22);
+            this.btnSearch.TabIndex = 26;
+            this.btnSearch.Text = "Tìm";
+            this.btnSearch.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnSearch.UseVisualStyleBackColor = false;
+            this.btnSearch.Click += new System.EventHandler(this.btnSearch_Click);
+            // 
+            // txtSearchKey
+            // 
+            this.txtSearchKey.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtSearchKey.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtSearchKey.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold);
+            this.txtSearchKey.Location = new System.Drawing.Point(353, 389);
+            this.txtSearchKey.Name = "txtSearchKey";
+            this.txtSearchKey.Size = new System.Drawing.Size(553, 26);
+            this.txtSearchKey.TabIndex = 25;
+            this.txtSearchKey.TextChanged += new System.EventHandler(this.txtSearchKey_TextChanged);
+            // 
+            // cbbTypeIdSearch
+            // 
+            this.cbbTypeIdSearch.BackColor = System.Drawing.SystemColors.Control;
+            this.cbbTypeIdSearch.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cbbTypeIdSearch.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.cbbTypeIdSearch.Font = new System.Drawing.Font("Arial", 11F, System.Drawing.FontStyle.Bold);
+            this.cbbTypeIdSearch.FormattingEnabled = true;
+            this.cbbTypeIdSearch.Items.AddRange(new object[] {
+            "Nhập hàng",
+            "Xuất hàng",
+            "Dịch vụ",
+            "Trung chuyển",
+            "Khác",
+            "Tất cả loại phiếu"});
+            this.cbbTypeIdSearch.Location = new System.Drawing.Point(6, 389);
+            this.cbbTypeIdSearch.Name = "cbbTypeIdSearch";
+            this.cbbTypeIdSearch.Size = new System.Drawing.Size(138, 26);
+            this.cbbTypeIdSearch.TabIndex = 44;
+            this.cbbTypeIdSearch.SelectedIndexChanged += new System.EventHandler(this.cbbTypeIdSearch_SelectedIndexChanged);
+            // 
+            // btnAdd
+            // 
+            this.btnAdd.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnAdd.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnAdd.Location = new System.Drawing.Point(97, 70);
+            this.btnAdd.Name = "btnAdd";
+            this.btnAdd.Size = new System.Drawing.Size(83, 30);
+            this.btnAdd.TabIndex = 24;
+            this.btnAdd.Text = "Thêm [F4]";
+            this.btnAdd.UseVisualStyleBackColor = true;
+            this.btnAdd.Click += new System.EventHandler(this.btnAdd_Click);
+            // 
+            // btnScale1
+            // 
+            this.btnScale1.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnScale1.Enabled = false;
+            this.btnScale1.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnScale1.Location = new System.Drawing.Point(193, 70);
+            this.btnScale1.Name = "btnScale1";
+            this.btnScale1.Size = new System.Drawing.Size(80, 30);
+            this.btnScale1.TabIndex = 21;
+            this.btnScale1.Text = "Cân lần 1";
+            this.btnScale1.UseVisualStyleBackColor = true;
+            this.btnScale1.Click += new System.EventHandler(this.btnScale1_Click);
+            // 
+            // btnScale2
+            // 
+            this.btnScale2.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnScale2.Enabled = false;
+            this.btnScale2.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnScale2.Location = new System.Drawing.Point(289, 70);
+            this.btnScale2.Name = "btnScale2";
+            this.btnScale2.Size = new System.Drawing.Size(79, 30);
+            this.btnScale2.TabIndex = 22;
+            this.btnScale2.Text = "Cân lần 2";
+            this.btnScale2.UseVisualStyleBackColor = true;
+            this.btnScale2.Click += new System.EventHandler(this.btnScale2_Click);
+            // 
+            // btnClose
+            // 
+            this.btnClose.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.btnClose.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnClose.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnClose.Location = new System.Drawing.Point(578, 663);
+            this.btnClose.Name = "btnClose";
+            this.btnClose.Size = new System.Drawing.Size(95, 30);
+            this.btnClose.TabIndex = 31;
+            this.btnClose.Text = "Đóng [ ESC ]";
+            this.btnClose.UseVisualStyleBackColor = true;
+            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
+            // 
+            // btnPrint
+            // 
+            this.btnPrint.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.btnPrint.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnPrint.Enabled = false;
+            this.btnPrint.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnPrint.Location = new System.Drawing.Point(100, 663);
+            this.btnPrint.Name = "btnPrint";
+            this.btnPrint.Size = new System.Drawing.Size(95, 30);
+            this.btnPrint.TabIndex = 28;
+            this.btnPrint.Text = "In phiếu cân";
+            this.btnPrint.UseVisualStyleBackColor = true;
+            this.btnPrint.Click += new System.EventHandler(this.btnPrint_Click);
+            // 
+            // btnDel
+            // 
+            this.btnDel.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.btnDel.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnDel.Enabled = false;
+            this.btnDel.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnDel.Location = new System.Drawing.Point(4, 663);
+            this.btnDel.Name = "btnDel";
+            this.btnDel.Size = new System.Drawing.Size(92, 30);
+            this.btnDel.TabIndex = 30;
+            this.btnDel.Text = "Xóa phiếu";
+            this.btnDel.UseVisualStyleBackColor = true;
+            this.btnDel.Click += new System.EventHandler(this.btnDel_Click);
+            // 
+            // serialPort1
+            // 
+            this.serialPort1.DataReceived += new System.IO.Ports.SerialDataReceivedEventHandler(this.serialPort1_DataReceived);
+            // 
+            // btnPayment
+            // 
+            this.btnPayment.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.btnPayment.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnPayment.Enabled = false;
+            this.btnPayment.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnPayment.Location = new System.Drawing.Point(199, 663);
+            this.btnPayment.Name = "btnPayment";
+            this.btnPayment.Size = new System.Drawing.Size(94, 30);
+            this.btnPayment.TabIndex = 29;
+            this.btnPayment.Text = "Thanh toán";
+            this.btnPayment.UseVisualStyleBackColor = true;
+            this.btnPayment.Click += new System.EventHandler(this.btnPayment_Click);
+            // 
+            // btnScaleCancel
+            // 
+            this.btnScaleCancel.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnScaleCancel.Enabled = false;
+            this.btnScaleCancel.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnScaleCancel.Image = ((System.Drawing.Image)(resources.GetObject("btnScaleCancel.Image")));
+            this.btnScaleCancel.Location = new System.Drawing.Point(386, 70);
+            this.btnScaleCancel.Name = "btnScaleCancel";
+            this.btnScaleCancel.Size = new System.Drawing.Size(40, 30);
+            this.btnScaleCancel.TabIndex = 23;
+            this.btnScaleCancel.UseVisualStyleBackColor = true;
+            this.btnScaleCancel.Click += new System.EventHandler(this.btnScaleCancel_Click);
+            // 
+            // txtWeightTX
+            // 
+            this.txtWeightTX.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtWeightTX.BackColor = System.Drawing.SystemColors.Control;
+            this.txtWeightTX.Font = new System.Drawing.Font("Arial", 14F);
+            this.txtWeightTX.Location = new System.Drawing.Point(709, 664);
+            this.txtWeightTX.Name = "txtWeightTX";
+            this.txtWeightTX.Size = new System.Drawing.Size(206, 29);
+            this.txtWeightTX.TabIndex = 98;
+            this.txtWeightTX.Text = "0";
+            this.txtWeightTX.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
+            // 
+            // btnSaveChange
+            // 
+            this.btnSaveChange.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.btnSaveChange.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnSaveChange.Enabled = false;
+            this.btnSaveChange.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnSaveChange.Location = new System.Drawing.Point(297, 663);
+            this.btnSaveChange.Name = "btnSaveChange";
+            this.btnSaveChange.Size = new System.Drawing.Size(149, 30);
+            this.btnSaveChange.TabIndex = 100;
+            this.btnSaveChange.Text = "Lưu thông tin phiếu cân";
+            this.btnSaveChange.UseVisualStyleBackColor = true;
+            this.btnSaveChange.Click += new System.EventHandler(this.btnSaveChange_Click);
+            // 
+            // groupBox2
+            // 
+            this.groupBox2.Controls.Add(this.btnAutoSyncGSKS);
+            this.groupBox2.Controls.Add(this.label13);
+            this.groupBox2.Controls.Add(this.label24);
+            this.groupBox2.Controls.Add(this.btnConnectCom);
+            this.groupBox2.Controls.Add(this.lblScaleInfo);
+            this.groupBox2.Controls.Add(this.lblUnit);
+            this.groupBox2.Controls.Add(this.btnAdd);
+            this.groupBox2.Controls.Add(this.btnScale1);
+            this.groupBox2.Controls.Add(this.btnScale2);
+            this.groupBox2.Controls.Add(this.btnScaleCancel);
+            this.groupBox2.Font = new System.Drawing.Font("Arial", 9.75F, System.Drawing.FontStyle.Bold);
+            this.groupBox2.Location = new System.Drawing.Point(3, 0);
+            this.groupBox2.Name = "groupBox2";
+            this.groupBox2.Size = new System.Drawing.Size(558, 112);
+            this.groupBox2.TabIndex = 1;
+            this.groupBox2.TabStop = false;
+            // 
+            // btnAutoSyncGSKS
+            // 
+            this.btnAutoSyncGSKS.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.btnAutoSyncGSKS.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnAutoSyncGSKS.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnAutoSyncGSKS.Location = new System.Drawing.Point(3, 12);
+            this.btnAutoSyncGSKS.Name = "btnAutoSyncGSKS";
+            this.btnAutoSyncGSKS.Size = new System.Drawing.Size(90, 88);
+            this.btnAutoSyncGSKS.TabIndex = 110;
+            this.btnAutoSyncGSKS.Text = "Đang bật đồng bộ sở";
+            this.btnAutoSyncGSKS.UseVisualStyleBackColor = true;
+            this.btnAutoSyncGSKS.Click += new System.EventHandler(this.btnAutoSyncGSKS_Click);
+            // 
+            // label13
+            // 
+            this.label13.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.label13.BackColor = System.Drawing.SystemColors.Control;
+            this.label13.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.label13.Enabled = false;
+            this.label13.Font = new System.Drawing.Font("Arial", 14F, System.Drawing.FontStyle.Bold);
+            this.label13.Location = new System.Drawing.Point(427, 71);
+            this.label13.Name = "label13";
+            this.label13.Size = new System.Drawing.Size(123, 30);
+            this.label13.TabIndex = 105;
+            this.label13.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // label24
+            // 
+            this.label24.AutoSize = true;
+            this.label24.BackColor = System.Drawing.SystemColors.ControlLightLight;
+            this.label24.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold);
+            this.label24.Location = new System.Drawing.Point(390, 18);
+            this.label24.Name = "label24";
+            this.label24.Size = new System.Drawing.Size(31, 19);
+            this.label24.TabIndex = 101;
+            this.label24.Text = "Kg";
+            // 
+            // groupBox3
+            // 
+            this.groupBox3.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.groupBox3.Controls.Add(this.cbbType);
+            this.groupBox3.Controls.Add(this.label1);
+            this.groupBox3.Font = new System.Drawing.Font("Arial", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.groupBox3.Location = new System.Drawing.Point(566, 0);
+            this.groupBox3.Name = "groupBox3";
+            this.groupBox3.Size = new System.Drawing.Size(351, 63);
+            this.groupBox3.TabIndex = 102;
+            this.groupBox3.TabStop = false;
+            // 
+            // cameraPreview3
+            // 
+            this.cameraPreview3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.cameraPreview3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.cameraPreview3.Location = new System.Drawing.Point(89, 431);
+            this.cameraPreview3.Name = "cameraPreview3";
+            this.cameraPreview3.Size = new System.Drawing.Size(345, 206);
+            this.cameraPreview3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.cameraPreview3.TabIndex = 103;
+            this.cameraPreview3.TabStop = false;
+            // 
+            // ptbImg1
+            // 
+            this.ptbImg1.BackColor = System.Drawing.SystemColors.Control;
+            this.ptbImg1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.ptbImg1.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.ptbImg1.Location = new System.Drawing.Point(80, 334);
+            this.ptbImg1.Name = "ptbImg1";
+            this.ptbImg1.Size = new System.Drawing.Size(45, 41);
+            this.ptbImg1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.ptbImg1.TabIndex = 105;
+            this.ptbImg1.TabStop = false;
+            // 
+            // ptbImg2
+            // 
+            this.ptbImg2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.ptbImg2.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.ptbImg2.Location = new System.Drawing.Point(130, 334);
+            this.ptbImg2.Name = "ptbImg2";
+            this.ptbImg2.Size = new System.Drawing.Size(45, 41);
+            this.ptbImg2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.ptbImg2.TabIndex = 106;
+            this.ptbImg2.TabStop = false;
+            // 
+            // label22
+            // 
+            this.label22.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.label22.BackColor = System.Drawing.SystemColors.ButtonFace;
+            this.label22.Font = new System.Drawing.Font("Arial", 8.2F, System.Drawing.FontStyle.Bold);
+            this.label22.Location = new System.Drawing.Point(3, 378);
+            this.label22.Name = "label22";
+            this.label22.Size = new System.Drawing.Size(914, 45);
+            this.label22.TabIndex = 108;
+            // 
+            // ptbImg3
+            // 
+            this.ptbImg3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.ptbImg3.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.ptbImg3.Location = new System.Drawing.Point(180, 334);
+            this.ptbImg3.Name = "ptbImg3";
+            this.ptbImg3.Size = new System.Drawing.Size(45, 41);
+            this.ptbImg3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.ptbImg3.TabIndex = 111;
+            this.ptbImg3.TabStop = false;
+            // 
+            // spcMain
+            // 
+            this.spcMain.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.spcMain.IsSplitterFixed = true;
+            this.spcMain.Location = new System.Drawing.Point(0, 0);
+            this.spcMain.Name = "spcMain";
+            // 
+            // spcMain.Panel1
+            // 
+            this.spcMain.Panel1.Controls.Add(this.btnUpdateBiXe);
+            this.spcMain.Panel1.Controls.Add(this.lblMsg);
+            this.spcMain.Panel1.Controls.Add(this.grbBillScale);
+            this.spcMain.Panel1.Controls.Add(this.groupBox2);
+            this.spcMain.Panel1.Controls.Add(this.groupBox3);
+            this.spcMain.Panel1.Controls.Add(this.txtWeightTX);
+            this.spcMain.Panel1.Controls.Add(this.btnSaveChange);
+            this.spcMain.Panel1.Controls.Add(this.btnClose);
+            this.spcMain.Panel1.Controls.Add(this.cbbStatusScale);
+            this.spcMain.Panel1.Controls.Add(this.btnPayment);
+            this.spcMain.Panel1.Controls.Add(this.btnSearch);
+            this.spcMain.Panel1.Controls.Add(this.btnPrint);
+            this.spcMain.Panel1.Controls.Add(this.btnDel);
+            this.spcMain.Panel1.Controls.Add(this.txtSearchKey);
+            this.spcMain.Panel1.Controls.Add(this.grpScale);
+            this.spcMain.Panel1.Controls.Add(this.cbbTypeIdSearch);
+            this.spcMain.Panel1.Controls.Add(this.label22);
+            // 
+            // spcMain.Panel2
+            // 
+            this.spcMain.Panel2.Controls.Add(this.txtLogTest);
+            this.spcMain.Panel2.Controls.Add(this.cameraPreview1);
+            this.spcMain.Panel2.Controls.Add(this.cameraPreview3);
+            this.spcMain.Panel2.Controls.Add(this.cameraPreview2);
+            this.spcMain.Panel2.Controls.Add(this.ptbImg3);
+            this.spcMain.Panel2.Controls.Add(this.ptbImg2);
+            this.spcMain.Panel2.Controls.Add(this.ptbImg1);
+            this.spcMain.Panel2MinSize = 4;
+            this.spcMain.Size = new System.Drawing.Size(1359, 700);
+            this.spcMain.SplitterDistance = 918;
+            this.spcMain.TabIndex = 114;
+            // 
+            // btnUpdateBiXe
+            // 
+            this.btnUpdateBiXe.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.btnUpdateBiXe.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnUpdateBiXe.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnUpdateBiXe.Location = new System.Drawing.Point(452, 664);
+            this.btnUpdateBiXe.Name = "btnUpdateBiXe";
+            this.btnUpdateBiXe.Size = new System.Drawing.Size(92, 30);
+            this.btnUpdateBiXe.TabIndex = 111;
+            this.btnUpdateBiXe.Text = "Cập nhật bì";
+            this.btnUpdateBiXe.UseVisualStyleBackColor = true;
+            this.btnUpdateBiXe.Click += new System.EventHandler(this.btnUpdateBiXe_Click);
+            // 
+            // lblMsg
+            // 
+            this.lblMsg.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblMsg.Font = new System.Drawing.Font("Arial", 11F, System.Drawing.FontStyle.Bold);
+            this.lblMsg.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
+            this.lblMsg.Location = new System.Drawing.Point(567, 70);
+            this.lblMsg.Name = "lblMsg";
+            this.lblMsg.Size = new System.Drawing.Size(350, 42);
+            this.lblMsg.TabIndex = 109;
+            this.lblMsg.Text = "-/-";
+            this.lblMsg.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // txtLogTest
+            // 
+            this.txtLogTest.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtLogTest.Location = new System.Drawing.Point(4, 638);
+            this.txtLogTest.Multiline = true;
+            this.txtLogTest.Name = "txtLogTest";
+            this.txtLogTest.ReadOnly = true;
+            this.txtLogTest.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+            this.txtLogTest.Size = new System.Drawing.Size(430, 55);
+            this.txtLogTest.TabIndex = 115;
+            // 
+            // closeGlyphButton1
+            // 
+            this.closeGlyphButton1.BackColor = System.Drawing.Color.Transparent;
+            this.closeGlyphButton1.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.closeGlyphButton1.GlyphColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(122)))), ((int)(((byte)(147)))));
+            this.closeGlyphButton1.HoverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
+            this.closeGlyphButton1.HoverGlyphColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(58)))), ((int)(((byte)(58)))));
+            this.closeGlyphButton1.Location = new System.Drawing.Point(524, 96);
+            this.closeGlyphButton1.Name = "closeGlyphButton1";
+            this.closeGlyphButton1.Size = new System.Drawing.Size(75, 23);
+            this.closeGlyphButton1.TabIndex = 110;
+            this.closeGlyphButton1.Text = "closeGlyphButton1";
             // 
             // dgvScaleCreatedOn
             // 
@@ -960,7 +1564,7 @@ namespace SGS
             this.dgvScaleVehicle.HeaderText = "  Biển số xe";
             this.dgvScaleVehicle.Name = "dgvScaleVehicle";
             this.dgvScaleVehicle.ReadOnly = true;
-            this.dgvScaleVehicle.Width = 120;
+            this.dgvScaleVehicle.Width = 110;
             // 
             // dgvScaleProductName
             // 
@@ -1034,7 +1638,7 @@ namespace SGS
             this.dgvScaleProductNumber.DataPropertyName = "productNumber";
             dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
             dataGridViewCellStyle8.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
-            dataGridViewCellStyle8.Format = "N0";
+            dataGridViewCellStyle8.Format = "N2";
             dataGridViewCellStyle8.NullValue = null;
             this.dgvScaleProductNumber.DefaultCellStyle = dataGridViewCellStyle8;
             this.dgvScaleProductNumber.HeaderText = "KL hàng";
@@ -1044,10 +1648,13 @@ namespace SGS
             // 
             // dgvScaleExchange
             // 
-            this.dgvScaleExchange.DataPropertyName = "exchange";
-            this.dgvScaleExchange.HeaderText = "QĐ";
+            this.dgvScaleExchange.DataPropertyName = "Exchange1";
+            dataGridViewCellStyle9.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            this.dgvScaleExchange.DefaultCellStyle = dataGridViewCellStyle9;
+            this.dgvScaleExchange.HeaderText = "Quy đổi (M3)";
             this.dgvScaleExchange.Name = "dgvScaleExchange";
             this.dgvScaleExchange.ReadOnly = true;
+            this.dgvScaleExchange.Width = 120;
             // 
             // dgvScaleId
             // 
@@ -1205,10 +1812,10 @@ namespace SGS
             // dgvScaleTotalMoney
             // 
             this.dgvScaleTotalMoney.DataPropertyName = "totalMoney";
-            dataGridViewCellStyle9.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            dataGridViewCellStyle9.Format = "N0";
-            dataGridViewCellStyle9.NullValue = null;
-            this.dgvScaleTotalMoney.DefaultCellStyle = dataGridViewCellStyle9;
+            dataGridViewCellStyle10.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            dataGridViewCellStyle10.Format = "N0";
+            dataGridViewCellStyle10.NullValue = null;
+            this.dgvScaleTotalMoney.DefaultCellStyle = dataGridViewCellStyle10;
             this.dgvScaleTotalMoney.HeaderText = "     Tổng tiền";
             this.dgvScaleTotalMoney.Name = "dgvScaleTotalMoney";
             this.dgvScaleTotalMoney.ReadOnly = true;
@@ -1218,10 +1825,10 @@ namespace SGS
             // dgvScalemoneyPayment
             // 
             this.dgvScalemoneyPayment.DataPropertyName = "moneyPayment";
-            dataGridViewCellStyle10.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            dataGridViewCellStyle10.Format = "N0";
-            dataGridViewCellStyle10.NullValue = null;
-            this.dgvScalemoneyPayment.DefaultCellStyle = dataGridViewCellStyle10;
+            dataGridViewCellStyle11.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            dataGridViewCellStyle11.Format = "N0";
+            dataGridViewCellStyle11.NullValue = null;
+            this.dgvScalemoneyPayment.DefaultCellStyle = dataGridViewCellStyle11;
             this.dgvScalemoneyPayment.HeaderText = "   Thanh toán";
             this.dgvScalemoneyPayment.Name = "dgvScalemoneyPayment";
             this.dgvScalemoneyPayment.ReadOnly = true;
@@ -1238,11 +1845,11 @@ namespace SGS
             // dgvScalemoneyDebt
             // 
             this.dgvScalemoneyDebt.DataPropertyName = "moneyDebt";
-            dataGridViewCellStyle11.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            dataGridViewCellStyle11.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle11.Format = "N0";
-            dataGridViewCellStyle11.NullValue = null;
-            this.dgvScalemoneyDebt.DefaultCellStyle = dataGridViewCellStyle11;
+            dataGridViewCellStyle12.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            dataGridViewCellStyle12.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle12.Format = "N0";
+            dataGridViewCellStyle12.NullValue = null;
+            this.dgvScalemoneyDebt.DefaultCellStyle = dataGridViewCellStyle12;
             this.dgvScalemoneyDebt.HeaderText = "     Tiền nợ";
             this.dgvScalemoneyDebt.Name = "dgvScalemoneyDebt";
             this.dgvScalemoneyDebt.ReadOnly = true;
@@ -1256,610 +1863,31 @@ namespace SGS
             this.dgvScalestatusPayment.ReadOnly = true;
             this.dgvScalestatusPayment.Visible = false;
             // 
-            // ctmScale
-            // 
-            this.ctmScale.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.ctmScaleUpdate,
-            this.toolStripSeparator1,
-            this.ctmScaleDel,
-            this.ctmScalePrint,
-            this.ctmScalePayment,
-            this.ctmChangeScaleInfo,
-            this.toolStripSeparator2,
-            this.mnuConfig,
-            this.ctmScaleClone1});
-            this.ctmScale.Name = "ctmScale";
-            this.ctmScale.Size = new System.Drawing.Size(180, 170);
-            // 
-            // ctmScaleUpdate
-            // 
-            this.ctmScaleUpdate.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.ctmScaleUpdate.Name = "ctmScaleUpdate";
-            this.ctmScaleUpdate.Size = new System.Drawing.Size(179, 22);
-            this.ctmScaleUpdate.Text = "Cập nhật thông tin";
-            this.ctmScaleUpdate.Click += new System.EventHandler(this.ctmScaleUpdate_Click);
-            // 
-            // toolStripSeparator1
-            // 
-            this.toolStripSeparator1.Name = "toolStripSeparator1";
-            this.toolStripSeparator1.Size = new System.Drawing.Size(176, 6);
-            // 
-            // ctmScaleDel
-            // 
-            this.ctmScaleDel.Font = new System.Drawing.Font("Arial", 9F);
-            this.ctmScaleDel.Name = "ctmScaleDel";
-            this.ctmScaleDel.Size = new System.Drawing.Size(179, 22);
-            this.ctmScaleDel.Text = "Xóa phiếu";
-            this.ctmScaleDel.Click += new System.EventHandler(this.ctmScaleDel_Click);
-            // 
-            // ctmScalePrint
-            // 
-            this.ctmScalePrint.Font = new System.Drawing.Font("Arial", 9F);
-            this.ctmScalePrint.Name = "ctmScalePrint";
-            this.ctmScalePrint.Size = new System.Drawing.Size(179, 22);
-            this.ctmScalePrint.Text = "In phiếu cân";
-            this.ctmScalePrint.Click += new System.EventHandler(this.ctmScalePrint_Click);
-            // 
-            // ctmScalePayment
-            // 
-            this.ctmScalePayment.Font = new System.Drawing.Font("Arial", 9F);
-            this.ctmScalePayment.Name = "ctmScalePayment";
-            this.ctmScalePayment.Size = new System.Drawing.Size(179, 22);
-            this.ctmScalePayment.Text = "Thanh toán";
-            this.ctmScalePayment.Click += new System.EventHandler(this.ctmScalePayment_Click);
-            // 
-            // ctmChangeScaleInfo
-            // 
-            this.ctmChangeScaleInfo.Name = "ctmChangeScaleInfo";
-            this.ctmChangeScaleInfo.Size = new System.Drawing.Size(179, 22);
-            this.ctmChangeScaleInfo.Text = "Sửa phiếu cân";
-            this.ctmChangeScaleInfo.Click += new System.EventHandler(this.ctmChangeScaleInfo_Click);
-            // 
-            // toolStripSeparator2
-            // 
-            this.toolStripSeparator2.Name = "toolStripSeparator2";
-            this.toolStripSeparator2.Size = new System.Drawing.Size(176, 6);
-            // 
-            // mnuConfig
-            // 
-            this.mnuConfig.Name = "mnuConfig";
-            this.mnuConfig.Size = new System.Drawing.Size(179, 22);
-            this.mnuConfig.Text = "Cấu hình danh sách";
-            this.mnuConfig.Click += new System.EventHandler(this.mnuConfig_Click);
-            // 
-            // ctmScaleClone1
-            // 
-            this.ctmScaleClone1.Name = "ctmScaleClone1";
-            this.ctmScaleClone1.Size = new System.Drawing.Size(179, 22);
-            this.ctmScaleClone1.Text = "Nhân bản cân lần 1";
-            this.ctmScaleClone1.Click += new System.EventHandler(this.ctmScaleClone1_Click);
-            // 
-            // ckbBarrier
-            // 
-            this.ckbBarrier.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.ckbBarrier.AutoSize = true;
-            this.ckbBarrier.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.ckbBarrier.Checked = true;
-            this.ckbBarrier.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.ckbBarrier.Enabled = false;
-            this.ckbBarrier.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.ckbBarrier.Location = new System.Drawing.Point(264, 72);
-            this.ckbBarrier.Name = "ckbBarrier";
-            this.ckbBarrier.Size = new System.Drawing.Size(66, 19);
-            this.ckbBarrier.TabIndex = 32;
-            this.ckbBarrier.Text = "Barrier";
-            this.ckbBarrier.UseVisualStyleBackColor = false;
-            // 
-            // ckbCard
-            // 
-            this.ckbCard.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.ckbCard.AutoSize = true;
-            this.ckbCard.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.ckbCard.Checked = true;
-            this.ckbCard.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.ckbCard.Enabled = false;
-            this.ckbCard.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.ckbCard.Location = new System.Drawing.Point(411, 72);
-            this.ckbCard.Name = "ckbCard";
-            this.ckbCard.Size = new System.Drawing.Size(63, 19);
-            this.ckbCard.TabIndex = 34;
-            this.ckbCard.Text = "Thẻ từ";
-            this.ckbCard.UseVisualStyleBackColor = false;
-            // 
-            // ckbSensor
-            // 
-            this.ckbSensor.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.ckbSensor.AutoSize = true;
-            this.ckbSensor.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.ckbSensor.Checked = true;
-            this.ckbSensor.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.ckbSensor.Enabled = false;
-            this.ckbSensor.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.ckbSensor.Location = new System.Drawing.Point(479, 72);
-            this.ckbSensor.Name = "ckbSensor";
-            this.ckbSensor.Size = new System.Drawing.Size(79, 19);
-            this.ckbSensor.TabIndex = 35;
-            this.ckbSensor.Text = "Cảm biến";
-            this.ckbSensor.UseVisualStyleBackColor = false;
-            // 
-            // ckbLamp
-            // 
-            this.ckbLamp.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.ckbLamp.AutoSize = true;
-            this.ckbLamp.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.ckbLamp.Checked = true;
-            this.ckbLamp.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.ckbLamp.Enabled = false;
-            this.ckbLamp.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.ckbLamp.Location = new System.Drawing.Point(563, 72);
-            this.ckbLamp.Name = "ckbLamp";
-            this.ckbLamp.Size = new System.Drawing.Size(76, 19);
-            this.ckbLamp.TabIndex = 36;
-            this.ckbLamp.Text = "Đèn hiệu";
-            this.ckbLamp.UseVisualStyleBackColor = false;
-            // 
-            // ckbSpeak
-            // 
-            this.ckbSpeak.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.ckbSpeak.AutoSize = true;
-            this.ckbSpeak.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.ckbSpeak.Checked = true;
-            this.ckbSpeak.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.ckbSpeak.Enabled = false;
-            this.ckbSpeak.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.ckbSpeak.Location = new System.Drawing.Point(644, 72);
-            this.ckbSpeak.Name = "ckbSpeak";
-            this.ckbSpeak.Size = new System.Drawing.Size(71, 19);
-            this.ckbSpeak.TabIndex = 37;
-            this.ckbSpeak.Text = "Còi hiệu";
-            this.ckbSpeak.UseVisualStyleBackColor = false;
-            // 
-            // ckbCamera
-            // 
-            this.ckbCamera.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.ckbCamera.AutoSize = true;
-            this.ckbCamera.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.ckbCamera.Checked = true;
-            this.ckbCamera.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.ckbCamera.Enabled = false;
-            this.ckbCamera.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.ckbCamera.Location = new System.Drawing.Point(335, 72);
-            this.ckbCamera.Name = "ckbCamera";
-            this.ckbCamera.Size = new System.Drawing.Size(71, 19);
-            this.ckbCamera.TabIndex = 33;
-            this.ckbCamera.Text = "Camera";
-            this.ckbCamera.UseVisualStyleBackColor = false;
-            // 
-            // cbbStatusScale
-            // 
-            this.cbbStatusScale.BackColor = System.Drawing.SystemColors.Control;
-            this.cbbStatusScale.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cbbStatusScale.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cbbStatusScale.Font = new System.Drawing.Font("Arial", 11F, System.Drawing.FontStyle.Bold);
-            this.cbbStatusScale.FormattingEnabled = true;
-            this.cbbStatusScale.Items.AddRange(new object[] {
-            "Xem phiếu cân lần 1",
-            "Xem phiếu cân lần 2",
-            "Xem phiếu cân lần 1 và 2"});
-            this.cbbStatusScale.Location = new System.Drawing.Point(149, 389);
-            this.cbbStatusScale.Name = "cbbStatusScale";
-            this.cbbStatusScale.Size = new System.Drawing.Size(198, 26);
-            this.cbbStatusScale.TabIndex = 101;
-            // 
-            // btnSearch
-            // 
-            this.btnSearch.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnSearch.BackColor = System.Drawing.Color.Transparent;
-            this.btnSearch.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnSearch.FlatAppearance.BorderSize = 0;
-            this.btnSearch.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnSearch.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnSearch.Image = ((System.Drawing.Image)(resources.GetObject("btnSearch.Image")));
-            this.btnSearch.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnSearch.Location = new System.Drawing.Point(671, 391);
-            this.btnSearch.Name = "btnSearch";
-            this.btnSearch.Size = new System.Drawing.Size(55, 22);
-            this.btnSearch.TabIndex = 26;
-            this.btnSearch.Text = "Tìm";
-            this.btnSearch.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnSearch.UseVisualStyleBackColor = false;
-            this.btnSearch.Click += new System.EventHandler(this.btnSearch_Click);
-            // 
-            // txtSearchKey
-            // 
-            this.txtSearchKey.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtSearchKey.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtSearchKey.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold);
-            this.txtSearchKey.Location = new System.Drawing.Point(353, 389);
-            this.txtSearchKey.Name = "txtSearchKey";
-            this.txtSearchKey.Size = new System.Drawing.Size(375, 26);
-            this.txtSearchKey.TabIndex = 25;
-            this.txtSearchKey.TextChanged += new System.EventHandler(this.txtSearchKey_TextChanged);
-            // 
-            // cbbTypeIdSearch
-            // 
-            this.cbbTypeIdSearch.BackColor = System.Drawing.SystemColors.Control;
-            this.cbbTypeIdSearch.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cbbTypeIdSearch.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cbbTypeIdSearch.Font = new System.Drawing.Font("Arial", 11F, System.Drawing.FontStyle.Bold);
-            this.cbbTypeIdSearch.FormattingEnabled = true;
-            this.cbbTypeIdSearch.Items.AddRange(new object[] {
-            "Nhập hàng",
-            "Xuất hàng",
-            "Dịch vụ",
-            "Trung chuyển",
-            "Khác",
-            "Tất cả loại phiếu"});
-            this.cbbTypeIdSearch.Location = new System.Drawing.Point(6, 389);
-            this.cbbTypeIdSearch.Name = "cbbTypeIdSearch";
-            this.cbbTypeIdSearch.Size = new System.Drawing.Size(138, 26);
-            this.cbbTypeIdSearch.TabIndex = 44;
-            this.cbbTypeIdSearch.SelectedIndexChanged += new System.EventHandler(this.cbbTypeIdSearch_SelectedIndexChanged);
-            // 
-            // btnAdd
-            // 
-            this.btnAdd.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnAdd.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnAdd.Location = new System.Drawing.Point(97, 70);
-            this.btnAdd.Name = "btnAdd";
-            this.btnAdd.Size = new System.Drawing.Size(83, 30);
-            this.btnAdd.TabIndex = 24;
-            this.btnAdd.Text = "Thêm [F4]";
-            this.btnAdd.UseVisualStyleBackColor = true;
-            this.btnAdd.Click += new System.EventHandler(this.btnAdd_Click);
-            // 
-            // btnScale1
-            // 
-            this.btnScale1.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnScale1.Enabled = false;
-            this.btnScale1.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnScale1.Location = new System.Drawing.Point(193, 70);
-            this.btnScale1.Name = "btnScale1";
-            this.btnScale1.Size = new System.Drawing.Size(80, 30);
-            this.btnScale1.TabIndex = 21;
-            this.btnScale1.Text = "Cân lần 1";
-            this.btnScale1.UseVisualStyleBackColor = true;
-            this.btnScale1.Click += new System.EventHandler(this.btnScale1_Click);
-            // 
-            // btnScale2
-            // 
-            this.btnScale2.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnScale2.Enabled = false;
-            this.btnScale2.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnScale2.Location = new System.Drawing.Point(289, 70);
-            this.btnScale2.Name = "btnScale2";
-            this.btnScale2.Size = new System.Drawing.Size(79, 30);
-            this.btnScale2.TabIndex = 22;
-            this.btnScale2.Text = "Cân lần 2";
-            this.btnScale2.UseVisualStyleBackColor = true;
-            this.btnScale2.Click += new System.EventHandler(this.btnScale2_Click);
-            // 
-            // btnClose
-            // 
-            this.btnClose.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.btnClose.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnClose.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnClose.Location = new System.Drawing.Point(578, 663);
-            this.btnClose.Name = "btnClose";
-            this.btnClose.Size = new System.Drawing.Size(95, 30);
-            this.btnClose.TabIndex = 31;
-            this.btnClose.Text = "Đóng [ ESC ]";
-            this.btnClose.UseVisualStyleBackColor = true;
-            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
-            // 
-            // btnPrint
-            // 
-            this.btnPrint.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.btnPrint.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnPrint.Enabled = false;
-            this.btnPrint.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnPrint.Location = new System.Drawing.Point(100, 663);
-            this.btnPrint.Name = "btnPrint";
-            this.btnPrint.Size = new System.Drawing.Size(95, 30);
-            this.btnPrint.TabIndex = 28;
-            this.btnPrint.Text = "In phiếu cân";
-            this.btnPrint.UseVisualStyleBackColor = true;
-            this.btnPrint.Click += new System.EventHandler(this.btnPrint_Click);
-            // 
-            // btnDel
-            // 
-            this.btnDel.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.btnDel.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnDel.Enabled = false;
-            this.btnDel.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnDel.Location = new System.Drawing.Point(4, 663);
-            this.btnDel.Name = "btnDel";
-            this.btnDel.Size = new System.Drawing.Size(92, 30);
-            this.btnDel.TabIndex = 30;
-            this.btnDel.Text = "Xóa phiếu";
-            this.btnDel.UseVisualStyleBackColor = true;
-            this.btnDel.Click += new System.EventHandler(this.btnDel_Click);
-            // 
-            // serialPort1
-            // 
-            this.serialPort1.DataReceived += new System.IO.Ports.SerialDataReceivedEventHandler(this.serialPort1_DataReceived);
-            // 
-            // btnPayment
-            // 
-            this.btnPayment.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.btnPayment.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnPayment.Enabled = false;
-            this.btnPayment.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnPayment.Location = new System.Drawing.Point(199, 663);
-            this.btnPayment.Name = "btnPayment";
-            this.btnPayment.Size = new System.Drawing.Size(94, 30);
-            this.btnPayment.TabIndex = 29;
-            this.btnPayment.Text = "Thanh toán";
-            this.btnPayment.UseVisualStyleBackColor = true;
-            this.btnPayment.Click += new System.EventHandler(this.btnPayment_Click);
-            // 
-            // btnScaleCancel
-            // 
-            this.btnScaleCancel.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnScaleCancel.Enabled = false;
-            this.btnScaleCancel.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnScaleCancel.Image = ((System.Drawing.Image)(resources.GetObject("btnScaleCancel.Image")));
-            this.btnScaleCancel.Location = new System.Drawing.Point(386, 70);
-            this.btnScaleCancel.Name = "btnScaleCancel";
-            this.btnScaleCancel.Size = new System.Drawing.Size(40, 30);
-            this.btnScaleCancel.TabIndex = 23;
-            this.btnScaleCancel.UseVisualStyleBackColor = true;
-            this.btnScaleCancel.Click += new System.EventHandler(this.btnScaleCancel_Click);
-            // 
-            // txtWeightTX
-            // 
-            this.txtWeightTX.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtWeightTX.BackColor = System.Drawing.SystemColors.Control;
-            this.txtWeightTX.Font = new System.Drawing.Font("Arial", 14F);
-            this.txtWeightTX.Location = new System.Drawing.Point(709, 664);
-            this.txtWeightTX.Name = "txtWeightTX";
-            this.txtWeightTX.Size = new System.Drawing.Size(28, 29);
-            this.txtWeightTX.TabIndex = 98;
-            this.txtWeightTX.Text = "0";
-            this.txtWeightTX.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
-            // 
-            // btnSaveChange
-            // 
-            this.btnSaveChange.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.btnSaveChange.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnSaveChange.Enabled = false;
-            this.btnSaveChange.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnSaveChange.Location = new System.Drawing.Point(297, 663);
-            this.btnSaveChange.Name = "btnSaveChange";
-            this.btnSaveChange.Size = new System.Drawing.Size(149, 30);
-            this.btnSaveChange.TabIndex = 100;
-            this.btnSaveChange.Text = "Lưu thông tin phiếu cân";
-            this.btnSaveChange.UseVisualStyleBackColor = true;
-            this.btnSaveChange.Click += new System.EventHandler(this.btnSaveChange_Click);
-            // 
-            // groupBox2
-            // 
-            this.groupBox2.Controls.Add(this.btnAutoSyncGSKS);
-            this.groupBox2.Controls.Add(this.label13);
-            this.groupBox2.Controls.Add(this.label24);
-            this.groupBox2.Controls.Add(this.btnConnectCom);
-            this.groupBox2.Controls.Add(this.lblScaleInfo);
-            this.groupBox2.Controls.Add(this.lblUnit);
-            this.groupBox2.Controls.Add(this.btnAdd);
-            this.groupBox2.Controls.Add(this.btnScale1);
-            this.groupBox2.Controls.Add(this.btnScale2);
-            this.groupBox2.Controls.Add(this.btnScaleCancel);
-            this.groupBox2.Font = new System.Drawing.Font("Arial", 9.75F, System.Drawing.FontStyle.Bold);
-            this.groupBox2.Location = new System.Drawing.Point(3, 0);
-            this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Size = new System.Drawing.Size(558, 112);
-            this.groupBox2.TabIndex = 1;
-            this.groupBox2.TabStop = false;
-            // 
-            // btnAutoSyncGSKS
-            // 
-            this.btnAutoSyncGSKS.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.btnAutoSyncGSKS.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnAutoSyncGSKS.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnAutoSyncGSKS.Location = new System.Drawing.Point(3, 12);
-            this.btnAutoSyncGSKS.Name = "btnAutoSyncGSKS";
-            this.btnAutoSyncGSKS.Size = new System.Drawing.Size(90, 88);
-            this.btnAutoSyncGSKS.TabIndex = 110;
-            this.btnAutoSyncGSKS.Text = "Đang bật đồng bộ sở";
-            this.btnAutoSyncGSKS.UseVisualStyleBackColor = true;
-            this.btnAutoSyncGSKS.Click += new System.EventHandler(this.btnAutoSyncGSKS_Click);
-            // 
-            // label13
-            // 
-            this.label13.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.label13.BackColor = System.Drawing.SystemColors.Control;
-            this.label13.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.label13.Enabled = false;
-            this.label13.Font = new System.Drawing.Font("Arial", 14F, System.Drawing.FontStyle.Bold);
-            this.label13.Location = new System.Drawing.Point(427, 71);
-            this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(123, 30);
-            this.label13.TabIndex = 105;
-            this.label13.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label24
-            // 
-            this.label24.AutoSize = true;
-            this.label24.BackColor = System.Drawing.SystemColors.ControlLightLight;
-            this.label24.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold);
-            this.label24.Location = new System.Drawing.Point(390, 18);
-            this.label24.Name = "label24";
-            this.label24.Size = new System.Drawing.Size(31, 19);
-            this.label24.TabIndex = 101;
-            this.label24.Text = "Kg";
-            // 
-            // groupBox3
-            // 
-            this.groupBox3.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.groupBox3.Controls.Add(this.cbbType);
-            this.groupBox3.Controls.Add(this.label1);
-            this.groupBox3.Font = new System.Drawing.Font("Arial", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox3.Location = new System.Drawing.Point(566, 0);
-            this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Size = new System.Drawing.Size(173, 63);
-            this.groupBox3.TabIndex = 102;
-            this.groupBox3.TabStop = false;
-            // 
-            // cameraPreview3
-            // 
-            this.cameraPreview3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.cameraPreview3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.cameraPreview3.Location = new System.Drawing.Point(3, 431);
-            this.cameraPreview3.Name = "cameraPreview3";
-            this.cameraPreview3.Size = new System.Drawing.Size(345, 206);
-            this.cameraPreview3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.cameraPreview3.TabIndex = 103;
-            this.cameraPreview3.TabStop = false;
-            // 
-            // ptbImg1
-            // 
-            this.ptbImg1.BackColor = System.Drawing.SystemColors.Control;
-            this.ptbImg1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.ptbImg1.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.ptbImg1.Location = new System.Drawing.Point(80, 334);
-            this.ptbImg1.Name = "ptbImg1";
-            this.ptbImg1.Size = new System.Drawing.Size(45, 41);
-            this.ptbImg1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.ptbImg1.TabIndex = 105;
-            this.ptbImg1.TabStop = false;
-            // 
-            // ptbImg2
-            // 
-            this.ptbImg2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.ptbImg2.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.ptbImg2.Location = new System.Drawing.Point(130, 334);
-            this.ptbImg2.Name = "ptbImg2";
-            this.ptbImg2.Size = new System.Drawing.Size(45, 41);
-            this.ptbImg2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.ptbImg2.TabIndex = 106;
-            this.ptbImg2.TabStop = false;
-            // 
-            // label22
-            // 
-            this.label22.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.label22.BackColor = System.Drawing.SystemColors.ButtonFace;
-            this.label22.Font = new System.Drawing.Font("Arial", 8.2F, System.Drawing.FontStyle.Bold);
-            this.label22.Location = new System.Drawing.Point(3, 378);
-            this.label22.Name = "label22";
-            this.label22.Size = new System.Drawing.Size(736, 45);
-            this.label22.TabIndex = 108;
-            // 
-            // ptbImg3
-            // 
-            this.ptbImg3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.ptbImg3.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.ptbImg3.Location = new System.Drawing.Point(180, 334);
-            this.ptbImg3.Name = "ptbImg3";
-            this.ptbImg3.Size = new System.Drawing.Size(45, 41);
-            this.ptbImg3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.ptbImg3.TabIndex = 111;
-            this.ptbImg3.TabStop = false;
-            // 
-            // spcMain
-            // 
-            this.spcMain.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.spcMain.IsSplitterFixed = true;
-            this.spcMain.Location = new System.Drawing.Point(0, 0);
-            this.spcMain.Name = "spcMain";
-            // 
-            // spcMain.Panel1
-            // 
-            this.spcMain.Panel1.Controls.Add(this.btnUpdateBiXe);
-            this.spcMain.Panel1.Controls.Add(this.lblMsg);
-            this.spcMain.Panel1.Controls.Add(this.grbBillScale);
-            this.spcMain.Panel1.Controls.Add(this.groupBox2);
-            this.spcMain.Panel1.Controls.Add(this.groupBox3);
-            this.spcMain.Panel1.Controls.Add(this.txtWeightTX);
-            this.spcMain.Panel1.Controls.Add(this.btnSaveChange);
-            this.spcMain.Panel1.Controls.Add(this.btnClose);
-            this.spcMain.Panel1.Controls.Add(this.cbbStatusScale);
-            this.spcMain.Panel1.Controls.Add(this.btnPayment);
-            this.spcMain.Panel1.Controls.Add(this.btnSearch);
-            this.spcMain.Panel1.Controls.Add(this.btnPrint);
-            this.spcMain.Panel1.Controls.Add(this.btnDel);
-            this.spcMain.Panel1.Controls.Add(this.txtSearchKey);
-            this.spcMain.Panel1.Controls.Add(this.grpScale);
-            this.spcMain.Panel1.Controls.Add(this.cbbTypeIdSearch);
-            this.spcMain.Panel1.Controls.Add(this.label22);
-            // 
-            // spcMain.Panel2
-            // 
-            this.spcMain.Panel2.Controls.Add(this.txtLogTest);
-            this.spcMain.Panel2.Controls.Add(this.cameraPreview1);
-            this.spcMain.Panel2.Controls.Add(this.cameraPreview3);
-            this.spcMain.Panel2.Controls.Add(this.cameraPreview2);
-            this.spcMain.Panel2.Controls.Add(this.ptbImg3);
-            this.spcMain.Panel2.Controls.Add(this.ptbImg2);
-            this.spcMain.Panel2.Controls.Add(this.ptbImg1);
-            this.spcMain.Panel2MinSize = 4;
-            this.spcMain.Size = new System.Drawing.Size(1095, 700);
-            this.spcMain.SplitterDistance = 740;
-            this.spcMain.TabIndex = 114;
-            // 
-            // btnUpdateBiXe
-            // 
-            this.btnUpdateBiXe.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.btnUpdateBiXe.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnUpdateBiXe.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnUpdateBiXe.Location = new System.Drawing.Point(452, 664);
-            this.btnUpdateBiXe.Name = "btnUpdateBiXe";
-            this.btnUpdateBiXe.Size = new System.Drawing.Size(92, 30);
-            this.btnUpdateBiXe.TabIndex = 111;
-            this.btnUpdateBiXe.Text = "Cập nhật bì";
-            this.btnUpdateBiXe.UseVisualStyleBackColor = true;
-            this.btnUpdateBiXe.Click += new System.EventHandler(this.btnUpdateBiXe_Click);
-            // 
-            // lblMsg
-            // 
-            this.lblMsg.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblMsg.Font = new System.Drawing.Font("Arial", 11F, System.Drawing.FontStyle.Bold);
-            this.lblMsg.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
-            this.lblMsg.Location = new System.Drawing.Point(567, 70);
-            this.lblMsg.Name = "lblMsg";
-            this.lblMsg.Size = new System.Drawing.Size(172, 42);
-            this.lblMsg.TabIndex = 109;
-            this.lblMsg.Text = "-/-";
-            this.lblMsg.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // txtLogTest
-            // 
-            this.txtLogTest.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtLogTest.Location = new System.Drawing.Point(4, 638);
-            this.txtLogTest.Multiline = true;
-            this.txtLogTest.Name = "txtLogTest";
-            this.txtLogTest.ReadOnly = true;
-            this.txtLogTest.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.txtLogTest.Size = new System.Drawing.Size(344, 55);
-            this.txtLogTest.TabIndex = 115;
-            // 
-            // closeGlyphButton1
-            // 
-            this.closeGlyphButton1.BackColor = System.Drawing.Color.Transparent;
-            this.closeGlyphButton1.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.closeGlyphButton1.GlyphColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(122)))), ((int)(((byte)(147)))));
-            this.closeGlyphButton1.HoverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
-            this.closeGlyphButton1.HoverGlyphColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(58)))), ((int)(((byte)(58)))));
-            this.closeGlyphButton1.Location = new System.Drawing.Point(524, 96);
-            this.closeGlyphButton1.Name = "closeGlyphButton1";
-            this.closeGlyphButton1.Size = new System.Drawing.Size(75, 23);
-            this.closeGlyphButton1.TabIndex = 110;
-            this.closeGlyphButton1.Text = "closeGlyphButton1";
+            // clmWeightImpurityPercent
+            // 
+            this.clmWeightImpurityPercent.DataPropertyName = "WeightImpurityPercent";
+            this.clmWeightImpurityPercent.HeaderText = "WeightImpurityPercent";
+            this.clmWeightImpurityPercent.Name = "clmWeightImpurityPercent";
+            this.clmWeightImpurityPercent.ReadOnly = true;
+            this.clmWeightImpurityPercent.Visible = false;
+            // 
+            // chkAutoProduct
+            // 
+            this.chkAutoProduct.AutoSize = true;
+            this.chkAutoProduct.Checked = true;
+            this.chkAutoProduct.CheckState = System.Windows.Forms.CheckState.Checked;
+            this.chkAutoProduct.Location = new System.Drawing.Point(340, 198);
+            this.chkAutoProduct.Name = "chkAutoProduct";
+            this.chkAutoProduct.Size = new System.Drawing.Size(141, 19);
+            this.chkAutoProduct.TabIndex = 48;
+            this.chkAutoProduct.Text = "Gợi ý chọn hàng hóa";
+            this.chkAutoProduct.UseVisualStyleBackColor = true;
             // 
             // frmScaleOffline
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1100, 700);
+            this.ClientSize = new System.Drawing.Size(1364, 700);
             this.Controls.Add(this.spcMain);
             this.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
@@ -1997,6 +2025,9 @@ namespace SGS
         private System.Windows.Forms.Label lblMsg;
         private CloseGlyphButton closeGlyphButton1;
         private System.Windows.Forms.Button btnAutoSyncGSKS;
+        private System.Windows.Forms.TextBox txtLogTest;
+        private System.Windows.Forms.ToolStripMenuItem ctmScaleClone1;
+        private System.Windows.Forms.Button btnUpdateBiXe;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvScaleCreatedOn;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvScaleIndexInDay;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvScaleVehicle;
@@ -2032,8 +2063,7 @@ namespace SGS
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvScalemoneyDiscount;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvScalemoneyDebt;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvScalestatusPayment;
-        private System.Windows.Forms.TextBox txtLogTest;
-        private System.Windows.Forms.ToolStripMenuItem ctmScaleClone1;
-        private System.Windows.Forms.Button btnUpdateBiXe;
+        private System.Windows.Forms.DataGridViewTextBoxColumn clmWeightImpurityPercent;
+        private System.Windows.Forms.CheckBox chkAutoProduct;
     }
 }

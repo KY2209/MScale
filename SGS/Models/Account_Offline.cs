@@ -357,5 +357,27 @@ namespace SGS.Models
             }
         }
         #endregion
+
+        public void ALTERTABLE(string fieldName)
+        {
+            DataTable objTable = new DataTable();
+            SqlConnection sqlCon = new SqlConnection(Function_Offline.SQL_CON);
+            try
+            {
+                sqlCon.Open();
+                SqlCommand Cmd = sqlCon.CreateCommand();
+                Cmd.CommandText = $@"  ALTER TABLE [dbo].tblScale
+                        ALTER COLUMN {fieldName} DECIMAL(18, 2) NULL";
+                Cmd.ExecuteNonQuery();
+            }
+            catch (Exception Ex)
+            {
+            }
+            finally
+            {
+                sqlCon.Close();
+                sqlCon.Dispose();
+            }
+        }
     }
 }
