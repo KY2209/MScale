@@ -30,6 +30,7 @@ namespace SGS.Scale
         private void InitializeComponent()
         {
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.ckbRecommend = new System.Windows.Forms.CheckBox();
             this.cbkImpurity = new System.Windows.Forms.CheckBox();
             this.ckbScaleOneTimes = new System.Windows.Forms.CheckBox();
             this.cbbType = new System.Windows.Forms.ComboBox();
@@ -50,7 +51,6 @@ namespace SGS.Scale
             this.label1 = new System.Windows.Forms.Label();
             this.cbbScaleBillType = new System.Windows.Forms.ComboBox();
             this.btnSaveBill = new System.Windows.Forms.Button();
-            this.ckbRecommend = new System.Windows.Forms.CheckBox();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
             this.groupBox3.SuspendLayout();
@@ -78,6 +78,17 @@ namespace SGS.Scale
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Cấu hình chế độ cân/ thanh toán/ công nợ";
             // 
+            // ckbRecommend
+            // 
+            this.ckbRecommend.AutoSize = true;
+            this.ckbRecommend.Font = new System.Drawing.Font("Arial", 9F);
+            this.ckbRecommend.Location = new System.Drawing.Point(630, 75);
+            this.ckbRecommend.Name = "ckbRecommend";
+            this.ckbRecommend.Size = new System.Drawing.Size(280, 19);
+            this.ckbRecommend.TabIndex = 21;
+            this.ckbRecommend.Text = "Gợi ý thông tin khách hàng khi chọn lại biển số";
+            this.ckbRecommend.UseVisualStyleBackColor = true;
+            // 
             // cbkImpurity
             // 
             this.cbkImpurity.AutoSize = true;
@@ -88,6 +99,7 @@ namespace SGS.Scale
             this.cbkImpurity.TabIndex = 20;
             this.cbkImpurity.Text = "Có tạp chất";
             this.cbkImpurity.UseVisualStyleBackColor = true;
+            this.cbkImpurity.Visible = false;
             // 
             // ckbScaleOneTimes
             // 
@@ -336,17 +348,6 @@ namespace SGS.Scale
             this.btnSaveBill.Text = "Lưu thông tin";
             this.btnSaveBill.UseVisualStyleBackColor = true;
             this.btnSaveBill.Click += new System.EventHandler(this.btnSaveBill_Click);
-            // 
-            // ckbRecommend
-            // 
-            this.ckbRecommend.AutoSize = true;
-            this.ckbRecommend.Font = new System.Drawing.Font("Arial", 9F);
-            this.ckbRecommend.Location = new System.Drawing.Point(630, 75);
-            this.ckbRecommend.Name = "ckbRecommend";
-            this.ckbRecommend.Size = new System.Drawing.Size(280, 19);
-            this.ckbRecommend.TabIndex = 21;
-            this.ckbRecommend.Text = "Gợi ý thông tin khách hàng khi chọn lại biển số";
-            this.ckbRecommend.UseVisualStyleBackColor = true;
             // 
             // frmScaleConfigManegement
             // 

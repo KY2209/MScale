@@ -1427,7 +1427,7 @@
                                   <Style>
                                     <FontFamily>times New Roman</FontFamily>
                                     <FontSize>12pt</FontSize>
-                                    <Format>f1</Format>
+                                    <Format>f0</Format>
                                   </Style>
                                 </TextRun>
                               </TextRuns>

@@ -44,6 +44,7 @@ namespace SGS
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle11 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle12 = new System.Windows.Forms.DataGridViewCellStyle();
             this.grbBillScale = new System.Windows.Forms.GroupBox();
+            this.chkAutoProduct = new System.Windows.Forms.CheckBox();
             this.btnAddVehicle = new System.Windows.Forms.Button();
             this.btnAddItems2 = new System.Windows.Forms.Button();
             this.btnAddItems1 = new System.Windows.Forms.Button();
@@ -179,7 +180,6 @@ namespace SGS
             this.dgvScalemoneyDebt = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dgvScalestatusPayment = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.clmWeightImpurityPercent = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.chkAutoProduct = new System.Windows.Forms.CheckBox();
             this.grbBillScale.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.cameraPreview1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.cameraPreview2)).BeginInit();
@@ -246,6 +246,18 @@ namespace SGS
             this.grbBillScale.TabIndex = 0;
             this.grbBillScale.TabStop = false;
             this.grbBillScale.Text = "Thông tin đơn hàng";
+            // 
+            // chkAutoProduct
+            // 
+            this.chkAutoProduct.AutoSize = true;
+            this.chkAutoProduct.Checked = true;
+            this.chkAutoProduct.CheckState = System.Windows.Forms.CheckState.Checked;
+            this.chkAutoProduct.Location = new System.Drawing.Point(340, 198);
+            this.chkAutoProduct.Name = "chkAutoProduct";
+            this.chkAutoProduct.Size = new System.Drawing.Size(141, 19);
+            this.chkAutoProduct.TabIndex = 48;
+            this.chkAutoProduct.Text = "Gợi ý chọn hàng hóa";
+            this.chkAutoProduct.UseVisualStyleBackColor = true;
             // 
             // btnAddVehicle
             // 
@@ -1638,7 +1650,7 @@ namespace SGS
             this.dgvScaleProductNumber.DataPropertyName = "productNumber";
             dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
             dataGridViewCellStyle8.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
-            dataGridViewCellStyle8.Format = "N2";
+            dataGridViewCellStyle8.Format = "N0";
             dataGridViewCellStyle8.NullValue = null;
             this.dgvScaleProductNumber.DefaultCellStyle = dataGridViewCellStyle8;
             this.dgvScaleProductNumber.HeaderText = "KL hàng";
@@ -1871,18 +1883,6 @@ namespace SGS
             this.clmWeightImpurityPercent.ReadOnly = true;
             this.clmWeightImpurityPercent.Visible = false;
             // 
-            // chkAutoProduct
-            // 
-            this.chkAutoProduct.AutoSize = true;
-            this.chkAutoProduct.Checked = true;
-            this.chkAutoProduct.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.chkAutoProduct.Location = new System.Drawing.Point(340, 198);
-            this.chkAutoProduct.Name = "chkAutoProduct";
-            this.chkAutoProduct.Size = new System.Drawing.Size(141, 19);
-            this.chkAutoProduct.TabIndex = 48;
-            this.chkAutoProduct.Text = "Gợi ý chọn hàng hóa";
-            this.chkAutoProduct.UseVisualStyleBackColor = true;
-            // 
             // frmScaleOffline
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
@@ -2028,6 +2028,7 @@ namespace SGS
         private System.Windows.Forms.TextBox txtLogTest;
         private System.Windows.Forms.ToolStripMenuItem ctmScaleClone1;
         private System.Windows.Forms.Button btnUpdateBiXe;
+        private System.Windows.Forms.CheckBox chkAutoProduct;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvScaleCreatedOn;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvScaleIndexInDay;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvScaleVehicle;
@@ -2064,6 +2065,5 @@ namespace SGS
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvScalemoneyDebt;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvScalestatusPayment;
         private System.Windows.Forms.DataGridViewTextBoxColumn clmWeightImpurityPercent;
-        private System.Windows.Forms.CheckBox chkAutoProduct;
     }
 }

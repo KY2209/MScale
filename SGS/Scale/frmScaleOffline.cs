@@ -302,14 +302,14 @@ namespace SGS
                 this.dgvScale.Columns["dgvScaleTotalMoney"].Visible = Common.ScaleTotalMoney;
 
 
-                if (Common.UseImpurity)
-                {
-                    this.dgvScale.Columns["dgvScaleProductNumber"].DefaultCellStyle.Format = "N" + Common.configVal;
-                }
-                else
-                {
-                    this.dgvScale.Columns["dgvScaleProductNumber"].DefaultCellStyle.Format = "N0";
-                }
+                //if (Common.UseImpurity)
+                //{
+                //    this.dgvScale.Columns["dgvScaleProductNumber"].DefaultCellStyle.Format = "N" + Common.configVal;
+                //}
+                //else
+                //{
+                //    this.dgvScale.Columns["dgvScaleProductNumber"].DefaultCellStyle.Format = "N0";
+                //}
 
                 if (!Common.RecommendAuto) chkAutoProduct.Visible = false;
             }
@@ -1886,6 +1886,7 @@ namespace SGS
             {
                 objScale.WeightImpurityPercent = int.Parse(this.txtPercentageOfImpurities.Text);
                 weightImpurity = objScale.productNumber * float.Parse(this.txtPercentageOfImpurities.Text) / 100;
+                weightImpurity = (float)Math.Round((decimal)weightImpurity, 0, MidpointRounding.AwayFromZero);
             }
             catch
             {
@@ -2024,26 +2025,28 @@ namespace SGS
             objfrmReportsView.Proportion = this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProportion"].Value.ToString();
             // objfrmReportsView.KhoiLuongHang = string.Format("{0:#.###}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleExchange"].Value.ToString()));
 
-            try
-            {
-                if (Common.UseImpurity)
-                {
-                    objfrmReportsView.KhoiLuongHang = string.Format("{0:#,##0.00}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductNumber"].Value?.ToString()));
-                    objfrmReportsView.TapChat = string.Format("{0:#,##0.00}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightImpurity"].Value.ToString()));
-                }
-                else
-                {
-                    objfrmReportsView.KhoiLuongHang = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductNumber"].Value?.ToString()));
-                    objfrmReportsView.TapChat = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightImpurity"].Value.ToString()));
-                }
-            }
-            catch
-            {
-                objfrmReportsView.KhoiLuongHang = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductNumber"].Value?.ToString()));
-                objfrmReportsView.TapChat = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightImpurity"].Value.ToString()));
-            }
-            
-            
+            //try
+            //{
+            //    if (Common.UseImpurity)
+            //    {
+            //        objfrmReportsView.KhoiLuongHang = string.Format("{0:#,##0.00}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductNumber"].Value?.ToString()));
+            //        objfrmReportsView.TapChat = string.Format("{0:#,##0.00}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightImpurity"].Value.ToString()));
+            //    }
+            //    else
+            //    {
+            //        objfrmReportsView.KhoiLuongHang = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductNumber"].Value?.ToString()));
+            //        objfrmReportsView.TapChat = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightImpurity"].Value.ToString()));
+            //    }
+            //}
+            //catch
+            //{
+            //    objfrmReportsView.KhoiLuongHang = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductNumber"].Value?.ToString()));
+            //    objfrmReportsView.TapChat = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightImpurity"].Value.ToString()));
+            //}
+
+            objfrmReportsView.KhoiLuongHang = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductNumber"].Value?.ToString()));
+            objfrmReportsView.TapChat = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightImpurity"].Value.ToString()));
+
             objfrmReportsView.DonGia = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductPrice"].Value.ToString()));
             objfrmReportsView.ThanhTien = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductMoney"].Value.ToString()));  //dgvScaleProductMoney
             objfrmReportsView.NgayCan = DateTime.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleCreatedOn"].Value.ToString()).ToString("dd/MM/yyyy");
@@ -2871,6 +2874,7 @@ namespace SGS
             {
                 WeightImpurityPercent = int.Parse(this.txtPercentageOfImpurities.Text);
                 weightImpurity = productNumber * float.Parse(this.txtPercentageOfImpurities.Text) / 100;
+                weightImpurity = (float)Math.Round((decimal)weightImpurity, 0, MidpointRounding.AwayFromZero);
             }
             catch
             {
@@ -3766,7 +3770,10 @@ namespace SGS
                 decimals = Math.Max(0, Math.Min(28, parsedDecimals));
             }
 
-            decimal rawValue = ((Math.Abs((decimal)weight1 - (decimal)weight2) - (decimal)weightImpurity ) / (decimal)proportion) ;
+            // Làm tròn tạp chất lấy nguyên
+            
+
+            decimal rawValue = ((Math.Abs((decimal)weight1 - (decimal)weight2) - (decimal)weightImpurity) / (decimal)proportion) ;
             decimal rounded = Math.Round(rawValue, decimals, MidpointRounding.AwayFromZero);
 
             return (float)rounded;

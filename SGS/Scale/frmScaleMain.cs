@@ -231,7 +231,8 @@ namespace SGS
 
             try
             {
-                Common.UseImpurity = bool.Parse(this.objConfigXMLSystem.GetKey("UseImpurity"));
+                if(!string.IsNullOrEmpty(this.objConfigXMLSystem.GetKey("UseImpurity")))
+                    Common.UseImpurity = bool.Parse(this.objConfigXMLSystem.GetKey("UseImpurity"));
             }
             catch
             {
