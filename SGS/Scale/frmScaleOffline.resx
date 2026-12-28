@@ -118,6 +118,18 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="btnDVKT.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1
+        MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACwwAAAsMAT9AIsgAAAFPSURBVDhPjZO9K4ZhFMYvy1VC
+        WWRSUhQlGew+BiWTVSEpr0E2Sf4EKUlKBovexW5TFmERZtlQr4iIFJeOzlO30y2GX909Xed3f5zzgBAS
+        ugmtEbok9ESoQmif0Bih2pD9plhUEZol9EHohtAuoWVCG4SOCYnQHqGm3wQlD5UJdYZQvZ/ATnRKqCEK
+        ugi9EtohxLhDwjChT0KbUbBO6I5QR6YosuXv0pYKrvzOMZyjj9ALodFU8ExoJRPO0ULondBcKnjw147h
+        HO2E3gjNpIJDQkeEqjMFkWm/wmAqmPAWWqtiQYq185zQGaG6VGA7HxC6JdSfKTRqvM220Y9MsWgmdOHD
+        skqoh1Cjf7cTnnjxFKFeQpNRUEi2CV37Pe2xjHuXjxAaIvTog2eyH4KCVkLjhOa9XQPJhC76SQyTl2Lx
+        X9hPt+AjbZJKDPyXJZ+f8hdAZ0oW+M7G/wAAAABJRU5ErkJggg==
+</value>
+  </data>
   <data name="btnAddVehicle.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1
@@ -293,6 +305,12 @@
     <value>True</value>
   </metadata>
   <metadata name="clmWeightImpurityPercent.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="clmOperatingEntityId.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="clmOperatingEntityName.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
   <metadata name="ctmScale.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">

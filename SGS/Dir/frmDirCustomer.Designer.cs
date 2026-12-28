@@ -32,16 +32,6 @@ namespace SGS.Dir
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmDirCustomer));
             this.dgvCustomer = new System.Windows.Forms.DataGridView();
-            this.dgvCustomerid = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvCustomerCode = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvCustomerName = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvCustomerAddress = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvCustomerPhone = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvCustomerEmail = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvCustomerDebtFirst = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvCustomerBankAccount = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvCustomerNote = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvCustomerCompanyId = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.btnSearchPartner = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
@@ -68,6 +58,18 @@ namespace SGS.Dir
             this.btnEdit = new System.Windows.Forms.Button();
             this.btnCancel = new System.Windows.Forms.Button();
             this.btnSave = new System.Windows.Forms.Button();
+            this.ckbDVKT = new System.Windows.Forms.CheckBox();
+            this.dgvCustomerid = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvCustomerCode = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvCustomerName = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvCustomerAddress = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvCustomerPhone = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvCustomerEmail = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvCustomerDebtFirst = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvCustomerBankAccount = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvCustomerNote = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvCustomerCompanyId = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.clmDVKT = new System.Windows.Forms.DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)(this.dgvCustomer)).BeginInit();
             this.groupBox1.SuspendLayout();
             this.grbInfo.SuspendLayout();
@@ -105,7 +107,8 @@ namespace SGS.Dir
             this.dgvCustomerDebtFirst,
             this.dgvCustomerBankAccount,
             this.dgvCustomerNote,
-            this.dgvCustomerCompanyId});
+            this.dgvCustomerCompanyId,
+            this.clmDVKT});
             this.dgvCustomer.EnableHeadersVisualStyles = false;
             this.dgvCustomer.Location = new System.Drawing.Point(6, 77);
             this.dgvCustomer.MultiSelect = false;
@@ -119,85 +122,6 @@ namespace SGS.Dir
             this.dgvCustomer.Size = new System.Drawing.Size(988, 260);
             this.dgvCustomer.TabIndex = 3;
             this.dgvCustomer.CellEnter += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvCustomer_CellEnter);
-            // 
-            // dgvCustomerid
-            // 
-            this.dgvCustomerid.DataPropertyName = "id";
-            this.dgvCustomerid.HeaderText = "id";
-            this.dgvCustomerid.Name = "dgvCustomerid";
-            this.dgvCustomerid.ReadOnly = true;
-            this.dgvCustomerid.Visible = false;
-            // 
-            // dgvCustomerCode
-            // 
-            this.dgvCustomerCode.DataPropertyName = "code";
-            this.dgvCustomerCode.HeaderText = "Số hiệu";
-            this.dgvCustomerCode.Name = "dgvCustomerCode";
-            this.dgvCustomerCode.ReadOnly = true;
-            this.dgvCustomerCode.Width = 90;
-            // 
-            // dgvCustomerName
-            // 
-            this.dgvCustomerName.DataPropertyName = "name";
-            this.dgvCustomerName.HeaderText = "Tên khách hàng";
-            this.dgvCustomerName.Name = "dgvCustomerName";
-            this.dgvCustomerName.ReadOnly = true;
-            this.dgvCustomerName.Width = 300;
-            // 
-            // dgvCustomerAddress
-            // 
-            this.dgvCustomerAddress.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.dgvCustomerAddress.DataPropertyName = "address";
-            this.dgvCustomerAddress.HeaderText = "Địa chỉ";
-            this.dgvCustomerAddress.Name = "dgvCustomerAddress";
-            this.dgvCustomerAddress.ReadOnly = true;
-            // 
-            // dgvCustomerPhone
-            // 
-            this.dgvCustomerPhone.DataPropertyName = "phone";
-            this.dgvCustomerPhone.HeaderText = "Số điện thoại";
-            this.dgvCustomerPhone.Name = "dgvCustomerPhone";
-            this.dgvCustomerPhone.ReadOnly = true;
-            // 
-            // dgvCustomerEmail
-            // 
-            this.dgvCustomerEmail.DataPropertyName = "email";
-            this.dgvCustomerEmail.HeaderText = "Địa chỉ Email";
-            this.dgvCustomerEmail.Name = "dgvCustomerEmail";
-            this.dgvCustomerEmail.ReadOnly = true;
-            this.dgvCustomerEmail.Visible = false;
-            // 
-            // dgvCustomerDebtFirst
-            // 
-            this.dgvCustomerDebtFirst.DataPropertyName = "debtFirst";
-            this.dgvCustomerDebtFirst.HeaderText = "debtFirst";
-            this.dgvCustomerDebtFirst.Name = "dgvCustomerDebtFirst";
-            this.dgvCustomerDebtFirst.ReadOnly = true;
-            this.dgvCustomerDebtFirst.Visible = false;
-            // 
-            // dgvCustomerBankAccount
-            // 
-            this.dgvCustomerBankAccount.DataPropertyName = "bankAccount";
-            this.dgvCustomerBankAccount.HeaderText = "bankAccount";
-            this.dgvCustomerBankAccount.Name = "dgvCustomerBankAccount";
-            this.dgvCustomerBankAccount.ReadOnly = true;
-            this.dgvCustomerBankAccount.Visible = false;
-            // 
-            // dgvCustomerNote
-            // 
-            this.dgvCustomerNote.DataPropertyName = "note";
-            this.dgvCustomerNote.HeaderText = "Ghi chú";
-            this.dgvCustomerNote.Name = "dgvCustomerNote";
-            this.dgvCustomerNote.ReadOnly = true;
-            this.dgvCustomerNote.Width = 200;
-            // 
-            // dgvCustomerCompanyId
-            // 
-            this.dgvCustomerCompanyId.DataPropertyName = "companyId";
-            this.dgvCustomerCompanyId.HeaderText = "companyId";
-            this.dgvCustomerCompanyId.Name = "dgvCustomerCompanyId";
-            this.dgvCustomerCompanyId.ReadOnly = true;
-            this.dgvCustomerCompanyId.Visible = false;
             // 
             // groupBox1
             // 
@@ -253,6 +177,7 @@ namespace SGS.Dir
             // 
             this.grbInfo.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.grbInfo.Controls.Add(this.ckbDVKT);
             this.grbInfo.Controls.Add(this.txtNote);
             this.grbInfo.Controls.Add(this.label8);
             this.grbInfo.Controls.Add(this.txtBankAccount);
@@ -400,7 +325,7 @@ namespace SGS.Dir
             this.txtName.Font = new System.Drawing.Font("Arial", 9F);
             this.txtName.Location = new System.Drawing.Point(273, 21);
             this.txtName.Name = "txtName";
-            this.txtName.Size = new System.Drawing.Size(700, 21);
+            this.txtName.Size = new System.Drawing.Size(577, 21);
             this.txtName.TabIndex = 6;
             // 
             // txtCode
@@ -502,6 +427,104 @@ namespace SGS.Dir
             this.btnSave.UseVisualStyleBackColor = true;
             this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
             // 
+            // ckbDVKT
+            // 
+            this.ckbDVKT.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.ckbDVKT.AutoSize = true;
+            this.ckbDVKT.Location = new System.Drawing.Point(856, 23);
+            this.ckbDVKT.Name = "ckbDVKT";
+            this.ckbDVKT.Size = new System.Drawing.Size(118, 19);
+            this.ckbDVKT.TabIndex = 14;
+            this.ckbDVKT.Text = "Đơn vị khai thác";
+            this.ckbDVKT.UseVisualStyleBackColor = true;
+            // 
+            // dgvCustomerid
+            // 
+            this.dgvCustomerid.DataPropertyName = "id";
+            this.dgvCustomerid.HeaderText = "id";
+            this.dgvCustomerid.Name = "dgvCustomerid";
+            this.dgvCustomerid.ReadOnly = true;
+            this.dgvCustomerid.Visible = false;
+            // 
+            // dgvCustomerCode
+            // 
+            this.dgvCustomerCode.DataPropertyName = "code";
+            this.dgvCustomerCode.HeaderText = "Số hiệu";
+            this.dgvCustomerCode.Name = "dgvCustomerCode";
+            this.dgvCustomerCode.ReadOnly = true;
+            this.dgvCustomerCode.Width = 90;
+            // 
+            // dgvCustomerName
+            // 
+            this.dgvCustomerName.DataPropertyName = "name";
+            this.dgvCustomerName.HeaderText = "Tên khách hàng";
+            this.dgvCustomerName.Name = "dgvCustomerName";
+            this.dgvCustomerName.ReadOnly = true;
+            this.dgvCustomerName.Width = 300;
+            // 
+            // dgvCustomerAddress
+            // 
+            this.dgvCustomerAddress.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.dgvCustomerAddress.DataPropertyName = "address";
+            this.dgvCustomerAddress.HeaderText = "Địa chỉ";
+            this.dgvCustomerAddress.Name = "dgvCustomerAddress";
+            this.dgvCustomerAddress.ReadOnly = true;
+            // 
+            // dgvCustomerPhone
+            // 
+            this.dgvCustomerPhone.DataPropertyName = "phone";
+            this.dgvCustomerPhone.HeaderText = "Số điện thoại";
+            this.dgvCustomerPhone.Name = "dgvCustomerPhone";
+            this.dgvCustomerPhone.ReadOnly = true;
+            // 
+            // dgvCustomerEmail
+            // 
+            this.dgvCustomerEmail.DataPropertyName = "email";
+            this.dgvCustomerEmail.HeaderText = "Địa chỉ Email";
+            this.dgvCustomerEmail.Name = "dgvCustomerEmail";
+            this.dgvCustomerEmail.ReadOnly = true;
+            this.dgvCustomerEmail.Visible = false;
+            // 
+            // dgvCustomerDebtFirst
+            // 
+            this.dgvCustomerDebtFirst.DataPropertyName = "debtFirst";
+            this.dgvCustomerDebtFirst.HeaderText = "debtFirst";
+            this.dgvCustomerDebtFirst.Name = "dgvCustomerDebtFirst";
+            this.dgvCustomerDebtFirst.ReadOnly = true;
+            this.dgvCustomerDebtFirst.Visible = false;
+            // 
+            // dgvCustomerBankAccount
+            // 
+            this.dgvCustomerBankAccount.DataPropertyName = "bankAccount";
+            this.dgvCustomerBankAccount.HeaderText = "bankAccount";
+            this.dgvCustomerBankAccount.Name = "dgvCustomerBankAccount";
+            this.dgvCustomerBankAccount.ReadOnly = true;
+            this.dgvCustomerBankAccount.Visible = false;
+            // 
+            // dgvCustomerNote
+            // 
+            this.dgvCustomerNote.DataPropertyName = "note";
+            this.dgvCustomerNote.HeaderText = "Ghi chú";
+            this.dgvCustomerNote.Name = "dgvCustomerNote";
+            this.dgvCustomerNote.ReadOnly = true;
+            this.dgvCustomerNote.Width = 200;
+            // 
+            // dgvCustomerCompanyId
+            // 
+            this.dgvCustomerCompanyId.DataPropertyName = "companyId";
+            this.dgvCustomerCompanyId.HeaderText = "companyId";
+            this.dgvCustomerCompanyId.Name = "dgvCustomerCompanyId";
+            this.dgvCustomerCompanyId.ReadOnly = true;
+            this.dgvCustomerCompanyId.Visible = false;
+            // 
+            // clmDVKT
+            // 
+            this.clmDVKT.DataPropertyName = "OperatingEntity";
+            this.clmDVKT.HeaderText = "Đơn vị khai thác";
+            this.clmDVKT.Name = "clmDVKT";
+            this.clmDVKT.ReadOnly = true;
+            this.clmDVKT.Visible = false;
+            // 
             // frmDirCustomer
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
@@ -564,6 +587,7 @@ namespace SGS.Dir
         private System.Windows.Forms.Button btnEdit;
         private System.Windows.Forms.Button btnCancel;
         private System.Windows.Forms.Button btnSave;
+        private System.Windows.Forms.CheckBox ckbDVKT;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvCustomerid;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvCustomerCode;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvCustomerName;
@@ -574,5 +598,6 @@ namespace SGS.Dir
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvCustomerBankAccount;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvCustomerNote;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvCustomerCompanyId;
+        private System.Windows.Forms.DataGridViewTextBoxColumn clmDVKT;
     }
 }

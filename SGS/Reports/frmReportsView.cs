@@ -22,7 +22,7 @@ namespace SGS.Reports
         public string ReportName = "";
 
         public string SoPhieu = "", SoPhieuTheoNgay = "", ThoiGianCanLan1 = "", ThoiGianCanLan2 = "", TenKhachHang = "", DiaChi = "", SoDienThoai = "", BienSoXe = "", LaiXe = "", HangHoa = "", DonViTinh = "",
-        TrongLuongCanLan1 = "", TrongLuongCanLan2 = "", KhoiLuongHang = "", Exchange = "", DonGia = "", ThanhTien = "", TapChat = "", GhiChu = "", KieuCan = "", Proportion = "", NgayCan = "";
+        TrongLuongCanLan1 = "", TrongLuongCanLan2 = "", KhoiLuongHang = "", Exchange = "", DonGia = "", ThanhTien = "", TapChat = "", GhiChu = "", KieuCan = "", Proportion = "", NgayCan = "", DVKT="";
 
         public string ThoiGian = "", image1 = "", image2 = "", image3 = "", image4 = "", image5 = "", image6 = "", ChuChim = "";
 
@@ -469,7 +469,9 @@ namespace SGS.Reports
                             new Microsoft.Reporting.WinForms.ReportParameter("Image3", imageUri3.AbsoluteUri),
                             new Microsoft.Reporting.WinForms.ReportParameter("Image4", imageUri4.AbsoluteUri),
                             new Microsoft.Reporting.WinForms.ReportParameter("Image5", imageUri5.AbsoluteUri),
-                            new Microsoft.Reporting.WinForms.ReportParameter("Image6", imageUri6.AbsoluteUri)
+                            new Microsoft.Reporting.WinForms.ReportParameter("Image6", imageUri6.AbsoluteUri),
+                            new Microsoft.Reporting.WinForms.ReportParameter("DVKT", this.DVKT)
+
                        };
                         this.reportViewer1.LocalReport.EnableExternalImages = true;
                         this.reportViewer1.LocalReport.SetParameters(rParmas);

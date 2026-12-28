@@ -828,7 +828,7 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </EmbeddedResource>
     <EmbeddedResource Include="Reports\ScaleBillA4_6anh_M3.rdlc">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </EmbeddedResource>
     <EmbeddedResource Include="Reports\ScaleBillA5_ngang_2anh.rdlc">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>

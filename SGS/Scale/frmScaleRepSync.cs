@@ -330,9 +330,11 @@ namespace SGS.Scale
 
         private void btnSync_Click(object sender, EventArgs e)
         {
+            Cursor.Current = Cursors.WaitCursor;
             var objTableScale = (DataTable)this.dgvScale.DataSource;
             for (int i = 0; i < objTableScale.Rows.Count; i++)
             {
+                btnSync.Enabled = false;
                 try
                 {
                     if(objTableScale.Rows[i]["SyncStatus"].ToString() == "2")
@@ -344,11 +346,16 @@ namespace SGS.Scale
                 }
                 catch (Exception ex)
                 {
-
+                    MessageBox.Show("Lỗi đồng bộ: " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    btnSync.Enabled = false;
+                    return;
                 }
 
             }
-            
+            this.getScaleData(this.txtKeyword.Text.Trim(), this.CustomerId, this.txtVehicleSearch.Text);
+            MessageBox.Show("Đồng bộ thành công!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            btnSync.Enabled = true;
+            Cursor.Current = Cursors.Default;
         }
         #endregion
 

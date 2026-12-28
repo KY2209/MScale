@@ -998,7 +998,7 @@ namespace SGS.Models
             {
                 sqlCon.Open();
                 SqlCommand Cmd = sqlCon.CreateCommand();
-                Cmd.CommandText = "SELECT * FROM tblScale WHERE IsActive = 1 AND ISNULL(SyncStatus, 0) !=2 AND Id =  @Id";
+                Cmd.CommandText = "SELECT S.*, P.MineralCode FROM tblScale S INNER JOIN tblProduct P ON S.ProductId = P.Id WHERE S.IsActive = 1 AND ISNULL(S.SyncStatus, 0) !=2 AND S.Id =  @Id";
                 Cmd.Parameters.Add("Id", SqlDbType.Int).Value = scaleId;
                 SqlDataAdapter da = new SqlDataAdapter();
                 da.SelectCommand = Cmd;
@@ -1126,7 +1126,8 @@ namespace SGS.Models
                 // --- Chỉ map đúng 10 trường được yêu cầu ---
                 request.AddParameter("id", "0");
                 request.AddParameter("mineId", Common.GsksMineId.ToString());
-                request.AddParameter("mineralId", "2");
+                int? mineralId = GetMineralIdByCode(row["MineralCode"]?.ToString());
+                request.AddParameter("mineralId", mineralId.ToString());
                 request.AddParameter("reportDate", DateTime.Now.ToString("yyyy-MM-dd"));
                 request.AddParameter("weighInOn", weighIn.ToString("yyyy-MM-ddTHH:mm"));
                 request.AddParameter("weighOutOn", weighOut.ToString("yyyy-MM-ddTHH:mm"));
@@ -1405,6 +1406,84 @@ namespace SGS.Models
                 sqlCon.Dispose();
             }
             return objTable;
+        }
+
+        #region method checkMineralCode
+        public DataTable checkMineralCode()
+        {
+            DataTable objTable = new DataTable();
+            SqlConnection sqlCon = new SqlConnection(Function_Offline.SQL_CON);
+            try
+            {
+                sqlCon.Open();
+                SqlCommand Cmd = sqlCon.CreateCommand();
+                Cmd.CommandText = "select * from tblProduct Where isnull(MineralCode,'') = ''";
+                SqlDataAdapter da = new SqlDataAdapter();
+                da.SelectCommand = Cmd;
+                DataSet ds = new DataSet();
+                da.Fill(ds);
+                objTable = ds.Tables[0];
+            }
+            catch (Exception Ex)
+            {
+                return null;
+            }
+            finally
+            {
+                sqlCon.Close();
+                sqlCon.Dispose();
+            }
+            return objTable;
+        }
+        #endregion
+
+        private static readonly Dictionary<string, int> MineralMap =
+        new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase)
+        {
+            { "DAT", 1 },
+            { "DA", 2 },
+            { "CAT", 3 },
+            { "SOI", 4 },
+            { "SAT", 5 },
+            { "THIEC", 6 },
+            { "DONG", 7 }
+        };
+
+        public static int? GetMineralIdByCode(string mineralCode)
+        {
+            if (string.IsNullOrWhiteSpace(mineralCode))
+                return null;
+
+            return MineralMap.TryGetValue(mineralCode.Trim(), out int id)
+                ? id
+                : (int?)null;
+        }
+
+        public int UpdateOperatingEntity(int id, int OperatingEntityId, string OperatingEntityName)
+        {
+            int tmpValue = 0;
+            SqlConnection sqlCon = new SqlConnection(Function_Offline.SQL_CON);
+            try
+            {
+                sqlCon.Open();  
+                SqlCommand Cmd = sqlCon.CreateCommand();
+                Cmd.CommandText = "UPDATE tblScale SET OperatingEntityId = @OperatingEntityId, OperatingEntityName = @OperatingEntityName WHERE Id = @Id";
+                Cmd.Parameters.Add("Id", SqlDbType.Int).Value = id;
+                Cmd.Parameters.Add("OperatingEntityId", SqlDbType.Int).Value = OperatingEntityId;
+                Cmd.Parameters.Add("OperatingEntityName", SqlDbType.NVarChar).Value = OperatingEntityName;
+
+                tmpValue = Cmd.ExecuteNonQuery();
+                
+            }
+            catch (Exception Ex)
+            {
+            }
+            finally
+            {
+                sqlCon.Close();
+                sqlCon.Dispose();
+            }
+            return tmpValue;
         }
     }
 }

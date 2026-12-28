@@ -173,6 +173,12 @@ namespace SGS.Dir
                 this.cbbUnit.Focus();
                 return;
             }
+            if (this.cbbMineral.SelectedIndex == -1 ||  string.IsNullOrEmpty(this.cbbMineral.Text))
+            {
+                MessageBox.Show("Bạn chưa chọn loại khoáng sản.", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                this.cbbMineral.Focus();
+                return;
+            }
 
             try
             {
@@ -192,6 +198,11 @@ namespace SGS.Dir
                     this.objProduct_Offline.proportion = float.Parse(this.txtProportion.Text);
                     this.objProduct_Offline.typeProduct = typeProduct.ToString();
                     this.objProduct_Offline.createdBy = Common.userName;
+
+                    if (!string.IsNullOrEmpty(this.cbbMineral.Text))
+                    {
+                        this.objProduct_Offline.MineralCode = this.cbbMineral.Text.Trim();
+                    }
 
                     string msg = this.objProduct_Offline.updateProduct();
                     if (msg == "OK")
@@ -290,6 +301,17 @@ namespace SGS.Dir
             this.txtPriceOutput.Text = string.Format("{0:#,##0}", double.Parse(this.txtPriceOutput.Text));
             this.txtProportion.Text = this.dgvProduct.Rows[this.currIndex].Cells["dgvProducProportion"].Value.ToString();
             this.txtTypeProduct.Text = this.dgvProduct.Rows[this.currIndex].Cells["dgvProducTypeProduct"].Value.ToString();
+
+            string target = this.dgvProduct.Rows[this.currIndex].Cells[clmMineralCode.Name].Value.ToString();
+            int idx = cbbMineral.FindStringExact(target);
+            if (idx >= 0)
+            {
+                cbbMineral.SelectedIndex = idx;
+            }
+            else
+            {
+                cbbMineral.SelectedIndex = -1; // hoặc giữ nguyên tùy nghiệp vụ
+            }
             this.btnEdit.Enabled = true;
         }
         #endregion

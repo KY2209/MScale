@@ -30,6 +30,7 @@ namespace SGS.Models
         public string modifiedBy { get; set; }
         public bool isActive { get; set; }
         public int companyId { get; set; }
+        public bool OperatingEntity { get; set; }
         #endregion
 
         #region method updateCustomer
@@ -38,9 +39,9 @@ namespace SGS.Models
             string msg = "", SQL = "";
             int tmpValue = 0;
             SQL = "IF NOT EXISTS (SELECT * FROM tblCustomer WHERE Id = @Id) ";
-            SQL += "BEGIN INSERT INTO tblCustomer(Code,Name,Address,Phone,Email,DebtFirst,BankAccount,Note,CreateBy) VALUES(@Code,@Name,@Address,@Phone,@Email,@DebtFirst,@BankAccount,@Note,@CreateBy) END ";
+            SQL += "BEGIN INSERT INTO tblCustomer(Code,Name,Address,Phone,Email,DebtFirst,BankAccount,Note,CreateBy,OperatingEntity) VALUES(@Code,@Name,@Address,@Phone,@Email,@DebtFirst,@BankAccount,@Note,@CreateBy, @OperatingEntity) END ";
             SQL += "ELSE ";
-            SQL += "BEGIN UPDATE tblCustomer SET Code = @Code, Name = @Name, Address = @Address, Phone = @Phone, Email = @Email, DebtFirst = @DebtFirst, BankAccount = @BankAccount, Note = @Note, UpdateDay = getdate(), UpdateBy = @UpdateBy WHERE Id = @Id END ";
+            SQL += "BEGIN UPDATE tblCustomer SET Code = @Code, Name = @Name, Address = @Address, Phone = @Phone, Email = @Email, DebtFirst = @DebtFirst, BankAccount = @BankAccount, Note = @Note, UpdateDay = getdate(), UpdateBy = @UpdateBy, OperatingEntity=@OperatingEntity WHERE Id = @Id END ";
             SqlConnection sqlCon = new SqlConnection(Function_Offline.SQL_CON);
             try
             {
@@ -58,6 +59,7 @@ namespace SGS.Models
                 Cmd.Parameters.Add("Note", SqlDbType.NVarChar).Value = this.note;
                 Cmd.Parameters.Add("CreateBy", SqlDbType.NVarChar).Value = (object)this.createdBy ?? DBNull.Value;
                 Cmd.Parameters.Add("UpdateBy", SqlDbType.NVarChar).Value = (object)this.createdBy ?? DBNull.Value;
+                Cmd.Parameters.Add("OperatingEntity", SqlDbType.Bit).Value = this.OperatingEntity;
 
                 tmpValue = Cmd.ExecuteNonQuery();
                 if (tmpValue > 0)
@@ -83,15 +85,19 @@ namespace SGS.Models
         #endregion
 
         #region method getCustomer
-        public DataTable getCustomer()
+        public DataTable getCustomer(bool IsDVKT = false)
         {
+            string sSQL = "SELECT * FROM tblCustomer ORDER BY Name";
+
+            if(IsDVKT) sSQL = "SELECT * FROM tblCustomer Where OperatingEntity = 1 ORDER BY Name";
+
             DataTable objTable = new DataTable();
             SqlConnection sqlCon = new SqlConnection(Function_Offline.SQL_CON);
             try
             {
                 sqlCon.Open();
                 SqlCommand Cmd = sqlCon.CreateCommand();
-                Cmd.CommandText = "SELECT * FROM tblCustomer ORDER BY Name";
+                Cmd.CommandText = sSQL;
                 SqlDataAdapter da = new SqlDataAdapter();
                 da.SelectCommand = Cmd;
                 DataSet ds = new DataSet();

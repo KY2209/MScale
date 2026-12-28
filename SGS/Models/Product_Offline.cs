@@ -30,6 +30,7 @@ namespace SGS.Models
         public string modifiedBy { get; set; }
         public bool isActive { get; set; }
         public int companyId { get; set; }
+        public string MineralCode { get; set; }
         #endregion
 
         #region method updateProduct
@@ -38,9 +39,9 @@ namespace SGS.Models
             string msg = "", SQL = "";
             int tmpValue = 0;
             SQL = "IF NOT EXISTS (SELECT * FROM tblProduct WHERE Id = @Id) ";
-            SQL += "BEGIN INSERT INTO tblProduct(Code,Name,UnitId,UnitName,Proportion,PriceInput,PriceOutput,TypeProduct,CreateBy) VALUES(@Code,@Name,@UnitId,@UnitName,@Proportion,@PriceInput,@PriceOutput,@TypeProduct,@CreateBy) END ";
+            SQL += "BEGIN INSERT INTO tblProduct(Code,Name,UnitId,UnitName,Proportion,PriceInput,PriceOutput,TypeProduct,CreateBy,MineralCode) VALUES(@Code,@Name,@UnitId,@UnitName,@Proportion,@PriceInput,@PriceOutput,@TypeProduct,@CreateBy,@MineralCode) END ";
             SQL += "ELSE ";
-            SQL += "BEGIN UPDATE tblProduct SET Code = @Code, Name = @Name, UnitId = @UnitId, UnitName = @UnitName, Proportion = @Proportion, PriceInput = @PriceInput, PriceOutput = @PriceOutput, TypeProduct = @TypeProduct, UpdateDay = getdate(), UpdateBy = @UpdateBy WHERE Id = @Id END ";
+            SQL += "BEGIN UPDATE tblProduct SET Code = @Code, Name = @Name, UnitId = @UnitId, UnitName = @UnitName, Proportion = @Proportion, PriceInput = @PriceInput, PriceOutput = @PriceOutput, TypeProduct = @TypeProduct, UpdateDay = getdate(), UpdateBy = @UpdateBy, MineralCode = @MineralCode WHERE Id = @Id END ";
             SqlConnection sqlCon = new SqlConnection(Function_Offline.SQL_CON);
             try
             {
@@ -58,6 +59,7 @@ namespace SGS.Models
                 Cmd.Parameters.Add("TypeProduct", SqlDbType.Int).Value = this.typeProduct;
                 Cmd.Parameters.Add("CreateBy", SqlDbType.NVarChar).Value = this.createdBy;
                 Cmd.Parameters.Add("UpdateBy", SqlDbType.NVarChar).Value = this.createdBy;
+                Cmd.Parameters.Add("MineralCode", SqlDbType.NVarChar).Value = this.MineralCode;
                 tmpValue = Cmd.ExecuteNonQuery();
                 if (tmpValue > 0)
                 {

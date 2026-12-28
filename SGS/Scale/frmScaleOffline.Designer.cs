@@ -30,8 +30,8 @@ namespace SGS
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmScaleOffline));
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmScaleOffline));
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
@@ -143,6 +143,9 @@ namespace SGS
             this.btnUpdateBiXe = new System.Windows.Forms.Button();
             this.lblMsg = new System.Windows.Forms.Label();
             this.txtLogTest = new System.Windows.Forms.TextBox();
+            this.btnDVKT = new System.Windows.Forms.Button();
+            this.txtDVKT = new System.Windows.Forms.TextBox();
+            this.label12 = new System.Windows.Forms.Label();
             this.closeGlyphButton1 = new SGS.CloseGlyphButton();
             this.dgvScaleCreatedOn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dgvScaleIndexInDay = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -180,6 +183,8 @@ namespace SGS
             this.dgvScalemoneyDebt = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dgvScalestatusPayment = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.clmWeightImpurityPercent = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.clmOperatingEntityId = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.clmOperatingEntityName = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.grbBillScale.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.cameraPreview1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.cameraPreview2)).BeginInit();
@@ -202,6 +207,9 @@ namespace SGS
             // 
             this.grbBillScale.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.grbBillScale.Controls.Add(this.btnDVKT);
+            this.grbBillScale.Controls.Add(this.txtDVKT);
+            this.grbBillScale.Controls.Add(this.label12);
             this.grbBillScale.Controls.Add(this.chkAutoProduct);
             this.grbBillScale.Controls.Add(this.btnAddVehicle);
             this.grbBillScale.Controls.Add(this.btnAddItems2);
@@ -242,7 +250,7 @@ namespace SGS
             this.grbBillScale.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.grbBillScale.Location = new System.Drawing.Point(3, 120);
             this.grbBillScale.Name = "grbBillScale";
-            this.grbBillScale.Size = new System.Drawing.Size(914, 235);
+            this.grbBillScale.Size = new System.Drawing.Size(914, 246);
             this.grbBillScale.TabIndex = 0;
             this.grbBillScale.TabStop = false;
             this.grbBillScale.Text = "Thông tin đơn hàng";
@@ -252,7 +260,7 @@ namespace SGS
             this.chkAutoProduct.AutoSize = true;
             this.chkAutoProduct.Checked = true;
             this.chkAutoProduct.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.chkAutoProduct.Location = new System.Drawing.Point(340, 198);
+            this.chkAutoProduct.Location = new System.Drawing.Point(340, 190);
             this.chkAutoProduct.Name = "chkAutoProduct";
             this.chkAutoProduct.Size = new System.Drawing.Size(141, 19);
             this.chkAutoProduct.TabIndex = 48;
@@ -362,7 +370,7 @@ namespace SGS
             this.txtTopSeal.BackColor = System.Drawing.Color.White;
             this.txtTopSeal.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtTopSeal.ForeColor = System.Drawing.Color.Black;
-            this.txtTopSeal.Location = new System.Drawing.Point(97, 197);
+            this.txtTopSeal.Location = new System.Drawing.Point(97, 189);
             this.txtTopSeal.Name = "txtTopSeal";
             this.txtTopSeal.Size = new System.Drawing.Size(141, 21);
             this.txtTopSeal.TabIndex = 19;
@@ -371,7 +379,7 @@ namespace SGS
             // 
             this.lblTopSeal.AutoSize = true;
             this.lblTopSeal.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTopSeal.Location = new System.Drawing.Point(41, 200);
+            this.lblTopSeal.Location = new System.Drawing.Point(41, 192);
             this.lblTopSeal.Name = "lblTopSeal";
             this.lblTopSeal.Size = new System.Drawing.Size(52, 15);
             this.lblTopSeal.TabIndex = 40;
@@ -384,20 +392,20 @@ namespace SGS
             this.txtNote.BackColor = System.Drawing.Color.White;
             this.txtNote.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtNote.ForeColor = System.Drawing.Color.Black;
-            this.txtNote.Location = new System.Drawing.Point(603, 197);
+            this.txtNote.Location = new System.Drawing.Point(97, 217);
             this.txtNote.Name = "txtNote";
-            this.txtNote.Size = new System.Drawing.Size(300, 21);
+            this.txtNote.Size = new System.Drawing.Size(806, 21);
             this.txtNote.TabIndex = 20;
             // 
             // lblNote
             // 
             this.lblNote.AutoSize = true;
             this.lblNote.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNote.Location = new System.Drawing.Point(494, 200);
+            this.lblNote.Location = new System.Drawing.Point(41, 220);
             this.lblNote.Name = "lblNote";
-            this.lblNote.Size = new System.Drawing.Size(105, 15);
+            this.lblNote.Size = new System.Drawing.Size(52, 15);
             this.lblNote.TabIndex = 38;
-            this.lblNote.Text = "Ghi chú, diễn giải:";
+            this.lblNote.Text = "Ghi chú:";
             // 
             // txtPrice
             // 
@@ -871,9 +879,9 @@ namespace SGS
             this.grpScale.Controls.Add(this.dtpDayCreate);
             this.grpScale.Controls.Add(this.label11);
             this.grpScale.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
-            this.grpScale.Location = new System.Drawing.Point(3, 424);
+            this.grpScale.Location = new System.Drawing.Point(3, 417);
             this.grpScale.Name = "grpScale";
-            this.grpScale.Size = new System.Drawing.Size(914, 237);
+            this.grpScale.Size = new System.Drawing.Size(914, 244);
             this.grpScale.TabIndex = 29;
             this.grpScale.TabStop = false;
             this.grpScale.Text = "Phiếu cân";
@@ -934,7 +942,9 @@ namespace SGS
             this.dgvScalemoneyDiscount,
             this.dgvScalemoneyDebt,
             this.dgvScalestatusPayment,
-            this.clmWeightImpurityPercent});
+            this.clmWeightImpurityPercent,
+            this.clmOperatingEntityId,
+            this.clmOperatingEntityName});
             this.dgvScale.ContextMenuStrip = this.ctmScale;
             this.dgvScale.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dgvScale.EnableHeadersVisualStyles = false;
@@ -947,7 +957,7 @@ namespace SGS
             this.dgvScale.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             this.dgvScale.RowTemplate.Height = 28;
             this.dgvScale.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvScale.Size = new System.Drawing.Size(908, 217);
+            this.dgvScale.Size = new System.Drawing.Size(908, 224);
             this.dgvScale.TabIndex = 27;
             this.dgvScale.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvScale_CellDoubleClick);
             this.dgvScale.CellEnter += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvScale_CellEnter);
@@ -1137,7 +1147,7 @@ namespace SGS
             "Xem phiếu cân lần 1",
             "Xem phiếu cân lần 2",
             "Xem phiếu cân lần 1 và 2"});
-            this.cbbStatusScale.Location = new System.Drawing.Point(149, 389);
+            this.cbbStatusScale.Location = new System.Drawing.Point(149, 380);
             this.cbbStatusScale.Name = "cbbStatusScale";
             this.cbbStatusScale.Size = new System.Drawing.Size(198, 26);
             this.cbbStatusScale.TabIndex = 101;
@@ -1152,7 +1162,7 @@ namespace SGS
             this.btnSearch.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSearch.Image = ((System.Drawing.Image)(resources.GetObject("btnSearch.Image")));
             this.btnSearch.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnSearch.Location = new System.Drawing.Point(849, 391);
+            this.btnSearch.Location = new System.Drawing.Point(849, 382);
             this.btnSearch.Name = "btnSearch";
             this.btnSearch.Size = new System.Drawing.Size(55, 22);
             this.btnSearch.TabIndex = 26;
@@ -1167,7 +1177,7 @@ namespace SGS
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txtSearchKey.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtSearchKey.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold);
-            this.txtSearchKey.Location = new System.Drawing.Point(353, 389);
+            this.txtSearchKey.Location = new System.Drawing.Point(353, 380);
             this.txtSearchKey.Name = "txtSearchKey";
             this.txtSearchKey.Size = new System.Drawing.Size(553, 26);
             this.txtSearchKey.TabIndex = 25;
@@ -1187,7 +1197,7 @@ namespace SGS
             "Trung chuyển",
             "Khác",
             "Tất cả loại phiếu"});
-            this.cbbTypeIdSearch.Location = new System.Drawing.Point(6, 389);
+            this.cbbTypeIdSearch.Location = new System.Drawing.Point(6, 380);
             this.cbbTypeIdSearch.Name = "cbbTypeIdSearch";
             this.cbbTypeIdSearch.Size = new System.Drawing.Size(138, 26);
             this.cbbTypeIdSearch.TabIndex = 44;
@@ -1440,7 +1450,7 @@ namespace SGS
             | System.Windows.Forms.AnchorStyles.Right)));
             this.label22.BackColor = System.Drawing.SystemColors.ButtonFace;
             this.label22.Font = new System.Drawing.Font("Arial", 8.2F, System.Drawing.FontStyle.Bold);
-            this.label22.Location = new System.Drawing.Point(3, 378);
+            this.label22.Location = new System.Drawing.Point(3, 369);
             this.label22.Name = "label22";
             this.label22.Size = new System.Drawing.Size(914, 45);
             this.label22.TabIndex = 108;
@@ -1537,6 +1547,44 @@ namespace SGS
             this.txtLogTest.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.txtLogTest.Size = new System.Drawing.Size(430, 55);
             this.txtLogTest.TabIndex = 115;
+            // 
+            // btnDVKT
+            // 
+            this.btnDVKT.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnDVKT.BackColor = System.Drawing.Color.White;
+            this.btnDVKT.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnDVKT.FlatAppearance.BorderSize = 0;
+            this.btnDVKT.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnDVKT.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnDVKT.Image = ((System.Drawing.Image)(resources.GetObject("btnDVKT.Image")));
+            this.btnDVKT.Location = new System.Drawing.Point(878, 191);
+            this.btnDVKT.Name = "btnDVKT";
+            this.btnDVKT.Size = new System.Drawing.Size(20, 16);
+            this.btnDVKT.TabIndex = 50;
+            this.btnDVKT.UseVisualStyleBackColor = false;
+            this.btnDVKT.Click += new System.EventHandler(this.btnDVKT_Click);
+            // 
+            // txtDVKT
+            // 
+            this.txtDVKT.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtDVKT.BackColor = System.Drawing.Color.White;
+            this.txtDVKT.Font = new System.Drawing.Font("Arial", 12.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtDVKT.Location = new System.Drawing.Point(603, 185);
+            this.txtDVKT.Name = "txtDVKT";
+            this.txtDVKT.ReadOnly = true;
+            this.txtDVKT.Size = new System.Drawing.Size(300, 27);
+            this.txtDVKT.TabIndex = 49;
+            // 
+            // label12
+            // 
+            this.label12.AutoSize = true;
+            this.label12.Font = new System.Drawing.Font("Arial", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label12.Location = new System.Drawing.Point(508, 192);
+            this.label12.Name = "label12";
+            this.label12.Size = new System.Drawing.Size(91, 16);
+            this.label12.TabIndex = 51;
+            this.label12.Text = "ĐV khái thác:";
             // 
             // closeGlyphButton1
             // 
@@ -1883,6 +1931,22 @@ namespace SGS
             this.clmWeightImpurityPercent.ReadOnly = true;
             this.clmWeightImpurityPercent.Visible = false;
             // 
+            // clmOperatingEntityId
+            // 
+            this.clmOperatingEntityId.DataPropertyName = "OperatingEntityId";
+            this.clmOperatingEntityId.HeaderText = "clmOperatingEntityId";
+            this.clmOperatingEntityId.Name = "clmOperatingEntityId";
+            this.clmOperatingEntityId.ReadOnly = true;
+            this.clmOperatingEntityId.Visible = false;
+            // 
+            // clmOperatingEntityName
+            // 
+            this.clmOperatingEntityName.DataPropertyName = "OperatingEntityName";
+            this.clmOperatingEntityName.HeaderText = "OperatingEntityName";
+            this.clmOperatingEntityName.Name = "clmOperatingEntityName";
+            this.clmOperatingEntityName.ReadOnly = true;
+            this.clmOperatingEntityName.Visible = false;
+            // 
             // frmScaleOffline
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
@@ -2029,6 +2093,9 @@ namespace SGS
         private System.Windows.Forms.ToolStripMenuItem ctmScaleClone1;
         private System.Windows.Forms.Button btnUpdateBiXe;
         private System.Windows.Forms.CheckBox chkAutoProduct;
+        private System.Windows.Forms.Button btnDVKT;
+        private System.Windows.Forms.TextBox txtDVKT;
+        private System.Windows.Forms.Label label12;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvScaleCreatedOn;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvScaleIndexInDay;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvScaleVehicle;
@@ -2065,5 +2132,7 @@ namespace SGS
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvScalemoneyDebt;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvScalestatusPayment;
         private System.Windows.Forms.DataGridViewTextBoxColumn clmWeightImpurityPercent;
+        private System.Windows.Forms.DataGridViewTextBoxColumn clmOperatingEntityId;
+        private System.Windows.Forms.DataGridViewTextBoxColumn clmOperatingEntityName;
     }
 }

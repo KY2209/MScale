@@ -147,11 +147,14 @@
   <metadata name="dgvCustomerCompanyId.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
+  <metadata name="clmDVKT.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
   <data name="btnSearchPartner.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1
-        MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxIAAAsSAdLdfvwAAAFPSURBVDhPjZO9K4ZhFMYvy1VC
+        MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxEAAAsRAX9kX5EAAAFPSURBVDhPjZO9K4ZhFMYvy1VC
         WWRSUhQlGew+BiWTVSEpr0E2Sf4EKUlKBovexW5TFmERZtlQr4iIFJeOzlO30y2GX909Xed3f5zzgBAS
         ugmtEbok9ESoQmif0Bih2pD9plhUEZol9EHohtAuoWVCG4SOCYnQHqGm3wQlD5UJdYZQvZ/ATnRKqCEK
         ugi9EtohxLhDwjChT0KbUbBO6I5QR6YosuXv0pYKrvzOMZyjj9ALodFU8ExoJRPO0ULondBcKnjw147h

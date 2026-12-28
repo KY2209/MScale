@@ -99,7 +99,7 @@ namespace SGS
         private int scaleId = 0, currIndex = 0;
 
         private DateTime? timeIn;
-        private int customerId = 0;
+        private int customerId = 0, customerId_IsDVKT = 0;
         private string CustomerName = "", customerAddress = "", customerPhone = "";
 
         private int vehicleid = 0;
@@ -1572,6 +1572,17 @@ namespace SGS
                     //Chup va upload anh tu 3 camera
                     this.CaptureScaleImages(11, 1);
 
+                // Cập nhật thêm đơn vị khai thác
+
+                try
+                {
+                    objScale.UpdateOperatingEntity(this.scaleId,this.customerId_IsDVKT, txtDVKT.Text);
+                }
+                catch
+                {
+
+                }
+
                 this.getScaleData();
 
                 this.setControlState(false);
@@ -1921,6 +1932,15 @@ namespace SGS
                 //Chup va upload anh tu 3 camera
                 this.CaptureScaleImages(21, 2);
 
+                try
+                {
+                    objScale.UpdateOperatingEntity(objScale.id, this.customerId_IsDVKT, txtDVKT.Text);
+                }
+                catch
+                {
+
+                }
+
                 if (this.ckbLamp.Checked)
                 {
                     this.objLamp.openLamp(this.LampIp01);
@@ -2008,6 +2028,7 @@ namespace SGS
             objfrmReportsView.ThoiGianCanLan1 = DateTime.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleTimeIn"].Value.ToString()).ToString("HH: mm dd/MM/yyyy");
             objfrmReportsView.ThoiGianCanLan2 = DateTime.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleTimeOut"].Value.ToString()).ToString("HH:mm dd/MM/yyyy");
             objfrmReportsView.TenKhachHang = this.dgvScale.Rows[this.currIndex].Cells["dgvScaleCustomerName"].Value.ToString();
+            objfrmReportsView.DVKT = this.dgvScale.Rows[this.currIndex].Cells["clmOperatingEntityName"].Value.ToString();
             objfrmReportsView.DiaChi = this.dgvScale.Rows[this.currIndex].Cells["dgvScaleCustomerAddress"].Value.ToString();
             objfrmReportsView.SoDienThoai = this.dgvScale.Rows[this.currIndex].Cells["dgvScaleCustomerPhone"].Value.ToString();
             objfrmReportsView.BienSoXe = this.dgvScale.Rows[this.currIndex].Cells["dgvScaleVehicle"].Value.ToString();
@@ -2191,7 +2212,7 @@ namespace SGS
                 }
             }
 
-            this.setWidth();
+            //this.setWidth();
         }
         #endregion
 
@@ -2230,7 +2251,7 @@ namespace SGS
                 this.txtWeight2.Width = this.grbBillScale.Width - 369;
                 this.txtPrice.Width = this.grbBillScale.Width - 369;
 
-                this.grbBillScale.Height = 195;
+                this.grbBillScale.Height = 246;
             }
             else
             {
@@ -2258,7 +2279,7 @@ namespace SGS
                 this.txtWeight2.Width = 126;
                 this.txtPrice.Width = 126;
 
-                this.grbBillScale.Height = 235;
+                this.grbBillScale.Height = 246;
             }
         }
         #endregion
@@ -2373,7 +2394,20 @@ namespace SGS
             this.txtWeight2.Text = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightOut"].Value.ToString()));
             this.txtWeight.Text = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductNumber"].Value.ToString()));
 
-            
+            try
+            {
+                if (!string.IsNullOrEmpty(this.dgvScale.Rows[this.currIndex].Cells[clmOperatingEntityId.Name].Value.ToString()))
+                {
+                    this.customerId_IsDVKT = int.Parse(this.dgvScale.Rows[this.currIndex].Cells["clmOperatingEntityId"].Value.ToString());
+                    this.txtDVKT.Text = this.dgvScale.Rows[this.currIndex].Cells["clmOperatingEntityName"].Value.ToString();
+                }
+            }
+            catch(Exception ex)
+            {
+                MessageBox.Show("Lỗi: " + ex.ToString());
+                return;
+            }
+
 
             #region Lấy khối lượng mặc định đối với trường hợp cân dịch vụ
             if (this.cbbType.SelectedIndex == 2 && this.txtWeight2.Text == "0")
@@ -2458,6 +2492,20 @@ namespace SGS
             {
                 // Phieu chua co gio can lan 1 thi coi nhu trong, nhung van ghi log de biet
                 LogCommon.LogFileUtil.Write("Không đọc được giờ cân lần 1 của phiếu: " + ex.Message);
+            }
+
+            try
+            {
+                if (!string.IsNullOrEmpty(this.dgvScale.Rows[this.currIndex].Cells[clmOperatingEntityId.Name].Value.ToString()))
+                {
+                    this.customerId_IsDVKT = int.Parse(this.dgvScale.Rows[this.currIndex].Cells["clmOperatingEntityId"].Value.ToString());
+                    this.txtDVKT.Text = this.dgvScale.Rows[this.currIndex].Cells["clmOperatingEntityName"].Value.ToString();
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Lỗi: " + ex.ToString());
+                return;
             }
 
             this.txtWeight1.Text = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightIn"].Value.ToString()));
@@ -3417,6 +3465,19 @@ namespace SGS
             return null;
         }
 
+        private void btnDVKT_Click(object sender, EventArgs e)
+        {
+            frmSelectPartner objfrmSelectPartner = new frmSelectPartner();
+            objfrmSelectPartner.isDVKT = true;
+            objfrmSelectPartner.ShowDialog();
+            if (objfrmSelectPartner.objCustomerOffline.id > 0)
+            {
+                this.customerId_IsDVKT = objfrmSelectPartner.objCustomerOffline.id;
+                this.txtDVKT.Text = objfrmSelectPartner.objCustomerOffline.name;
+            }
+            this.setDataToCustomerCollectionIsDVKT();
+        }
+
         #endregion
 
         #region method btnSearch_Click
@@ -3467,6 +3528,21 @@ namespace SGS
             }
             txtCustomerName.AutoCompleteCustomSource = auto1;
         }
+
+        private void setDataToCustomerCollectionIsDVKT()
+        {
+            AutoCompleteStringCollection auto1 = new AutoCompleteStringCollection();
+            txtDVKT.AutoCompleteMode = AutoCompleteMode.Suggest;
+            txtDVKT.AutoCompleteSource = AutoCompleteSource.CustomSource;
+
+            this.objTableCustomer = this.objCustomer.getCustomer();
+            for (int i = 0; i < this.objTableCustomer.Rows.Count; i++)
+            {
+                auto1.Add(this.objTableCustomer.Rows[i]["name"].ToString());
+            }
+            txtDVKT.AutoCompleteCustomSource = auto1;
+        }
+
         #endregion
 
         #region method setDataToVehicleCollection

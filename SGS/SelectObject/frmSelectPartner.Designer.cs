@@ -30,7 +30,7 @@ namespace SGS.Scale
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmSelectPartner));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.btnSearchPartner = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
@@ -68,6 +68,7 @@ namespace SGS.Scale
             this.btnCancel = new System.Windows.Forms.Button();
             this.btnDel = new System.Windows.Forms.Button();
             this.btnClose = new System.Windows.Forms.Button();
+            this.ckbDVKT = new System.Windows.Forms.CheckBox();
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvCustomer)).BeginInit();
             this.grbInfo.SuspendLayout();
@@ -129,14 +130,14 @@ namespace SGS.Scale
             this.dgvCustomer.BackgroundColor = System.Drawing.Color.White;
             this.dgvCustomer.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.dgvCustomer.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
-            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvCustomer.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle4.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle4.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle4.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvCustomer.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
             this.dgvCustomer.ColumnHeadersHeight = 26;
             this.dgvCustomer.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             this.dgvCustomer.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
@@ -246,6 +247,7 @@ namespace SGS.Scale
             // 
             // grbInfo
             // 
+            this.grbInfo.Controls.Add(this.ckbDVKT);
             this.grbInfo.Controls.Add(this.txtNote);
             this.grbInfo.Controls.Add(this.label8);
             this.grbInfo.Controls.Add(this.txtBankAccount);
@@ -393,7 +395,7 @@ namespace SGS.Scale
             this.txtName.Font = new System.Drawing.Font("Arial", 9F);
             this.txtName.Location = new System.Drawing.Point(273, 20);
             this.txtName.Name = "txtName";
-            this.txtName.Size = new System.Drawing.Size(476, 21);
+            this.txtName.Size = new System.Drawing.Size(355, 21);
             this.txtName.TabIndex = 6;
             // 
             // txtCode
@@ -495,6 +497,17 @@ namespace SGS.Scale
             this.btnClose.UseVisualStyleBackColor = true;
             this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
             // 
+            // ckbDVKT
+            // 
+            this.ckbDVKT.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.ckbDVKT.AutoSize = true;
+            this.ckbDVKT.Location = new System.Drawing.Point(631, 22);
+            this.ckbDVKT.Name = "ckbDVKT";
+            this.ckbDVKT.Size = new System.Drawing.Size(118, 19);
+            this.ckbDVKT.TabIndex = 15;
+            this.ckbDVKT.Text = "Đơn vị khai thác";
+            this.ckbDVKT.UseVisualStyleBackColor = true;
+            // 
             // frmSelectPartner
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
@@ -517,6 +530,7 @@ namespace SGS.Scale
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Chọn khách hàng, đối tác";
             this.Load += new System.EventHandler(this.frmSelectPartner_Load);
+            this.Shown += new System.EventHandler(this.frmSelectPartner_Shown);
             this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.frmSelectPartner_KeyDown);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
@@ -566,5 +580,6 @@ namespace SGS.Scale
         private System.Windows.Forms.Button btnCancel;
         private System.Windows.Forms.Button btnDel;
         private System.Windows.Forms.Button btnClose;
+        private System.Windows.Forms.CheckBox ckbDVKT;
     }
 }

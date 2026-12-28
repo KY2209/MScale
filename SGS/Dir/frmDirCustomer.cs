@@ -68,6 +68,13 @@ namespace SGS.Dir
             this.txtBankAccount.Text = this.dgvCustomer.Rows[this.currIndex].Cells["dgvCustomerBankAccount"].Value.ToString();
             this.txtDebtFirst.Text = this.dgvCustomer.Rows[this.currIndex].Cells["dgvCustomerDebtFirst"].Value.ToString();
             this.txtNote.Text = this.dgvCustomer.Rows[this.currIndex].Cells["dgvCustomerNote"].Value.ToString();
+
+            try
+            {
+                ckbDVKT.Checked = bool.Parse(this.dgvCustomer.Rows[this.currIndex].Cells[clmDVKT.Name].Value.ToString());
+            }
+            catch { ckbDVKT.Checked = false; }
+
             this.btnEdit.Enabled = true;
         }
         #endregion
@@ -122,6 +129,7 @@ namespace SGS.Dir
                 this.objCustomer_Offline.debtFirst = debtFirst;
                 this.objCustomer_Offline.note = this.txtNote.Text;
                 this.objCustomer_Offline.createdBy = Common.userName;
+                this.objCustomer_Offline.OperatingEntity = ckbDVKT.Checked;
 
                 string msg = this.objCustomer_Offline.updateCustomer();
                 if (msg == "OK")

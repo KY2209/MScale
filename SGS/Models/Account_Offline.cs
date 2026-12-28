@@ -379,5 +379,30 @@ namespace SGS.Models
                 sqlCon.Dispose();
             }
         }
+        public void EXEQUERY_ALTERTABLE(string sTable, string sColumn, string sType)
+        {
+            SqlConnection sqlCon = new SqlConnection(Function_Offline.SQL_CON);
+            sqlCon.Open();
+            try
+            {
+                SqlCommand Cmd = sqlCon.CreateCommand();
+                Cmd.CommandText = "   IF NOT EXISTS (SELECT [column_name] FROM information_schema.columns WHERE [table_name] = '" + sTable + "' and column_name = '" + sColumn + "') " +
+                        "   BEGIN   " +
+                        "       ALTER TABLE " + sTable + " ADD " + sColumn + " " + sType + " " +
+                        "   END     ";
+                Cmd.ExecuteNonQuery();
+                sqlCon.Close();
+                sqlCon.Dispose();
+
+            }
+            catch (Exception ex)
+            {
+                sqlCon.Close();
+                sqlCon.Dispose();
+                MessageBox.Show("Có lỗi khi thao tác: " + ex.Message.ToString(), "Thông báo!", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        
     }
 }

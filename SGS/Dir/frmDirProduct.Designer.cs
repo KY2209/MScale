@@ -42,6 +42,8 @@ namespace SGS.Dir
             this.btnAdd = new System.Windows.Forms.Button();
             this.btnEdit = new System.Windows.Forms.Button();
             this.grbInfo = new System.Windows.Forms.GroupBox();
+            this.cbbMineral = new System.Windows.Forms.ComboBox();
+            this.label9 = new System.Windows.Forms.Label();
             this.btnGetLicensePlate = new System.Windows.Forms.Button();
             this.txtUnitName = new System.Windows.Forms.TextBox();
             this.label8 = new System.Windows.Forms.Label();
@@ -73,6 +75,7 @@ namespace SGS.Dir
             this.dgvProductPriceOutput = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dgvProducTypeProduct = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dgvProducCompanyId = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.clmMineralCode = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.grbInfo.SuspendLayout();
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvProduct)).BeginInit();
@@ -163,6 +166,8 @@ namespace SGS.Dir
             // 
             this.grbInfo.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.grbInfo.Controls.Add(this.cbbMineral);
+            this.grbInfo.Controls.Add(this.label9);
             this.grbInfo.Controls.Add(this.btnGetLicensePlate);
             this.grbInfo.Controls.Add(this.txtUnitName);
             this.grbInfo.Controls.Add(this.label8);
@@ -187,6 +192,39 @@ namespace SGS.Dir
             this.grbInfo.TabIndex = 21;
             this.grbInfo.TabStop = false;
             this.grbInfo.Text = "Thông tin hàng hóa";
+            // 
+            // cbbMineral
+            // 
+            this.cbbMineral.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.cbbMineral.BackColor = System.Drawing.Color.White;
+            this.cbbMineral.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cbbMineral.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.cbbMineral.Font = new System.Drawing.Font("Arial", 9F);
+            this.cbbMineral.FormattingEnabled = true;
+            this.cbbMineral.Items.AddRange(new object[] {
+            "------",
+            "DAT",
+            "DA",
+            "CAT",
+            "SOI",
+            "SAT",
+            "THIEC",
+            "DONG"});
+            this.cbbMineral.Location = new System.Drawing.Point(608, 100);
+            this.cbbMineral.Name = "cbbMineral";
+            this.cbbMineral.Size = new System.Drawing.Size(365, 23);
+            this.cbbMineral.TabIndex = 19;
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Font = new System.Drawing.Font("Arial", 9F);
+            this.label9.Location = new System.Drawing.Point(501, 103);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(102, 15);
+            this.label9.TabIndex = 18;
+            this.label9.Text = "Loại khoáng sản:";
             // 
             // btnGetLicensePlate
             // 
@@ -239,13 +277,11 @@ namespace SGS.Dir
             // 
             // txtTypeProduct
             // 
-            this.txtTypeProduct.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
             this.txtTypeProduct.BackColor = System.Drawing.Color.White;
             this.txtTypeProduct.Font = new System.Drawing.Font("Arial", 9F);
             this.txtTypeProduct.Location = new System.Drawing.Point(91, 100);
             this.txtTypeProduct.Name = "txtTypeProduct";
-            this.txtTypeProduct.Size = new System.Drawing.Size(882, 21);
+            this.txtTypeProduct.Size = new System.Drawing.Size(181, 21);
             this.txtTypeProduct.TabIndex = 10;
             // 
             // label7
@@ -443,7 +479,8 @@ namespace SGS.Dir
             this.dgvProducPriceInput,
             this.dgvProductPriceOutput,
             this.dgvProducTypeProduct,
-            this.dgvProducCompanyId});
+            this.dgvProducCompanyId,
+            this.clmMineralCode});
             this.dgvProduct.EnableHeadersVisualStyles = false;
             this.dgvProduct.Location = new System.Drawing.Point(6, 75);
             this.dgvProduct.MultiSelect = false;
@@ -553,6 +590,14 @@ namespace SGS.Dir
             this.dgvProducCompanyId.ReadOnly = true;
             this.dgvProducCompanyId.Visible = false;
             // 
+            // clmMineralCode
+            // 
+            this.clmMineralCode.DataPropertyName = "MineralCode";
+            this.clmMineralCode.HeaderText = "MineralCode";
+            this.clmMineralCode.Name = "clmMineralCode";
+            this.clmMineralCode.ReadOnly = true;
+            this.clmMineralCode.Visible = false;
+            // 
             // frmDirProduct
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
@@ -616,6 +661,8 @@ namespace SGS.Dir
         private System.Windows.Forms.TextBox txtUnitName;
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.Button btnGetLicensePlate;
+        private System.Windows.Forms.ComboBox cbbMineral;
+        private System.Windows.Forms.Label label9;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvProductId;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvProductCode;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvProductName;
@@ -626,5 +673,6 @@ namespace SGS.Dir
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvProductPriceOutput;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvProducTypeProduct;
         private System.Windows.Forms.DataGridViewTextBoxColumn dgvProducCompanyId;
+        private System.Windows.Forms.DataGridViewTextBoxColumn clmMineralCode;
     }
 }

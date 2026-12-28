@@ -617,6 +617,10 @@ namespace SGS
                 objAccount_Offline.checkDatabaseField("WeightImpurityPercent");
                 objAccount_Offline.ALTERTABLE("WeightImpurity");
                 objAccount_Offline.ALTERTABLE("ProductNumber");
+                objAccount_Offline.EXEQUERY_ALTERTABLE("tblProduct", "MineralCode", "nvarchar(50)");
+                objAccount_Offline.EXEQUERY_ALTERTABLE("tblCustomer", "OperatingEntity", "bit");
+                objAccount_Offline.EXEQUERY_ALTERTABLE("tblScale", "OperatingEntityId", "int");
+                objAccount_Offline.EXEQUERY_ALTERTABLE("tblScale", "OperatingEntityName", "nvarchar(500)");
                 this.timerSync.Interval = 1000 * 60 * 3;
                 this.timerSync.Enabled = true;
                 this.timerSync.Start();

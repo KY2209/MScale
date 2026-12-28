@@ -15,6 +15,7 @@ namespace SGS.Scale
     { 
         public Customer_Offline objCustomerOffline = new Customer_Offline();
         private int currIndex = 0;
+        public bool isDVKT=false;
         private List<Customer> objListCustomer = new List<Customer>();
 
         public frmSelectPartner()
@@ -93,7 +94,7 @@ namespace SGS.Scale
         {
              
             {
-                DataTable objTable = this.objCustomerOffline.getCustomer();
+                DataTable objTable = this.objCustomerOffline.getCustomer(isDVKT);
                 this.dgvCustomer.AutoGenerateColumns = false;
                 this.dgvCustomer.DataSource = objTable;
             }
@@ -144,6 +145,7 @@ namespace SGS.Scale
             this.objCustomerOffline.bankAccount = this.txtBankAccount.Text;
             this.objCustomerOffline.debtFirst = 0;
             this.objCustomerOffline.note = this.txtNote.Text;
+            this.objCustomerOffline.OperatingEntity = ckbDVKT.Checked;
 
             if (this.objCustomerOffline.id == 0)
             {
@@ -195,6 +197,14 @@ namespace SGS.Scale
             this.objCustomerOffline.name = "";
             this.objCustomerOffline.address = "";
             this.Close();
+        }
+
+        private void frmSelectPartner_Shown(object sender, EventArgs e)
+        {
+            if (isDVKT)
+            {
+                this.Text = "Chọn đơn vị khai thác";
+            }
         }
     }
 }

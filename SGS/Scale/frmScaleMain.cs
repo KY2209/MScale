@@ -17,6 +17,7 @@ namespace SGS
         #region declare objects
         private ConfigXML objConfigXML = new ConfigXML();
         private ConfigXMLSystem objConfigXMLSystem = new ConfigXMLSystem();
+        private SGS.Models.Scale_Offline objScale = new Models.Scale_Offline();
         #endregion
 
         #region method frmScaleMain
@@ -73,6 +74,19 @@ namespace SGS
         #region method btnScaleAndHistory_Click
         private void btnScaleAndHistory_Click(object sender, EventArgs e)
         {
+            var tb = this.objScale.checkMineralCode();
+
+            if(tb.Rows.Count > 0)
+            {
+                                MessageBox.Show(
+                    "Một số hàng hóa chưa được gán loại khoáng sản. Vui lòng vào Danh mục hàng hóa để cập nhật trước khi tiếp tục.",
+                    "Thiếu thông tin",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning
+                );
+                return;
+            }
+
             try
             {
                 this.closeSerialPort();
@@ -432,6 +446,19 @@ namespace SGS
         #region method btnScaleRepSync_Click
         private void btnScaleRepSync_Click(object sender, EventArgs e)
         {
+            var tb = this.objScale.checkMineralCode();
+
+            if (tb.Rows.Count > 0)
+            {
+                MessageBox.Show(
+                    "Một số hàng hóa chưa được gán loại khoáng sản. Vui lòng vào Danh mục hàng hóa để cập nhật trước khi tiếp tục.",
+                    "Thiếu thông tin",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning
+                );
+                return;
+            }
+
             this.closeSerialPort();
 
             this.CloseMenu(1001);

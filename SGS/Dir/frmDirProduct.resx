@@ -121,7 +121,7 @@
   <data name="btnGetLicensePlate.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1
-        MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxEAAAsRAX9kX5EAAAFeSURBVDhPhdO/S9ZRFAbwzxI1
+        MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACw8AAAsPAZL5A6UAAAFeSURBVDhPhdO/S9ZRFAbwzxI1
         FJUQ0SAkguggpG0RgUiDojZEFDb2gyKwxb+huaWxpcGgxQznsLAhgnTKSYh+2C8bbYvkvJzv630vvvTA
         w/ee59zzcO8950t3jGAFX/GxYmiRG66LGhzGK7zBbdzEreSN1F5nfl8M4gfG60SBK/hdiw2G8B0XK/1A
         sZ7FtyLuQB+2MFloA3iO0xlfrw2O5N0PYgJ/cKHIx/oXzmbcNujHM7zDW6ziJxbTsMH5LBitDV7gA+7i
@@ -133,7 +133,7 @@
   <data name="btnSearchProduct.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1
-        MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxEAAAsRAX9kX5EAAAFPSURBVDhPjZO9K4ZhFMYvy1VC
+        MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACw8AAAsPAZL5A6UAAAFPSURBVDhPjZO9K4ZhFMYvy1VC
         WWRSUhQlGew+BiWTVSEpr0E2Sf4EKUlKBovexW5TFmERZtlQr4iIFJeOzlO30y2GX909Xed3f5zzgBAS
         ugmtEbok9ESoQmif0Bih2pD9plhUEZol9EHohtAuoWVCG4SOCYnQHqGm3wQlD5UJdYZQvZ/ATnRKqCEK
         ugi9EtohxLhDwjChT0KbUbBO6I5QR6YosuXv0pYKrvzOMZyjj9ALodFU8ExoJRPO0ULondBcKnjw147h
@@ -170,6 +170,9 @@
     <value>True</value>
   </metadata>
   <metadata name="dgvProducCompanyId.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="clmMineralCode.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
 </root>
