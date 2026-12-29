@@ -30,8 +30,8 @@ namespace SGS
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmScaleOffline));
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
@@ -44,6 +44,9 @@ namespace SGS
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle11 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle12 = new System.Windows.Forms.DataGridViewCellStyle();
             this.grbBillScale = new System.Windows.Forms.GroupBox();
+            this.btnDVKT = new System.Windows.Forms.Button();
+            this.txtDVKT = new System.Windows.Forms.TextBox();
+            this.label12 = new System.Windows.Forms.Label();
             this.chkAutoProduct = new System.Windows.Forms.CheckBox();
             this.btnAddVehicle = new System.Windows.Forms.Button();
             this.btnAddItems2 = new System.Windows.Forms.Button();
@@ -98,6 +101,44 @@ namespace SGS
             this.cameraPreview2 = new System.Windows.Forms.PictureBox();
             this.grpScale = new System.Windows.Forms.GroupBox();
             this.dgvScale = new System.Windows.Forms.DataGridView();
+            this.dgvScaleCreatedOn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleIndexInDay = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleVehicle = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleProductName = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleTimeIn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleWeightIn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleTimeOut = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleWeightOut = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleWeightImpurity = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleProductNumber = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleExchange = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleId = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleCode = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleCustomerId = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleCustomerName = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleCustomerAddress = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleCustomerPhone = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleProductId = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleProductPrice = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleProductMoney = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleDriverName = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleProportion = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleNote = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleTypeId = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleTopSeal = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleModifiedOn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleCreatedBy = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleModifiedBy = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleIsActive = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleCompanyId = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScaleTotalMoney = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScalemoneyPayment = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScalemoneyDiscount = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScalemoneyDebt = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvScalestatusPayment = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.clmWeightImpurityPercent = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.clmOperatingEntityId = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.clmOperatingEntityName = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.ctmScale = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.ctmScaleUpdate = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
@@ -143,48 +184,7 @@ namespace SGS
             this.btnUpdateBiXe = new System.Windows.Forms.Button();
             this.lblMsg = new System.Windows.Forms.Label();
             this.txtLogTest = new System.Windows.Forms.TextBox();
-            this.btnDVKT = new System.Windows.Forms.Button();
-            this.txtDVKT = new System.Windows.Forms.TextBox();
-            this.label12 = new System.Windows.Forms.Label();
             this.closeGlyphButton1 = new SGS.CloseGlyphButton();
-            this.dgvScaleCreatedOn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleIndexInDay = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleVehicle = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleProductName = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleTimeIn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleWeightIn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleTimeOut = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleWeightOut = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleWeightImpurity = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleProductNumber = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleExchange = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleId = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleCode = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleCustomerId = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleCustomerName = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleCustomerAddress = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleCustomerPhone = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleProductId = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleProductPrice = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleProductMoney = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleDriverName = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleProportion = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleNote = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleTypeId = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleTopSeal = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleModifiedOn = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleCreatedBy = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleModifiedBy = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleIsActive = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleCompanyId = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScaleTotalMoney = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScalemoneyPayment = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScalemoneyDiscount = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScalemoneyDebt = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dgvScalestatusPayment = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.clmWeightImpurityPercent = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.clmOperatingEntityId = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.clmOperatingEntityName = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.grbBillScale.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.cameraPreview1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.cameraPreview2)).BeginInit();
@@ -254,6 +254,44 @@ namespace SGS
             this.grbBillScale.TabIndex = 0;
             this.grbBillScale.TabStop = false;
             this.grbBillScale.Text = "Thông tin đơn hàng";
+            // 
+            // btnDVKT
+            // 
+            this.btnDVKT.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnDVKT.BackColor = System.Drawing.Color.White;
+            this.btnDVKT.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnDVKT.FlatAppearance.BorderSize = 0;
+            this.btnDVKT.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnDVKT.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnDVKT.Image = ((System.Drawing.Image)(resources.GetObject("btnDVKT.Image")));
+            this.btnDVKT.Location = new System.Drawing.Point(878, 191);
+            this.btnDVKT.Name = "btnDVKT";
+            this.btnDVKT.Size = new System.Drawing.Size(20, 16);
+            this.btnDVKT.TabIndex = 50;
+            this.btnDVKT.UseVisualStyleBackColor = false;
+            this.btnDVKT.Click += new System.EventHandler(this.btnDVKT_Click);
+            // 
+            // txtDVKT
+            // 
+            this.txtDVKT.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtDVKT.BackColor = System.Drawing.Color.White;
+            this.txtDVKT.Font = new System.Drawing.Font("Arial", 12.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtDVKT.Location = new System.Drawing.Point(603, 185);
+            this.txtDVKT.Name = "txtDVKT";
+            this.txtDVKT.ReadOnly = true;
+            this.txtDVKT.Size = new System.Drawing.Size(300, 27);
+            this.txtDVKT.TabIndex = 49;
+            // 
+            // label12
+            // 
+            this.label12.AutoSize = true;
+            this.label12.Font = new System.Drawing.Font("Arial", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label12.Location = new System.Drawing.Point(508, 192);
+            this.label12.Name = "label12";
+            this.label12.Size = new System.Drawing.Size(91, 16);
+            this.label12.TabIndex = 51;
+            this.label12.Text = "ĐV khái thác:";
             // 
             // chkAutoProduct
             // 
@@ -734,7 +772,8 @@ namespace SGS
             "Xuất hàng",
             "Dịch vụ",
             "Trung chuyển",
-            "Khác"});
+            "Khác",
+            "Gia công"});
             this.cbbType.Location = new System.Drawing.Point(112, 15);
             this.cbbType.Name = "cbbType";
             this.cbbType.Size = new System.Drawing.Size(228, 24);
@@ -961,6 +1000,354 @@ namespace SGS
             this.dgvScale.TabIndex = 27;
             this.dgvScale.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvScale_CellDoubleClick);
             this.dgvScale.CellEnter += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvScale_CellEnter);
+            // 
+            // dgvScaleCreatedOn
+            // 
+            this.dgvScaleCreatedOn.DataPropertyName = "CreateDay";
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle2.Format = "dd/MM/yyyy";
+            this.dgvScaleCreatedOn.DefaultCellStyle = dataGridViewCellStyle2;
+            this.dgvScaleCreatedOn.HeaderText = "  Ngày cân";
+            this.dgvScaleCreatedOn.Name = "dgvScaleCreatedOn";
+            this.dgvScaleCreatedOn.ReadOnly = true;
+            this.dgvScaleCreatedOn.Width = 110;
+            // 
+            // dgvScaleIndexInDay
+            // 
+            this.dgvScaleIndexInDay.DataPropertyName = "IndexInDay";
+            this.dgvScaleIndexInDay.HeaderText = "IndexInDay";
+            this.dgvScaleIndexInDay.Name = "dgvScaleIndexInDay";
+            this.dgvScaleIndexInDay.ReadOnly = true;
+            this.dgvScaleIndexInDay.Visible = false;
+            // 
+            // dgvScaleVehicle
+            // 
+            this.dgvScaleVehicle.DataPropertyName = "vehicle";
+            this.dgvScaleVehicle.HeaderText = "  Biển số xe";
+            this.dgvScaleVehicle.Name = "dgvScaleVehicle";
+            this.dgvScaleVehicle.ReadOnly = true;
+            this.dgvScaleVehicle.Width = 110;
+            // 
+            // dgvScaleProductName
+            // 
+            this.dgvScaleProductName.DataPropertyName = "productName";
+            this.dgvScaleProductName.HeaderText = "Hàng hóa";
+            this.dgvScaleProductName.Name = "dgvScaleProductName";
+            this.dgvScaleProductName.ReadOnly = true;
+            this.dgvScaleProductName.Width = 150;
+            // 
+            // dgvScaleTimeIn
+            // 
+            this.dgvScaleTimeIn.DataPropertyName = "timeIn";
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle3.Format = "HH:mm";
+            this.dgvScaleTimeIn.DefaultCellStyle = dataGridViewCellStyle3;
+            this.dgvScaleTimeIn.HeaderText = "Cân lần 1";
+            this.dgvScaleTimeIn.Name = "dgvScaleTimeIn";
+            this.dgvScaleTimeIn.ReadOnly = true;
+            this.dgvScaleTimeIn.Width = 90;
+            // 
+            // dgvScaleWeightIn
+            // 
+            this.dgvScaleWeightIn.DataPropertyName = "KL1";
+            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            dataGridViewCellStyle4.Format = "N0";
+            dataGridViewCellStyle4.NullValue = null;
+            this.dgvScaleWeightIn.DefaultCellStyle = dataGridViewCellStyle4;
+            this.dgvScaleWeightIn.HeaderText = "Kl cân 1";
+            this.dgvScaleWeightIn.Name = "dgvScaleWeightIn";
+            this.dgvScaleWeightIn.ReadOnly = true;
+            this.dgvScaleWeightIn.Width = 90;
+            // 
+            // dgvScaleTimeOut
+            // 
+            this.dgvScaleTimeOut.DataPropertyName = "timeOut";
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle5.Format = "HH:mm";
+            this.dgvScaleTimeOut.DefaultCellStyle = dataGridViewCellStyle5;
+            this.dgvScaleTimeOut.HeaderText = "Cân lần 2";
+            this.dgvScaleTimeOut.Name = "dgvScaleTimeOut";
+            this.dgvScaleTimeOut.ReadOnly = true;
+            this.dgvScaleTimeOut.Width = 90;
+            // 
+            // dgvScaleWeightOut
+            // 
+            this.dgvScaleWeightOut.DataPropertyName = "KL2";
+            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            dataGridViewCellStyle6.Format = "N0";
+            dataGridViewCellStyle6.NullValue = null;
+            this.dgvScaleWeightOut.DefaultCellStyle = dataGridViewCellStyle6;
+            this.dgvScaleWeightOut.HeaderText = "Kl cân 2";
+            this.dgvScaleWeightOut.Name = "dgvScaleWeightOut";
+            this.dgvScaleWeightOut.ReadOnly = true;
+            this.dgvScaleWeightOut.Width = 90;
+            // 
+            // dgvScaleWeightImpurity
+            // 
+            this.dgvScaleWeightImpurity.DataPropertyName = "weightImpurity";
+            dataGridViewCellStyle7.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            dataGridViewCellStyle7.Format = "N1";
+            dataGridViewCellStyle7.NullValue = null;
+            this.dgvScaleWeightImpurity.DefaultCellStyle = dataGridViewCellStyle7;
+            this.dgvScaleWeightImpurity.HeaderText = " Tạp chất";
+            this.dgvScaleWeightImpurity.Name = "dgvScaleWeightImpurity";
+            this.dgvScaleWeightImpurity.ReadOnly = true;
+            this.dgvScaleWeightImpurity.Visible = false;
+            this.dgvScaleWeightImpurity.Width = 80;
+            // 
+            // dgvScaleProductNumber
+            // 
+            this.dgvScaleProductNumber.DataPropertyName = "productNumber";
+            dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            dataGridViewCellStyle8.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
+            dataGridViewCellStyle8.Format = "N0";
+            dataGridViewCellStyle8.NullValue = null;
+            this.dgvScaleProductNumber.DefaultCellStyle = dataGridViewCellStyle8;
+            this.dgvScaleProductNumber.HeaderText = "KL hàng";
+            this.dgvScaleProductNumber.Name = "dgvScaleProductNumber";
+            this.dgvScaleProductNumber.ReadOnly = true;
+            this.dgvScaleProductNumber.Width = 90;
+            // 
+            // dgvScaleExchange
+            // 
+            this.dgvScaleExchange.DataPropertyName = "Exchange1";
+            dataGridViewCellStyle9.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            this.dgvScaleExchange.DefaultCellStyle = dataGridViewCellStyle9;
+            this.dgvScaleExchange.HeaderText = "Quy đổi (M3)";
+            this.dgvScaleExchange.Name = "dgvScaleExchange";
+            this.dgvScaleExchange.ReadOnly = true;
+            this.dgvScaleExchange.Width = 120;
+            // 
+            // dgvScaleId
+            // 
+            this.dgvScaleId.DataPropertyName = "id";
+            this.dgvScaleId.HeaderText = "id";
+            this.dgvScaleId.Name = "dgvScaleId";
+            this.dgvScaleId.ReadOnly = true;
+            this.dgvScaleId.Visible = false;
+            // 
+            // dgvScaleCode
+            // 
+            this.dgvScaleCode.DataPropertyName = "code";
+            this.dgvScaleCode.HeaderText = "code";
+            this.dgvScaleCode.Name = "dgvScaleCode";
+            this.dgvScaleCode.ReadOnly = true;
+            this.dgvScaleCode.Visible = false;
+            // 
+            // dgvScaleCustomerId
+            // 
+            this.dgvScaleCustomerId.DataPropertyName = "customerId";
+            this.dgvScaleCustomerId.HeaderText = "customerId";
+            this.dgvScaleCustomerId.Name = "dgvScaleCustomerId";
+            this.dgvScaleCustomerId.ReadOnly = true;
+            this.dgvScaleCustomerId.Visible = false;
+            // 
+            // dgvScaleCustomerName
+            // 
+            this.dgvScaleCustomerName.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.dgvScaleCustomerName.DataPropertyName = "customerName";
+            this.dgvScaleCustomerName.HeaderText = "Khách hàng";
+            this.dgvScaleCustomerName.Name = "dgvScaleCustomerName";
+            this.dgvScaleCustomerName.ReadOnly = true;
+            // 
+            // dgvScaleCustomerAddress
+            // 
+            this.dgvScaleCustomerAddress.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.dgvScaleCustomerAddress.DataPropertyName = "customerAddress";
+            this.dgvScaleCustomerAddress.HeaderText = "Địa chỉ";
+            this.dgvScaleCustomerAddress.Name = "dgvScaleCustomerAddress";
+            this.dgvScaleCustomerAddress.ReadOnly = true;
+            this.dgvScaleCustomerAddress.Visible = false;
+            // 
+            // dgvScaleCustomerPhone
+            // 
+            this.dgvScaleCustomerPhone.DataPropertyName = "customerPhone";
+            this.dgvScaleCustomerPhone.HeaderText = "customerPhone";
+            this.dgvScaleCustomerPhone.Name = "dgvScaleCustomerPhone";
+            this.dgvScaleCustomerPhone.ReadOnly = true;
+            this.dgvScaleCustomerPhone.Visible = false;
+            // 
+            // dgvScaleProductId
+            // 
+            this.dgvScaleProductId.DataPropertyName = "productId";
+            this.dgvScaleProductId.HeaderText = "productId";
+            this.dgvScaleProductId.Name = "dgvScaleProductId";
+            this.dgvScaleProductId.ReadOnly = true;
+            this.dgvScaleProductId.Visible = false;
+            // 
+            // dgvScaleProductPrice
+            // 
+            this.dgvScaleProductPrice.DataPropertyName = "productPrice";
+            this.dgvScaleProductPrice.HeaderText = "productPrice";
+            this.dgvScaleProductPrice.Name = "dgvScaleProductPrice";
+            this.dgvScaleProductPrice.ReadOnly = true;
+            this.dgvScaleProductPrice.Visible = false;
+            // 
+            // dgvScaleProductMoney
+            // 
+            this.dgvScaleProductMoney.DataPropertyName = "productMoney";
+            this.dgvScaleProductMoney.HeaderText = "productMoney";
+            this.dgvScaleProductMoney.Name = "dgvScaleProductMoney";
+            this.dgvScaleProductMoney.ReadOnly = true;
+            this.dgvScaleProductMoney.Visible = false;
+            // 
+            // dgvScaleDriverName
+            // 
+            this.dgvScaleDriverName.DataPropertyName = "driverName";
+            this.dgvScaleDriverName.HeaderText = "driverName";
+            this.dgvScaleDriverName.Name = "dgvScaleDriverName";
+            this.dgvScaleDriverName.ReadOnly = true;
+            this.dgvScaleDriverName.Visible = false;
+            // 
+            // dgvScaleProportion
+            // 
+            this.dgvScaleProportion.DataPropertyName = "proportion";
+            this.dgvScaleProportion.HeaderText = "proportion";
+            this.dgvScaleProportion.Name = "dgvScaleProportion";
+            this.dgvScaleProportion.ReadOnly = true;
+            this.dgvScaleProportion.Visible = false;
+            // 
+            // dgvScaleNote
+            // 
+            this.dgvScaleNote.DataPropertyName = "note";
+            this.dgvScaleNote.HeaderText = "note";
+            this.dgvScaleNote.Name = "dgvScaleNote";
+            this.dgvScaleNote.ReadOnly = true;
+            this.dgvScaleNote.Visible = false;
+            // 
+            // dgvScaleTypeId
+            // 
+            this.dgvScaleTypeId.DataPropertyName = "typeId";
+            this.dgvScaleTypeId.HeaderText = "typeId";
+            this.dgvScaleTypeId.Name = "dgvScaleTypeId";
+            this.dgvScaleTypeId.ReadOnly = true;
+            this.dgvScaleTypeId.Visible = false;
+            // 
+            // dgvScaleTopSeal
+            // 
+            this.dgvScaleTopSeal.DataPropertyName = "topSeal";
+            this.dgvScaleTopSeal.HeaderText = "topSeal";
+            this.dgvScaleTopSeal.Name = "dgvScaleTopSeal";
+            this.dgvScaleTopSeal.ReadOnly = true;
+            this.dgvScaleTopSeal.Visible = false;
+            // 
+            // dgvScaleModifiedOn
+            // 
+            this.dgvScaleModifiedOn.DataPropertyName = "modifiedOn";
+            this.dgvScaleModifiedOn.HeaderText = "modifiedOn";
+            this.dgvScaleModifiedOn.Name = "dgvScaleModifiedOn";
+            this.dgvScaleModifiedOn.ReadOnly = true;
+            this.dgvScaleModifiedOn.Visible = false;
+            // 
+            // dgvScaleCreatedBy
+            // 
+            this.dgvScaleCreatedBy.DataPropertyName = "createdBy";
+            this.dgvScaleCreatedBy.HeaderText = "createdBy";
+            this.dgvScaleCreatedBy.Name = "dgvScaleCreatedBy";
+            this.dgvScaleCreatedBy.ReadOnly = true;
+            this.dgvScaleCreatedBy.Visible = false;
+            // 
+            // dgvScaleModifiedBy
+            // 
+            this.dgvScaleModifiedBy.DataPropertyName = "modifiedBy";
+            this.dgvScaleModifiedBy.HeaderText = "modifiedBy";
+            this.dgvScaleModifiedBy.Name = "dgvScaleModifiedBy";
+            this.dgvScaleModifiedBy.ReadOnly = true;
+            this.dgvScaleModifiedBy.Visible = false;
+            // 
+            // dgvScaleIsActive
+            // 
+            this.dgvScaleIsActive.DataPropertyName = "isActive";
+            this.dgvScaleIsActive.HeaderText = "isActive";
+            this.dgvScaleIsActive.Name = "dgvScaleIsActive";
+            this.dgvScaleIsActive.ReadOnly = true;
+            this.dgvScaleIsActive.Visible = false;
+            // 
+            // dgvScaleCompanyId
+            // 
+            this.dgvScaleCompanyId.DataPropertyName = "companyId";
+            this.dgvScaleCompanyId.HeaderText = "companyId";
+            this.dgvScaleCompanyId.Name = "dgvScaleCompanyId";
+            this.dgvScaleCompanyId.ReadOnly = true;
+            this.dgvScaleCompanyId.Visible = false;
+            // 
+            // dgvScaleTotalMoney
+            // 
+            this.dgvScaleTotalMoney.DataPropertyName = "totalMoney";
+            dataGridViewCellStyle10.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            dataGridViewCellStyle10.Format = "N0";
+            dataGridViewCellStyle10.NullValue = null;
+            this.dgvScaleTotalMoney.DefaultCellStyle = dataGridViewCellStyle10;
+            this.dgvScaleTotalMoney.HeaderText = "     Tổng tiền";
+            this.dgvScaleTotalMoney.Name = "dgvScaleTotalMoney";
+            this.dgvScaleTotalMoney.ReadOnly = true;
+            this.dgvScaleTotalMoney.Visible = false;
+            this.dgvScaleTotalMoney.Width = 150;
+            // 
+            // dgvScalemoneyPayment
+            // 
+            this.dgvScalemoneyPayment.DataPropertyName = "moneyPayment";
+            dataGridViewCellStyle11.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            dataGridViewCellStyle11.Format = "N0";
+            dataGridViewCellStyle11.NullValue = null;
+            this.dgvScalemoneyPayment.DefaultCellStyle = dataGridViewCellStyle11;
+            this.dgvScalemoneyPayment.HeaderText = "   Thanh toán";
+            this.dgvScalemoneyPayment.Name = "dgvScalemoneyPayment";
+            this.dgvScalemoneyPayment.ReadOnly = true;
+            this.dgvScalemoneyPayment.Visible = false;
+            // 
+            // dgvScalemoneyDiscount
+            // 
+            this.dgvScalemoneyDiscount.DataPropertyName = "moneyDiscount";
+            this.dgvScalemoneyDiscount.HeaderText = "moneyDiscount";
+            this.dgvScalemoneyDiscount.Name = "dgvScalemoneyDiscount";
+            this.dgvScalemoneyDiscount.ReadOnly = true;
+            this.dgvScalemoneyDiscount.Visible = false;
+            // 
+            // dgvScalemoneyDebt
+            // 
+            this.dgvScalemoneyDebt.DataPropertyName = "moneyDebt";
+            dataGridViewCellStyle12.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
+            dataGridViewCellStyle12.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle12.Format = "N0";
+            dataGridViewCellStyle12.NullValue = null;
+            this.dgvScalemoneyDebt.DefaultCellStyle = dataGridViewCellStyle12;
+            this.dgvScalemoneyDebt.HeaderText = "     Tiền nợ";
+            this.dgvScalemoneyDebt.Name = "dgvScalemoneyDebt";
+            this.dgvScalemoneyDebt.ReadOnly = true;
+            this.dgvScalemoneyDebt.Visible = false;
+            // 
+            // dgvScalestatusPayment
+            // 
+            this.dgvScalestatusPayment.DataPropertyName = "statusPayment";
+            this.dgvScalestatusPayment.HeaderText = "statusPayment";
+            this.dgvScalestatusPayment.Name = "dgvScalestatusPayment";
+            this.dgvScalestatusPayment.ReadOnly = true;
+            this.dgvScalestatusPayment.Visible = false;
+            // 
+            // clmWeightImpurityPercent
+            // 
+            this.clmWeightImpurityPercent.DataPropertyName = "WeightImpurityPercent";
+            this.clmWeightImpurityPercent.HeaderText = "WeightImpurityPercent";
+            this.clmWeightImpurityPercent.Name = "clmWeightImpurityPercent";
+            this.clmWeightImpurityPercent.ReadOnly = true;
+            this.clmWeightImpurityPercent.Visible = false;
+            // 
+            // clmOperatingEntityId
+            // 
+            this.clmOperatingEntityId.DataPropertyName = "OperatingEntityId";
+            this.clmOperatingEntityId.HeaderText = "clmOperatingEntityId";
+            this.clmOperatingEntityId.Name = "clmOperatingEntityId";
+            this.clmOperatingEntityId.ReadOnly = true;
+            this.clmOperatingEntityId.Visible = false;
+            // 
+            // clmOperatingEntityName
+            // 
+            this.clmOperatingEntityName.DataPropertyName = "OperatingEntityName";
+            this.clmOperatingEntityName.HeaderText = "OperatingEntityName";
+            this.clmOperatingEntityName.Name = "clmOperatingEntityName";
+            this.clmOperatingEntityName.ReadOnly = true;
+            this.clmOperatingEntityName.Visible = false;
             // 
             // ctmScale
             // 
@@ -1548,44 +1935,6 @@ namespace SGS
             this.txtLogTest.Size = new System.Drawing.Size(430, 55);
             this.txtLogTest.TabIndex = 115;
             // 
-            // btnDVKT
-            // 
-            this.btnDVKT.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnDVKT.BackColor = System.Drawing.Color.White;
-            this.btnDVKT.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnDVKT.FlatAppearance.BorderSize = 0;
-            this.btnDVKT.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnDVKT.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnDVKT.Image = ((System.Drawing.Image)(resources.GetObject("btnDVKT.Image")));
-            this.btnDVKT.Location = new System.Drawing.Point(878, 191);
-            this.btnDVKT.Name = "btnDVKT";
-            this.btnDVKT.Size = new System.Drawing.Size(20, 16);
-            this.btnDVKT.TabIndex = 50;
-            this.btnDVKT.UseVisualStyleBackColor = false;
-            this.btnDVKT.Click += new System.EventHandler(this.btnDVKT_Click);
-            // 
-            // txtDVKT
-            // 
-            this.txtDVKT.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtDVKT.BackColor = System.Drawing.Color.White;
-            this.txtDVKT.Font = new System.Drawing.Font("Arial", 12.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtDVKT.Location = new System.Drawing.Point(603, 185);
-            this.txtDVKT.Name = "txtDVKT";
-            this.txtDVKT.ReadOnly = true;
-            this.txtDVKT.Size = new System.Drawing.Size(300, 27);
-            this.txtDVKT.TabIndex = 49;
-            // 
-            // label12
-            // 
-            this.label12.AutoSize = true;
-            this.label12.Font = new System.Drawing.Font("Arial", 9.5F, System.Drawing.FontStyle.Bold);
-            this.label12.Location = new System.Drawing.Point(508, 192);
-            this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(91, 16);
-            this.label12.TabIndex = 51;
-            this.label12.Text = "ĐV khái thác:";
-            // 
             // closeGlyphButton1
             // 
             this.closeGlyphButton1.BackColor = System.Drawing.Color.Transparent;
@@ -1598,354 +1947,6 @@ namespace SGS
             this.closeGlyphButton1.Size = new System.Drawing.Size(75, 23);
             this.closeGlyphButton1.TabIndex = 110;
             this.closeGlyphButton1.Text = "closeGlyphButton1";
-            // 
-            // dgvScaleCreatedOn
-            // 
-            this.dgvScaleCreatedOn.DataPropertyName = "CreateDay";
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle2.Format = "dd/MM/yyyy";
-            this.dgvScaleCreatedOn.DefaultCellStyle = dataGridViewCellStyle2;
-            this.dgvScaleCreatedOn.HeaderText = "  Ngày cân";
-            this.dgvScaleCreatedOn.Name = "dgvScaleCreatedOn";
-            this.dgvScaleCreatedOn.ReadOnly = true;
-            this.dgvScaleCreatedOn.Width = 110;
-            // 
-            // dgvScaleIndexInDay
-            // 
-            this.dgvScaleIndexInDay.DataPropertyName = "IndexInDay";
-            this.dgvScaleIndexInDay.HeaderText = "IndexInDay";
-            this.dgvScaleIndexInDay.Name = "dgvScaleIndexInDay";
-            this.dgvScaleIndexInDay.ReadOnly = true;
-            this.dgvScaleIndexInDay.Visible = false;
-            // 
-            // dgvScaleVehicle
-            // 
-            this.dgvScaleVehicle.DataPropertyName = "vehicle";
-            this.dgvScaleVehicle.HeaderText = "  Biển số xe";
-            this.dgvScaleVehicle.Name = "dgvScaleVehicle";
-            this.dgvScaleVehicle.ReadOnly = true;
-            this.dgvScaleVehicle.Width = 110;
-            // 
-            // dgvScaleProductName
-            // 
-            this.dgvScaleProductName.DataPropertyName = "productName";
-            this.dgvScaleProductName.HeaderText = "Hàng hóa";
-            this.dgvScaleProductName.Name = "dgvScaleProductName";
-            this.dgvScaleProductName.ReadOnly = true;
-            this.dgvScaleProductName.Width = 150;
-            // 
-            // dgvScaleTimeIn
-            // 
-            this.dgvScaleTimeIn.DataPropertyName = "timeIn";
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle3.Format = "HH:mm";
-            this.dgvScaleTimeIn.DefaultCellStyle = dataGridViewCellStyle3;
-            this.dgvScaleTimeIn.HeaderText = "Cân lần 1";
-            this.dgvScaleTimeIn.Name = "dgvScaleTimeIn";
-            this.dgvScaleTimeIn.ReadOnly = true;
-            this.dgvScaleTimeIn.Width = 90;
-            // 
-            // dgvScaleWeightIn
-            // 
-            this.dgvScaleWeightIn.DataPropertyName = "weightIn";
-            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            dataGridViewCellStyle4.Format = "N0";
-            dataGridViewCellStyle4.NullValue = null;
-            this.dgvScaleWeightIn.DefaultCellStyle = dataGridViewCellStyle4;
-            this.dgvScaleWeightIn.HeaderText = "Kl cân 1";
-            this.dgvScaleWeightIn.Name = "dgvScaleWeightIn";
-            this.dgvScaleWeightIn.ReadOnly = true;
-            this.dgvScaleWeightIn.Width = 90;
-            // 
-            // dgvScaleTimeOut
-            // 
-            this.dgvScaleTimeOut.DataPropertyName = "timeOut";
-            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle5.Format = "HH:mm";
-            this.dgvScaleTimeOut.DefaultCellStyle = dataGridViewCellStyle5;
-            this.dgvScaleTimeOut.HeaderText = "Cân lần 2";
-            this.dgvScaleTimeOut.Name = "dgvScaleTimeOut";
-            this.dgvScaleTimeOut.ReadOnly = true;
-            this.dgvScaleTimeOut.Width = 90;
-            // 
-            // dgvScaleWeightOut
-            // 
-            this.dgvScaleWeightOut.DataPropertyName = "weightOut";
-            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            dataGridViewCellStyle6.Format = "N0";
-            dataGridViewCellStyle6.NullValue = null;
-            this.dgvScaleWeightOut.DefaultCellStyle = dataGridViewCellStyle6;
-            this.dgvScaleWeightOut.HeaderText = "Kl cân 2";
-            this.dgvScaleWeightOut.Name = "dgvScaleWeightOut";
-            this.dgvScaleWeightOut.ReadOnly = true;
-            this.dgvScaleWeightOut.Width = 90;
-            // 
-            // dgvScaleWeightImpurity
-            // 
-            this.dgvScaleWeightImpurity.DataPropertyName = "weightImpurity";
-            dataGridViewCellStyle7.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            dataGridViewCellStyle7.Format = "N1";
-            dataGridViewCellStyle7.NullValue = null;
-            this.dgvScaleWeightImpurity.DefaultCellStyle = dataGridViewCellStyle7;
-            this.dgvScaleWeightImpurity.HeaderText = " Tạp chất";
-            this.dgvScaleWeightImpurity.Name = "dgvScaleWeightImpurity";
-            this.dgvScaleWeightImpurity.ReadOnly = true;
-            this.dgvScaleWeightImpurity.Visible = false;
-            this.dgvScaleWeightImpurity.Width = 80;
-            // 
-            // dgvScaleProductNumber
-            // 
-            this.dgvScaleProductNumber.DataPropertyName = "productNumber";
-            dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            dataGridViewCellStyle8.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold);
-            dataGridViewCellStyle8.Format = "N0";
-            dataGridViewCellStyle8.NullValue = null;
-            this.dgvScaleProductNumber.DefaultCellStyle = dataGridViewCellStyle8;
-            this.dgvScaleProductNumber.HeaderText = "KL hàng";
-            this.dgvScaleProductNumber.Name = "dgvScaleProductNumber";
-            this.dgvScaleProductNumber.ReadOnly = true;
-            this.dgvScaleProductNumber.Width = 90;
-            // 
-            // dgvScaleExchange
-            // 
-            this.dgvScaleExchange.DataPropertyName = "Exchange1";
-            dataGridViewCellStyle9.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            this.dgvScaleExchange.DefaultCellStyle = dataGridViewCellStyle9;
-            this.dgvScaleExchange.HeaderText = "Quy đổi (M3)";
-            this.dgvScaleExchange.Name = "dgvScaleExchange";
-            this.dgvScaleExchange.ReadOnly = true;
-            this.dgvScaleExchange.Width = 120;
-            // 
-            // dgvScaleId
-            // 
-            this.dgvScaleId.DataPropertyName = "id";
-            this.dgvScaleId.HeaderText = "id";
-            this.dgvScaleId.Name = "dgvScaleId";
-            this.dgvScaleId.ReadOnly = true;
-            this.dgvScaleId.Visible = false;
-            // 
-            // dgvScaleCode
-            // 
-            this.dgvScaleCode.DataPropertyName = "code";
-            this.dgvScaleCode.HeaderText = "code";
-            this.dgvScaleCode.Name = "dgvScaleCode";
-            this.dgvScaleCode.ReadOnly = true;
-            this.dgvScaleCode.Visible = false;
-            // 
-            // dgvScaleCustomerId
-            // 
-            this.dgvScaleCustomerId.DataPropertyName = "customerId";
-            this.dgvScaleCustomerId.HeaderText = "customerId";
-            this.dgvScaleCustomerId.Name = "dgvScaleCustomerId";
-            this.dgvScaleCustomerId.ReadOnly = true;
-            this.dgvScaleCustomerId.Visible = false;
-            // 
-            // dgvScaleCustomerName
-            // 
-            this.dgvScaleCustomerName.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.dgvScaleCustomerName.DataPropertyName = "customerName";
-            this.dgvScaleCustomerName.HeaderText = "Khách hàng";
-            this.dgvScaleCustomerName.Name = "dgvScaleCustomerName";
-            this.dgvScaleCustomerName.ReadOnly = true;
-            // 
-            // dgvScaleCustomerAddress
-            // 
-            this.dgvScaleCustomerAddress.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.dgvScaleCustomerAddress.DataPropertyName = "customerAddress";
-            this.dgvScaleCustomerAddress.HeaderText = "Địa chỉ";
-            this.dgvScaleCustomerAddress.Name = "dgvScaleCustomerAddress";
-            this.dgvScaleCustomerAddress.ReadOnly = true;
-            this.dgvScaleCustomerAddress.Visible = false;
-            // 
-            // dgvScaleCustomerPhone
-            // 
-            this.dgvScaleCustomerPhone.DataPropertyName = "customerPhone";
-            this.dgvScaleCustomerPhone.HeaderText = "customerPhone";
-            this.dgvScaleCustomerPhone.Name = "dgvScaleCustomerPhone";
-            this.dgvScaleCustomerPhone.ReadOnly = true;
-            this.dgvScaleCustomerPhone.Visible = false;
-            // 
-            // dgvScaleProductId
-            // 
-            this.dgvScaleProductId.DataPropertyName = "productId";
-            this.dgvScaleProductId.HeaderText = "productId";
-            this.dgvScaleProductId.Name = "dgvScaleProductId";
-            this.dgvScaleProductId.ReadOnly = true;
-            this.dgvScaleProductId.Visible = false;
-            // 
-            // dgvScaleProductPrice
-            // 
-            this.dgvScaleProductPrice.DataPropertyName = "productPrice";
-            this.dgvScaleProductPrice.HeaderText = "productPrice";
-            this.dgvScaleProductPrice.Name = "dgvScaleProductPrice";
-            this.dgvScaleProductPrice.ReadOnly = true;
-            this.dgvScaleProductPrice.Visible = false;
-            // 
-            // dgvScaleProductMoney
-            // 
-            this.dgvScaleProductMoney.DataPropertyName = "productMoney";
-            this.dgvScaleProductMoney.HeaderText = "productMoney";
-            this.dgvScaleProductMoney.Name = "dgvScaleProductMoney";
-            this.dgvScaleProductMoney.ReadOnly = true;
-            this.dgvScaleProductMoney.Visible = false;
-            // 
-            // dgvScaleDriverName
-            // 
-            this.dgvScaleDriverName.DataPropertyName = "driverName";
-            this.dgvScaleDriverName.HeaderText = "driverName";
-            this.dgvScaleDriverName.Name = "dgvScaleDriverName";
-            this.dgvScaleDriverName.ReadOnly = true;
-            this.dgvScaleDriverName.Visible = false;
-            // 
-            // dgvScaleProportion
-            // 
-            this.dgvScaleProportion.DataPropertyName = "proportion";
-            this.dgvScaleProportion.HeaderText = "proportion";
-            this.dgvScaleProportion.Name = "dgvScaleProportion";
-            this.dgvScaleProportion.ReadOnly = true;
-            this.dgvScaleProportion.Visible = false;
-            // 
-            // dgvScaleNote
-            // 
-            this.dgvScaleNote.DataPropertyName = "note";
-            this.dgvScaleNote.HeaderText = "note";
-            this.dgvScaleNote.Name = "dgvScaleNote";
-            this.dgvScaleNote.ReadOnly = true;
-            this.dgvScaleNote.Visible = false;
-            // 
-            // dgvScaleTypeId
-            // 
-            this.dgvScaleTypeId.DataPropertyName = "typeId";
-            this.dgvScaleTypeId.HeaderText = "typeId";
-            this.dgvScaleTypeId.Name = "dgvScaleTypeId";
-            this.dgvScaleTypeId.ReadOnly = true;
-            this.dgvScaleTypeId.Visible = false;
-            // 
-            // dgvScaleTopSeal
-            // 
-            this.dgvScaleTopSeal.DataPropertyName = "topSeal";
-            this.dgvScaleTopSeal.HeaderText = "topSeal";
-            this.dgvScaleTopSeal.Name = "dgvScaleTopSeal";
-            this.dgvScaleTopSeal.ReadOnly = true;
-            this.dgvScaleTopSeal.Visible = false;
-            // 
-            // dgvScaleModifiedOn
-            // 
-            this.dgvScaleModifiedOn.DataPropertyName = "modifiedOn";
-            this.dgvScaleModifiedOn.HeaderText = "modifiedOn";
-            this.dgvScaleModifiedOn.Name = "dgvScaleModifiedOn";
-            this.dgvScaleModifiedOn.ReadOnly = true;
-            this.dgvScaleModifiedOn.Visible = false;
-            // 
-            // dgvScaleCreatedBy
-            // 
-            this.dgvScaleCreatedBy.DataPropertyName = "createdBy";
-            this.dgvScaleCreatedBy.HeaderText = "createdBy";
-            this.dgvScaleCreatedBy.Name = "dgvScaleCreatedBy";
-            this.dgvScaleCreatedBy.ReadOnly = true;
-            this.dgvScaleCreatedBy.Visible = false;
-            // 
-            // dgvScaleModifiedBy
-            // 
-            this.dgvScaleModifiedBy.DataPropertyName = "modifiedBy";
-            this.dgvScaleModifiedBy.HeaderText = "modifiedBy";
-            this.dgvScaleModifiedBy.Name = "dgvScaleModifiedBy";
-            this.dgvScaleModifiedBy.ReadOnly = true;
-            this.dgvScaleModifiedBy.Visible = false;
-            // 
-            // dgvScaleIsActive
-            // 
-            this.dgvScaleIsActive.DataPropertyName = "isActive";
-            this.dgvScaleIsActive.HeaderText = "isActive";
-            this.dgvScaleIsActive.Name = "dgvScaleIsActive";
-            this.dgvScaleIsActive.ReadOnly = true;
-            this.dgvScaleIsActive.Visible = false;
-            // 
-            // dgvScaleCompanyId
-            // 
-            this.dgvScaleCompanyId.DataPropertyName = "companyId";
-            this.dgvScaleCompanyId.HeaderText = "companyId";
-            this.dgvScaleCompanyId.Name = "dgvScaleCompanyId";
-            this.dgvScaleCompanyId.ReadOnly = true;
-            this.dgvScaleCompanyId.Visible = false;
-            // 
-            // dgvScaleTotalMoney
-            // 
-            this.dgvScaleTotalMoney.DataPropertyName = "totalMoney";
-            dataGridViewCellStyle10.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            dataGridViewCellStyle10.Format = "N0";
-            dataGridViewCellStyle10.NullValue = null;
-            this.dgvScaleTotalMoney.DefaultCellStyle = dataGridViewCellStyle10;
-            this.dgvScaleTotalMoney.HeaderText = "     Tổng tiền";
-            this.dgvScaleTotalMoney.Name = "dgvScaleTotalMoney";
-            this.dgvScaleTotalMoney.ReadOnly = true;
-            this.dgvScaleTotalMoney.Visible = false;
-            this.dgvScaleTotalMoney.Width = 150;
-            // 
-            // dgvScalemoneyPayment
-            // 
-            this.dgvScalemoneyPayment.DataPropertyName = "moneyPayment";
-            dataGridViewCellStyle11.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            dataGridViewCellStyle11.Format = "N0";
-            dataGridViewCellStyle11.NullValue = null;
-            this.dgvScalemoneyPayment.DefaultCellStyle = dataGridViewCellStyle11;
-            this.dgvScalemoneyPayment.HeaderText = "   Thanh toán";
-            this.dgvScalemoneyPayment.Name = "dgvScalemoneyPayment";
-            this.dgvScalemoneyPayment.ReadOnly = true;
-            this.dgvScalemoneyPayment.Visible = false;
-            // 
-            // dgvScalemoneyDiscount
-            // 
-            this.dgvScalemoneyDiscount.DataPropertyName = "moneyDiscount";
-            this.dgvScalemoneyDiscount.HeaderText = "moneyDiscount";
-            this.dgvScalemoneyDiscount.Name = "dgvScalemoneyDiscount";
-            this.dgvScalemoneyDiscount.ReadOnly = true;
-            this.dgvScalemoneyDiscount.Visible = false;
-            // 
-            // dgvScalemoneyDebt
-            // 
-            this.dgvScalemoneyDebt.DataPropertyName = "moneyDebt";
-            dataGridViewCellStyle12.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
-            dataGridViewCellStyle12.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle12.Format = "N0";
-            dataGridViewCellStyle12.NullValue = null;
-            this.dgvScalemoneyDebt.DefaultCellStyle = dataGridViewCellStyle12;
-            this.dgvScalemoneyDebt.HeaderText = "     Tiền nợ";
-            this.dgvScalemoneyDebt.Name = "dgvScalemoneyDebt";
-            this.dgvScalemoneyDebt.ReadOnly = true;
-            this.dgvScalemoneyDebt.Visible = false;
-            // 
-            // dgvScalestatusPayment
-            // 
-            this.dgvScalestatusPayment.DataPropertyName = "statusPayment";
-            this.dgvScalestatusPayment.HeaderText = "statusPayment";
-            this.dgvScalestatusPayment.Name = "dgvScalestatusPayment";
-            this.dgvScalestatusPayment.ReadOnly = true;
-            this.dgvScalestatusPayment.Visible = false;
-            // 
-            // clmWeightImpurityPercent
-            // 
-            this.clmWeightImpurityPercent.DataPropertyName = "WeightImpurityPercent";
-            this.clmWeightImpurityPercent.HeaderText = "WeightImpurityPercent";
-            this.clmWeightImpurityPercent.Name = "clmWeightImpurityPercent";
-            this.clmWeightImpurityPercent.ReadOnly = true;
-            this.clmWeightImpurityPercent.Visible = false;
-            // 
-            // clmOperatingEntityId
-            // 
-            this.clmOperatingEntityId.DataPropertyName = "OperatingEntityId";
-            this.clmOperatingEntityId.HeaderText = "clmOperatingEntityId";
-            this.clmOperatingEntityId.Name = "clmOperatingEntityId";
-            this.clmOperatingEntityId.ReadOnly = true;
-            this.clmOperatingEntityId.Visible = false;
-            // 
-            // clmOperatingEntityName
-            // 
-            this.clmOperatingEntityName.DataPropertyName = "OperatingEntityName";
-            this.clmOperatingEntityName.HeaderText = "OperatingEntityName";
-            this.clmOperatingEntityName.Name = "clmOperatingEntityName";
-            this.clmOperatingEntityName.ReadOnly = true;
-            this.clmOperatingEntityName.Visible = false;
             // 
             // frmScaleOffline
             // 

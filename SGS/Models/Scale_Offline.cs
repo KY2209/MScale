@@ -118,7 +118,7 @@ namespace SGS.Models
         }
         public DataTable getScale(int TypeId, string SearchKey, DateTime FromDay, DateTime Today, int CustomerId, string Vehicle, int StatusScale)
         {
-            string SQL_TypeId = "", SQL_SEARCHKEY = "", SQL_CustomerId = "", SQL_Vehicle = "", SQL_WeightCondition = "";
+            string SQL_TypeId = "", SQL_SEARCHKEY = "", SQL_CustomerId = "", SQL_Vehicle = "", SQL_WeightCondition = "", SQLMain = "";
 
             if (TypeId >= 0)
             {
@@ -153,6 +153,38 @@ namespace SGS.Models
             }
             // Nếu StatusScale = -1 thì SQL_WeightCondition để trống (không lọc)
 
+            SQLMain = @"SELECT 
+                        s.*, 
+                        ABS(ISNULL(s.WeightIn, 0) - ISNULL(s.WeightOut, 0)) AS ProductNumberKg,
+                        CASE
+                            WHEN ProductNumber = Exchange THEN 0
+                            ELSE Exchange
+                            END AS Exchange1,
+                        CASE 
+                            WHEN ISNULL(s.WeightOut, 0) = 0 THEN ISNULL(s.WeightIn, 0)
+                            WHEN ISNULL(s.WeightIn, 0) > 0 AND ISNULL(s.WeightOut, 0) > 0 THEN 
+                                CASE 
+                                    WHEN ISNULL(s.TypeId, 1) = 0 THEN 
+                                        CASE WHEN s.WeightIn > s.WeightOut THEN s.WeightIn ELSE s.WeightOut END -- Nhập hàng: KL1 = số lớn
+                                    ELSE 
+                                        CASE WHEN s.WeightIn < s.WeightOut THEN s.WeightIn ELSE s.WeightOut END -- Xuất hàng: KL1 = số nhỏ
+                                END
+                            ELSE ISNULL(s.WeightIn, 0)
+                        END AS KL1,
+                        CASE 
+                            WHEN ISNULL(s.WeightOut, 0) = 0 THEN 0
+                            WHEN ISNULL(s.WeightIn, 0) > 0 AND ISNULL(s.WeightOut, 0) > 0 THEN 
+                                CASE 
+                                    WHEN ISNULL(s.TypeId, 1) = 0 THEN 
+                                        CASE WHEN s.WeightIn < s.WeightOut THEN s.WeightIn ELSE s.WeightOut END -- Nhập hàng: KL2 = số nhỏ
+                                    ELSE 
+                                        CASE WHEN s.WeightIn > s.WeightOut THEN s.WeightIn ELSE s.WeightOut END -- Xuất hàng: KL2 = số lớn
+                                END
+                            ELSE ISNULL(s.WeightOut, 0)
+                        END AS KL2
+                    FROM [SGSOFFLINE2026].[dbo].[tblScale] s
+                    WHERE s.IsActive = 1 ";
+
             DataTable objTable = new DataTable();
             SqlConnection sqlCon = new SqlConnection(Function_Offline.SQL_CON);
             try
@@ -160,13 +192,16 @@ namespace SGS.Models
                 sqlCon.Open();
                 SqlCommand Cmd = sqlCon.CreateCommand();
 
-                Cmd.CommandText = " SELECT *, ABS(WeightIn - WeightOut) AS ProductNumberKg, " +
-                                  " CASE " +
-                                  " WHEN ProductNumber = Exchange THEN 0" +
-                                  " ELSE Exchange" +
-                                  " END AS Exchange1 " +
-                                  " FROM tblScale WHERE IsActive = 1 AND CreateDay BETWEEN @objDate1 AND @objDate2 "
-                                  + SQL_TypeId + SQL_CustomerId + SQL_SEARCHKEY + SQL_Vehicle + SQL_WeightCondition + " ORDER BY CreateDay DESC";
+                //Cmd.CommandText = " SELECT *, ABS(WeightIn - WeightOut) AS ProductNumberKg, " +
+                //                  " CASE " +
+                //                  " WHEN ProductNumber = Exchange THEN 0" +
+                //                  " ELSE Exchange" +
+                //                  " END AS Exchange1 " +
+                //                  " FROM tblScale WHERE IsActive = 1 AND CreateDay BETWEEN @objDate1 AND @objDate2 "
+                //                  + SQL_TypeId + SQL_CustomerId + SQL_SEARCHKEY + SQL_Vehicle + SQL_WeightCondition + " ORDER BY CreateDay DESC";
+
+                Cmd.CommandText = SQLMain + " AND CreateDay BETWEEN @objDate1 AND @objDate2 "
+                                 + SQL_TypeId + SQL_CustomerId + SQL_SEARCHKEY + SQL_Vehicle + SQL_WeightCondition + " ORDER BY CreateDay DESC";
 
                 Cmd.Parameters.Add("TypeId", SqlDbType.Int).Value = TypeId;
                 Cmd.Parameters.Add("objDate1", SqlDbType.DateTime).Value = FromDay;

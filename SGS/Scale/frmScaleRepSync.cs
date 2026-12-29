@@ -148,10 +148,11 @@ namespace SGS.Scale
             {
                 var row = dgvScale.Rows[e.RowIndex];
                 var statusValue = row.Cells["colSyncStatus"].Value;
+                var TypeId = row.Cells["dgvScaleTypeId"].Value.ToString();
                 int status = statusValue != null ? Convert.ToInt32(statusValue) : 0;
 
                 // Nếu đã đồng bộ (status == 2) thì bỏ qua, không làm gì cả
-                if (status == 2) return;
+                if (status == 2 || TypeId != "1") return;
 
                 // Lấy ID bản ghi để đồng bộ
                 int recordId = Convert.ToInt32(row.Cells["dgvScaleId"].Value);
@@ -337,7 +338,7 @@ namespace SGS.Scale
                 btnSync.Enabled = false;
                 try
                 {
-                    if(objTableScale.Rows[i]["SyncStatus"].ToString() == "2")
+                    if(objTableScale.Rows[i]["SyncStatus"].ToString() == "2" || objTableScale.Rows[i]["TypeId"].ToString() != "1")
                     {
                         continue; // Bỏ qua các bản ghi đã đồng bộ
                     }

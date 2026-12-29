@@ -278,6 +278,11 @@ namespace SGS.Models
                         value = "ScaleBillA4_6anh_M3";
                         break;
                     }
+                case 12:
+                    {
+                        value = "ScaleBillA4NoImg1";
+                        break;
+                    }
                 default:
                     {
                         value = "ScaleBillA5";

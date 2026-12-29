@@ -330,7 +330,8 @@ namespace SGS.Scale
             "Mẫu phiếu A5 - M3",
             "Mẫu phiếu A5 - 2Lien",
             "Mẫu phiếu A5 - Ngang - 2 Ảnh",
-            "Mẫu phiếu A4 - 6 hình - M3"});
+            "Mẫu phiếu A4 - 6 hình - M3",
+            "Mẫu phiếu A4 - Không hình M2"});
             this.cbbScaleBillType.Location = new System.Drawing.Point(104, 22);
             this.cbbScaleBillType.Name = "cbbScaleBillType";
             this.cbbScaleBillType.Size = new System.Drawing.Size(200, 23);

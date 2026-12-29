@@ -369,7 +369,6 @@ namespace SGS.Scale
             //    objfrmReportsView.KhoiLuongHang = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleExchange"].Value.ToString()));
             objfrmReportsView.KhoiLuongHang = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProductNumber"].Value?.ToString()));
             objfrmReportsView.Exchange = string.Format("{0:#,##0.00}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleExchange"].Value?.ToString()));
-            MessageBox.Show(objfrmReportsView.Exchange);
             objfrmReportsView.Proportion = this.dgvScale.Rows[this.currIndex].Cells["dgvScaleProportion"].Value.ToString();
             // objfrmReportsView.KhoiLuongHang = string.Format("{0:#.###}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleExchange"].Value.ToString()));
             objfrmReportsView.TapChat = string.Format("{0:#,##0}", double.Parse(this.dgvScale.Rows[this.currIndex].Cells["dgvScaleWeightImpurity"].Value.ToString()));

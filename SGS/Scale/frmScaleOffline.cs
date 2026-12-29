@@ -1431,23 +1431,6 @@ namespace SGS
         #region method btnScale1_Click
         private void btnScale1_Click(object sender, EventArgs e)
         {
-            if (Common.ScaleOneTimes)
-            {
-                var objvehicleT = this.objVehicle.getVehicleById(this.vehicleid);
-                var tonnage = 0;
-                if(objvehicleT != null)
-                {
-                    tonnage = objvehicleT.Rows[0]["TonnageDefault"] != DBNull.Value ? Convert.ToInt32(objvehicleT.Rows[0]["TonnageDefault"]) : 0;
-                }
-               if (tonnage < 10)
-                {
-                    MessageBox.Show($"Khối lượng bì của xe chưa được khai báo, khối lượng bì {tonnage} kg", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-
-                    return;
-                }
-               
-            }
-             
 
             this.ptbImg1.Image = null;
             this.ptbImg2.Image = null;
@@ -1460,20 +1443,71 @@ namespace SGS
                 return;
             }
 
+            //if (this.cbbType.SelectedIndex != 2)
+            //{
+            //    if (this.customerId == 0)
+            //    {
+            //        MessageBox.Show("Bạn chưa nhập thông tin khách hàng!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            //        this.txtCustomerName.Focus();
+            //        return;
+            //    }
+
+            //    if (this.vehicleid == 0 || this.txtVehicle.Text.Trim() == "")
+            //    {
+            //        MessageBox.Show("Bạn chưa nhập thông tin phương tiện!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            //        this.txtVehicle.Focus();
+            //        return;
+            //    }
+
+            //    if (this.productId == 0 || this.txtProductName.Text.Trim() == "")
+            //    {
+            //        MessageBox.Show("Bạn chưa chọn hàng hóa cần cân!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            //        this.txtProductName.Focus();
+            //        return;
+            //    }
+            //}
+            //else
+            //{
+            //    if (this.txtCustomerName.Text.Trim() == "")
+            //    {
+            //        this.txtCustomerName.Text = "-/-";
+            //    }
+
+            //    if (this.txtVehicle.Text.Trim() == "")
+            //    {
+            //        MessageBox.Show("Bạn chưa nhập thông tin phương tiện!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            //        this.txtVehicle.Focus();
+            //        return;
+            //    }
+
+            //    if (this.txtProductName.Text.Trim() == "")
+            //    {
+            //        this.txtProductName.Text = "-/-";
+            //    }
+            //}
+
             if (this.cbbType.SelectedIndex != 2)
             {
                 if (this.customerId == 0)
                 {
-                    MessageBox.Show("Bạn chưa nhập thông tin khách hàng!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                    this.txtCustomerName.Focus();
-                    return;
+                    this.AddCustomerAuto();
+                    if (this.customerId == 0)
+                    {
+                        MessageBox.Show("Bạn chưa nhập thông tin khách hàng!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                        this.txtCustomerName.Focus();
+                        return;
+                    }
                 }
 
                 if (this.vehicleid == 0 || this.txtVehicle.Text.Trim() == "")
                 {
-                    MessageBox.Show("Bạn chưa nhập thông tin phương tiện!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                    this.txtVehicle.Focus();
-                    return;
+                    this.AddVehicleAuto();
+                    if (this.vehicleid == 0 || this.txtVehicle.Text.Trim() == "")
+                    {
+                        MessageBox.Show("Bạn chưa nhập thông tin phương tiện!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                        this.txtVehicle.Focus();
+                        return;
+                    }
                 }
 
                 if (this.productId == 0 || this.txtProductName.Text.Trim() == "")
@@ -1492,15 +1526,47 @@ namespace SGS
 
                 if (this.txtVehicle.Text.Trim() == "")
                 {
-                    MessageBox.Show("Bạn chưa nhập thông tin phương tiện!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                    this.txtVehicle.Focus();
-                    return;
+                    this.AddVehicleAuto();
+                    if (this.vehicleid == 0 || this.txtVehicle.Text.Trim() == "")
+                    {
+                        MessageBox.Show("Bạn chưa nhập thông tin phương tiện!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                        this.txtVehicle.Focus();
+                        return;
+                    }
                 }
 
                 if (this.txtProductName.Text.Trim() == "")
                 {
                     this.txtProductName.Text = "-/-";
                 }
+            }
+
+            if (Common.ScaleOneTimes)
+            {
+                var objvehicleT = this.objVehicle.getVehicleById(this.vehicleid);
+                var tonnage = 0;
+                if (objvehicleT != null && objvehicleT.Rows.Count > 0)
+                {
+                    tonnage = objvehicleT.Rows[0]["TonnageDefault"] != DBNull.Value ? Convert.ToInt32(objvehicleT.Rows[0]["TonnageDefault"]) : 0;
+                }
+                else
+                {
+                    MessageBox.Show($"Thông tin phương tiện chưa được khai báo", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    return;
+                }
+
+                if (tonnage < 10)
+                {
+                    MessageBox.Show($"Khối lượng bì của xe chưa được khai báo, khối lượng bì {tonnage} kg", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    return;
+                }
+
+                if(tonnage >= float.Parse(this.lblScaleInfo.Text))
+                {
+                    MessageBox.Show($"Khối lượng tổng nhỏ hơn khối lượng bì khai báo, khối lượng bì {tonnage} kg", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    return;
+                }
+
             }
 
             if (this.cbbType.SelectedIndex != 3)
@@ -1965,7 +2031,7 @@ namespace SGS
 
                 this.lblMsg.Text = "";
                 this.lblMsg.Refresh();
-                if(btnAutoSyncGSKS.Tag != null && (bool)btnAutoSyncGSKS.Tag)
+                if(btnAutoSyncGSKS.Tag != null && (bool)btnAutoSyncGSKS.Tag && objScale.typeId == 1)
                 {
                     this.objScale.SyncToServer(_scaleId);
                 }
@@ -3299,6 +3365,9 @@ namespace SGS
                     return;
                 }
 
+                // Thêm nếu biển số chưa có
+                this.AddVehicleAuto();
+
                 // Parse theo NumberStyles.Any và InvariantCulture/CurrentCulture để tránh lỗi dấu phẩy/chấm thập phân
                 if (!double.TryParse(this.lblScaleInfo.Text?.Trim(), NumberStyles.Any, CultureInfo.CurrentCulture, out double tonnageDefault) &&
                     !double.TryParse(this.lblScaleInfo.Text?.Trim(), NumberStyles.Any, CultureInfo.InvariantCulture, out tonnageDefault))
@@ -3328,6 +3397,7 @@ namespace SGS
 
                 if (string.Equals(result, "OK", StringComparison.OrdinalIgnoreCase))
                 {
+                    this.setDataToVehicleCollection();
                     MessageBox.Show("Cập nhật bì xe thành công.", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
                 else

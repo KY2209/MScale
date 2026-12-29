@@ -1016,6 +1016,84 @@ namespace SGS.Reports
                         break;
                     }
                 #endregion
+
+                #region ScaleBillA4NoImg1
+                case "ScaleBillA4NoImg1":
+                    {
+                        this.reportViewer1.PrinterSettings.Copies = Common.NumCopies;
+                        this.reportViewer1.ProcessingMode = ProcessingMode.Local;
+                        this.reportViewer1.LocalReport.ReportEmbeddedResource = "SGS.Reports._ScaleBillA4NoImg1.rdlc";
+
+                        Uri chuChimUri = null;
+
+                        this.ChuChim = Application.StartupPath + "\\WM.JPG";
+                        chuChimUri = new Uri(this.ChuChim);
+
+                        string[] tmp = Common.companyName.Split('#');
+                        string Subtitle = "";
+
+                        if (tmp.Length > 1)
+                        {
+                            Common.companyName = tmp[0];
+                            Subtitle = tmp[1];
+                        }
+                        double w1 = double.TryParse(this.TrongLuongCanLan1, out double val1) ? val1 : 0;
+                        double w2 = double.TryParse(this.TrongLuongCanLan2, out double val2) ? val2 : 0;
+
+                        // 2. Phân loại Khối lượng Tổng (Lớn hơn) và Khối lượng Bì (Nhỏ hơn)
+                        double tongWeight = Math.Max(w1, w2); // Giá trị lớn nhất -> KL Tổng
+                        double biWeight = Math.Min(w1, w2);   // Giá trị nhỏ nhất -> KL Bì
+
+                        Microsoft.Reporting.WinForms.ReportParameter[] rParmas = new Microsoft.Reporting.WinForms.ReportParameter[]
+                       {
+                            new Microsoft.Reporting.WinForms.ReportParameter("CompanyName", Common.companyName+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("Subtitle", Subtitle+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("CompanyAddress", "Địa chỉ: "+Common.address+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("CompanyPhone", "Số điện thoại: "+Common.phone+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("SoPhieuTheoNgay", this.SoPhieuTheoNgay+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("SoPhieu", this.SoPhieu+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("ThoiGianCanLan1", this.ThoiGianCanLan1+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("ThoiGianCanLan2", this.ThoiGianCanLan2+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("TenKhachHang", this.TenKhachHang+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("DiaChi", this.DiaChi+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("SoDienThoai", this.SoDienThoai+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("BienSoXe", this.BienSoXe+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("LaiXe", this.LaiXe+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("HangHoa", this.HangHoa+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("DonViTinh", this.DonViTinh+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("TrongLuongCanLan1", String.Format(CultureInfo.InvariantCulture, "{0:0,0}", biWeight) + " Kg"),
+                            new Microsoft.Reporting.WinForms.ReportParameter("TrongLuongCanLan2", String.Format(CultureInfo.InvariantCulture, "{0:0,0}", tongWeight) + " Kg"),
+                            new Microsoft.Reporting.WinForms.ReportParameter("KhoiLuongHang", String.Format(CultureInfo.InvariantCulture, "{0:0,0}", double.Parse(this.KhoiLuongHang)) + " Kg"),
+                            new Microsoft.Reporting.WinForms.ReportParameter("TapChat", this.TapChat),
+                           new Microsoft.Reporting.WinForms.ReportParameter("TyTrong",this.Proportion),
+                           new Microsoft.Reporting.WinForms.ReportParameter("Exchange",this.Exchange),
+                            new Microsoft.Reporting.WinForms.ReportParameter("DonGia", this.DonGia+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("ThanhTien", this.ThanhTien+" "),
+                            new Microsoft.Reporting.WinForms.ReportParameter("ThoiGianIn", "In vào lúc "+DateTime.Now.ToString("HH:mm dd/MM/yyyy")+" "),
+                       //     new Microsoft.Reporting.WinForms.ReportParameter("GhiChu", this.GhiChu+" "),
+                      //      new Microsoft.Reporting.WinForms.ReportParameter("KieuCan", this.KieuCan+" "),
+                       //     new Microsoft.Reporting.WinForms.ReportParameter("ChuChim", chuChimUri.AbsoluteUri)
+                       };
+                        this.reportViewer1.LocalReport.EnableExternalImages = true;
+
+                        this.reportViewer1.LocalReport.SetParameters(rParmas);
+
+                        ReportDataSource datasource = new ReportDataSource();
+                        datasource.Name = "ReportBalancer1";
+                        this.reportViewer1.LocalReport.DataSources.Clear();
+                        this.reportViewer1.LocalReport.DataSources.Add(datasource);
+                        if (this.PrintNotView)
+                        {
+                            this.reportViewer1.LocalReport.PrintToPrinter();
+                            this.Close();
+                        }
+                        this.reportViewer1.RefreshReport();
+                        this.reportViewer1.SetDisplayMode(DisplayMode.PrintLayout);
+                        this.reportViewer1.ZoomMode = ZoomMode.FullPage;
+                        this.reportViewer1.ZoomPercent = 100;
+                        break;
+                    }
+                #endregion
                 #region InKimScaleBillA4NoImg
                 case "InKimScaleBillA4NoImg":
                     {
